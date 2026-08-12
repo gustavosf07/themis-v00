@@ -1,0 +1,39 @@
+<!-- 
+/****************************************************************************************/
+/* Pagina Jurisprudencia.htm															*/
+/* Funcion: Presentar el menu de opciones para Jurisprudencia						*/
+/* Relizado por: Roxana Maturo														*/
+/* Fecha : 10/08/03																	*/
+/* Objetivo: Proyecto SGL - UNLM														*/
+/* Comentario: 	Se abre despues de seleccionar de la pagina de menu principal la opcion */
+/*Jurisprudencia.Desde aqui se accede a la pagina jurisp.php 										*/
+/****************************************************************************************/
+-->
+<html>
+<head>
+<title>Link a las paginas de Jurisprudencia</title>
+<link rel="stylesheet"  href="../Estilos/themis1.css" type="text/css">
+</head>
+
+<body onLoad="parent.der.location.href='jurisFrame.htm' ;return true;">
+Menu Principal<BR>
+<HR>
+<table>
+<tr><td><img src="../Imagenes/VINE180.GIF" longdesc="../Imagenes/VINE180.GIF"></td><td><Font Class="item1">Jurisprudencia</Font></td>  </tr>  
+</table>
+<table>
+<tr>
+    <TD height="22">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accJuris.php?accion=0" target="bottomFrame"><Font Class="submenu">Visitar Links</Font></a></td></tr>
+    <TD height="22">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accJuris.php?accion=1" target="bottomFrame"><Font Class="submenu">Alta Web</Font></a></td></tr>
+  
+</table>
+<table>
+<tr><td> <img src="../Imagenes/VINE180.GIF" longdesc="../Imagenes/VINE180.GIF"></td><td><a name="09" href="../Menu/Menu.php" ><Font Class="smallfonts">Volver al Menu Principal</Font></a></td>  </tr>
+</table>
+
+</body>
+</html>

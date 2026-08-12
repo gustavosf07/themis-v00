@@ -1,0 +1,28 @@
+2003.11.14-20:03:01[1000]: Inicio EnviMens...
+2003.11.14-20:03:01[1018]: CONEXION A MYSQL OK!!!
+2003.11.14-20:07:26[1000]: Inicio EnviMens...
+2003.11.14-20:07:27[1018]: CONEXION A MYSQL OK!!!
+2003.11.14-21:08:53[1000]: Inicio EnviMens...
+2003.11.14-21:08:53[1018]: CONEXION A MYSQL OK!!!
+2003.11.14-21:10:13[1000]: Inicio EnviMens...
+2003.11.14-21:10:15[1018]: CONEXION A MYSQL OK!!!
+2003.11.14-21:10:25[1000]: Inicio EnviMens...
+2003.11.14-21:10:25[1018]: CONEXION A MYSQL OK!!!
+2003.11.14-22:01:47[1000]: Inicio EnviMens...
+2003.11.14-22:01:47[1018]: CONEXION A MYSQL OK!!!
+2003.11.14-22:00:01[1100]: FECHA:22:00:00 HORA:2003-11-14 DESTINO:1150290538@emocion.net.ar DESCRIP:prueba para ya
+2003.11.14-22:00:18[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =16 and Fecha ='2003-11-14' and Hora ='22:00:00'
+2003.11.14-22:00:18[1100]: FECHA:22:00:00 HORA:2003-11-14 DESTINO:rvm_76@yahoo.com.ar DESCRIP:prueba para ya
+2003.11.14-22:00:21[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =16 and Fecha ='2003-11-14' and Hora ='22:00:00'
+2003.11.14-22:07:29[1000]: Inicio EnviMens...
+2003.11.14-22:07:29[1018]: CONEXION A MYSQL OK!!!
+2003.11.14-22:00:00[1100]: FECHA:22:00:00 HORA:2003-11-14 DESTINO:1150290538@emocion.net.ar DESCRIP:prueba 2
+2003.11.14-22:00:02[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =17 and Fecha ='2003-11-14' and Hora ='22:00:00'
+2003.11.14-22:00:02[1100]: FECHA:22:00:00 HORA:2003-11-14 DESTINO:roxana@staffservice.com.ar DESCRIP:prueba 2
+2003.11.14-22:00:04[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =17 and Fecha ='2003-11-14' and Hora ='22:00:00'
+2003.11.14-22:31:06[1000]: Inicio EnviMens...
+2003.11.14-22:31:07[1018]: CONEXION A MYSQL OK!!!
+2003.11.14-22:00:00[1100]: FECHA:22:00:00 HORA:2003-11-14 DESTINO:1150290538@emocion.net.ar DESCRIP:Prueba Nro 3
+2003.11.14-22:00:01[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =18 and Fecha ='2003-11-14' and Hora ='22:00:00'
+2003.11.14-22:00:01[1100]: FECHA:22:00:00 HORA:2003-11-14 DESTINO:roxana@staffservice.com.ar DESCRIP:Prueba Nro 3
+2003.11.14-22:00:08[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =18 and Fecha ='2003-11-14' and Hora ='22:00:00'

@@ -1,0 +1,24 @@
+%FDF-1.2
+%‚„œ”
+1 0 obj
+<< /FDF
+<< /Fields
+[
+<< /V ( Juan Perez) /T (txContacto) >>
+<< /V (hhh) /T (txEmpresa) >>
+<< /V (ROXANA MATURO) /T (txAbogado) >>
+<< /V (20) /T (txTomo) >>
+<< /V (12) /T (txFolio) >>
+<< /V (Cordoba 5426 - Palomar, Buenos Aires) /T (txDomicilio) >>
+<< /V (125/03) /T (txNroExp) >>
+<< /V (1-1-2003) /T (txFecha) >>
+<< /V ( l) /T (txDocumentacion) >>
+]
+/F ( c:\\apache\\htdocs\\Themis\\Escritos\\DocsCreados\\Intimacion.pdf )>>
+>>
+endobj
+trailer
+<<
+/Root 1 0 R
+>>
+%%EOF

@@ -1,0 +1,124 @@
+.SmallFonts
+{
+    FONT-FAMILY: Tahoma , Arial, 'Microsoft Sans Serif', Verdana;
+    FONT-SIZE: 8pt
+}
+.MediumFonts
+{
+    FONT-FAMILY: Tahoma, Arial, 'Courier New', 'MS Sans Serif', Verdana;
+    FONT-SIZE: 10pt
+}
+.titulo
+{
+    COLOR: blue;
+    FONT-FAMILY: Verdana, Tahoma;
+    FONT-SIZE: 20pt
+}
+
+.ErrorMessg
+{
+	font-family: Verdana, Tahoma, "Microsoft Sans Serif", Arial;
+	font-size: 16pt;
+	color: #FF0000;
+}
+
+.filaTipo1
+{
+    BACKGROUND-COLOR: #CCCCCC
+}
+.filaTipo2
+{
+	BACKGROUND-COLOR: #B3BED5;
+	color: #000000;
+}
+.filaTipo2:hover
+{
+	background-color: #33FF99;
+}
+.filaTipoHead
+{
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: medium;
+	color: #FFFFFF;
+	background-color: #003399;
+	border: #000000 double #000000;
+	font-weight: bold;
+	text-transform: uppercase;
+	text-align: center;
+
+}
+TD.ColResaltada1
+{
+    BACKGROUND-COLOR: palegoldenrod;
+    COLOR: blue;
+    FONT-FAMILY: Tahoma;
+    FONT-STYLE: italic;
+    FONT-WEIGHT: lighter
+}
+
+TD.ColResaltada2 {
+	font-family: Verdana, Tahoma , Arial,  "Courier New", "Microsoft Sans Serif" ;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: uppercase;
+	color: #FFFFFF;
+	background-color: #0099FF;
+	letter-spacing: normal;
+	text-align: left;
+	vertical-align: middle;
+	word-spacing: normal;
+	white-space: normal;
+}
+.cuadroTexto 
+{
+	font-family: Tahoma, Arial, "Courier New", "Microsoft Sans Serif", Verdana;
+	font-size:8pt;
+	color: #0000FF;
+}
+INPUT.CuadroTexto1 {
+	font-family: Fixedsys;
+	font-size: 14px;
+	font-style: normal;
+	font-variant: normal;
+	color: #003399;
+	background-color: #FFFFFF;
+	text-align: left;
+	white-space: normal;
+}
+
+TR.filaActual:hover
+{
+	background-color: #33FF99;
+	
+}
+
+.submenu
+{
+    COLOR: lime;
+    FONT-FAMILY: Arial, 'MS Sans Serif', Tahoma, Verdana;
+    FONT-SIZE: 8pt
+	}
+
+
+.filaTipo3
+{
+    BACKGROUND-COLOR: #FFCC99}
+.filaTipo4
+{
+	BACKGROUND-COLOR: #FFFFCC;
+	color: #000000;
+}.tituloConvenio {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #0033FF;
+}
+.tituloAgenda {
+	font-family: Verdana, Arial, Helvetica, sans-serif, "Monotype Corsiva";
+	font-size: 14pt;
+	color: blue;
+	font-weight: bold;
+
+}

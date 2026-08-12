@@ -1,0 +1,122 @@
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[22:17]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[22:17]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Intento de acceso al sitio
+****************************
+Fecha  :[12/11/2003]
+Hora   :[22:17]
+Pagina :[/Themis/Eventos/EventosDelDia.php]
+Mensaje:[Intento de acceso incorrecto a la pagina]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[22:20]
+usuario :[veronica]
+password:[verogal]
+Error   :[(1045): Access denied for user: 'veronica@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[22:21]
+usuario :[veronica]
+password:[verogal]
+Error   :[(1045): Access denied for user: 'veronica@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[22:21]
+usuario :[gustavo]
+password:[maverick]
+Error   :[(1045): Access denied for user: 'gustavo@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[23:48]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[23:48]
+usuario :[veronica]
+password:[verogal]
+Error   :[(1045): Access denied for user: 'veronica@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[23:49]
+usuario :[veronica]
+password:[vrogal]
+Error   :[(1045): Access denied for user: 'veronica@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[23:49]
+usuario :[veronica]
+password:[]
+Error   :[(1045): Access denied for user: 'veronica@localhost' (Using password: NO)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[23:49]
+usuario :[veronica]
+password:[verogal]
+Error   :[(1045): Access denied for user: 'veronica@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[23:50]
+usuario :[veronica]
+password:[verogal]
+Error   :[(1045): Access denied for user: 'veronica@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[23:54]
+usuario :[gustavo]
+password:[maverick]
+Error   :[(1045): Access denied for user: 'gustavo@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[12/11/2003]
+Hora    :[23:54]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Intento de acceso al sitio
+****************************
+Fecha  :[12/11/2003]
+Hora   :[23:54]
+Pagina :[/Themis/Eventos/EventosDelDia.php]
+Mensaje:[Intento de acceso incorrecto a la pagina]

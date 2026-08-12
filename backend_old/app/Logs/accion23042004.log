@@ -1,0 +1,147 @@
+
+Inicio de Sesion
+----------------
+Fecha   :[23/04/2004]
+Hora    :[19:41]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[23/04/2004 19:46]
+usuario :[roxana]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[23/04/2004]
+Hora    :[19:46]
+usuario :[Administrador]
+password:[123]
+Error   :[(1045): Access denied for user: 'Administrador@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[23/04/2004]
+Hora    :[19:47]
+usuario :[Administrador]
+password:[19]
+Error   :[(1045): Access denied for user: 'Administrador@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[23/04/2004]
+Hora    :[19:47]
+usuario :[Administrador]
+password:[themis]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[23/04/2004 19:50]
+usuario :[Administrador]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[23/04/2004]
+Hora    :[19:50]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=8,valorStr='8' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=26,valorStr='26' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(26,'2004-04-23','19:55', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(8,'ahi va','2004-4-23','19:59',1,26, sysdate() , sysdate() ,3,3,1,0)]
+Final :[Se dio de alta correctamente el evento]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=9,valorStr='9' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=27,valorStr='27' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(27,'2004-04-23','20:00', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(9,'jaja','2004-4-23','21:59',1,27, sysdate() , sysdate() ,3,3,1,0)]
+Final :[Se dio de alta correctamente el evento]
+Comando :[insert into EVE_alarmas values(27,'2004-04-23','20:00', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='jaja',
+						  fecEvento='2004-4-23',
+						  horaEvento='21:59',
+						  idCausa=1,
+						  idAlarma=27,
+						  fecUmod= sysdate(),
+						  usrUmod=3,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=9]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(27,'2004-04-23','20:00', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='jaja',
+						  fecEvento='2004-4-23',
+						  horaEvento='21:59',
+						  idCausa=1,
+						  idAlarma=27,
+						  fecUmod= sysdate(),
+						  usrUmod=3,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=9]
+Final :[Se modifico correctamente el evento]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=10,valorStr='10' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=28,valorStr='28' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(28,'2004-04-23','20:00', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(10,'FIESTA CON LE','2004-4-23','23:2',4,28, sysdate() , sysdate() ,3,3,1,0)]
+Final :[Se dio de alta correctamente el evento]
+Comando :[insert into EVE_alarmas values(28,'2004-04-23','20:00', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='FIESTA CON LE',
+						  fecEvento='2004-4-23',
+						  horaEvento='23:2',
+						  idCausa=4,
+						  idAlarma=28,
+						  fecUmod= sysdate(),
+						  usrUmod=3,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=10]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(28,'2004-04-23','20:00', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='A VER CON EL CELU DE RO',
+						  fecEvento='2004-4-23',
+						  horaEvento='23:2',
+						  idCausa=4,
+						  idAlarma=28,
+						  fecUmod= sysdate(),
+						  usrUmod=3,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=10]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(28,'2004-04-23','20:00', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='A VER CON EL CELU DE RO',
+						  fecEvento='2004-4-23',
+						  horaEvento='23:2',
+						  idCausa=4,
+						  idAlarma=28,
+						  fecUmod= sysdate(),
+						  usrUmod=3,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=10]
+Final :[Se modifico correctamente el evento]

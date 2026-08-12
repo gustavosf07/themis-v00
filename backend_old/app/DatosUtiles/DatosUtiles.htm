@@ -1,0 +1,40 @@
+<!-- 
+/****************************************************************************************/
+/* Pagina DatosUtiles.htm															*/
+/* Funcion: Presentar el menu de opciones para Datos Utiles					*/
+/* Relizado por: Roxana Maturo														*/
+/* Fecha : 10/08/03																	*/
+/* Objetivo: Proyecto SGL - UNLM														*/
+/* Comentario: 	Se abre despues de seleccionar de la pagina de menu principal la opcion */
+/*datos utiles.Desde aqui se accede a la paginas distintas paginas										*/
+/****************************************************************************************/
+-->
+<html>
+<head>
+<title>Link a las paginas de Jurisprudencia</title>
+<link rel="stylesheet"  href="../Estilos/themis1.css" type="text/css">
+</head>
+
+<body onLoad="parent.der.location.href='DatosUtilesFrame.htm' ;return true;">
+Menu Principal<BR>
+<HR>
+<table>
+<tr><td> <img src="../Imagenes/VINE180.GIF" longdesc="../Imagenes/VINE180.GIF"></td><td><Font Class="item1">Datos Utiles</Font></td>  </tr>
+</table>
+<table>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accDU.php?accion=0" target="bottomFrame"><Font Class="submenu">Listar</Font></a></td></tr>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accDU.php?accion=1" target="bottomFrame"><Font Class="submenu">Agregar Datos</Font></a></td></tr>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accDU.php?accion=2" target="bottomFrame"><Font Class="submenu">Modificar Datos</Font></a></td></tr>
+</table>
+<table>
+<tr><td> <img src="../Imagenes/VINE180.GIF" longdesc="../Imagenes/VINE180.GIF"></td> <td><a name="07" href="../Menu/Menu.php"><Font Class="smallfonts">Volver al Menu Principal</Font></a></td>  </tr>
+</table>
+
+</body>
+</html>

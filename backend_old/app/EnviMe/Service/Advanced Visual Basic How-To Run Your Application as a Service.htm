@@ -1,0 +1,816 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0044)http://vbwire.com/advanced/howto/service.asp -->
+<HTML><HEAD><TITLE>Advanced Visual Basic: How-To Run Your Application as a Service</TITLE>
+<META content="text/html; charset=windows-1252" http-equiv=Content-Type>
+<META content="VBWire - Visual Basic News &amp; Information Source" 
+name=description>
+<META 
+content="visual basic, visual basic news, vb, vbasic, freeware, shareware, downloads, tutorials, winapi, news, wire, visual, basic, programmer, program, programming, vb, vb4, vb5, vb6, vb7, vb8, vb9, asp, ocx, vbx, ado, dao, odbc, rdo, vbscript, vba, dcom, ole, com, dna, jet, dll, win api, decompiling, decompiler, active server pages, sql server, dbgrid, msvb, avb, advanced, developer, technical, vbscript, performance, tuning, ole, activex, agent, headlines" 
+name=keywords>
+<META content="Copyright 1999 devWire.com. http://vbwire.com/copyright.asp" 
+name=copyright>
+<STYLE>@import url( ../ie.css );
+</STYLE>
+
+<SCRIPT language=JavaScript>
+<!-- 
+	function desktopNews(url)
+	{
+		newWin = window.open ('/desktop.asp','desktop','scrollbars,resizable,width=180,height=400')
+	}
+
+	function CheckFrames()
+	{
+		if (self.parent != self) {
+			parent.location = 'http://vbwire.com/';
+		}
+	}
+
+	function go(s)
+	{
+		if (s.options[s.selectedIndex].value != "none")
+		{
+			top.location = s.options[s.selectedIndex].value
+		}
+	}
+
+	if (navigator.userAgent.indexOf('MSIE 3') != -1)
+	{
+		document.write ('<body bgcolor="#ffffff" text="#000000" link="#6699ff" vlink="#3399ff" background="/images/back.gif" marginwidth=6 leftmargin=6 rightmargin=0 onLoad="CheckFrames()">');
+	}
+	else
+	{
+		document.write ('<body bgcolor="#ffffff" text="#000000" link="#054BBB" vlink="#006342" background="/images/back.gif" marginwidth=6 leftmargin=6 rightmargin=0 onLoad="CheckFrames()">');
+	}
+
+	function fz(c)
+	{
+		if (c <= 9)
+			c = "0" + c;
+		return c;
+	}
+	
+	function isSummertime(at)
+	{
+		var myDate = new Date
+		var myYear = myDate.getYear()
+		var d1 = new Date(myYear,3,5);
+		var d2 = new Date(myYear,9,25);
+
+		if ( (at >= d1.getTime()) && (at <= d2.getTime()) )
+			return true;
+	}
+	
+	function getSwatchTime(mode)
+	{
+		var myDate = new Date
+		var location = -480;
+		var h = myDate.getHours();
+		var m = myDate.getMinutes();
+		var s = myDate.getSeconds();
+		var mo = -480;
+		var td = new Date;
+		var at = td.getTime();
+		
+		if (isSummertime(at)) mo += 60;
+		
+		at += (-mo * 60000);
+		var iTime = Math.floor((h * 3600 + ((m - mo + 60) * 60) + s) * 1000 / 86400);
+		if (iTime >= 1000)
+			iTime -= 1000;
+		else if (iTime < 0)
+			iTime += 1000;
+	
+		var ad = new Date(at);
+		var date = "" + fz(ad.getDate()) + "." + fz(ad.getMonth() + 1) + "." + ad.getYear();
+		
+		if (mode == 1)
+			return iTime;
+		else
+			return date;
+	}
+//-->
+</SCRIPT>
+
+<META content="MSHTML 5.00.2314.1000" name=GENERATOR></HEAD>
+<BODY>
+<TABLE border=0 cellPadding=0 cellSpacing=0 width=735>
+  <TBODY>
+  <TR>
+    <TD colSpan=4 vAlign=top><IMG align=left border=0 height=5 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+      width=50> <A href="http://banners.duke.net/clickthru.asp?siteID=101"><IMG 
+      alt="Please visit our sponsors." border=1 height=60 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/bluesky.gif" 
+      width=468></A> </TD></TR>
+  <TR>
+    <TD vAlign=top><IMG height=1 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+      width=128> <A href="http://vbwire.com/" target=_top><IMG 
+      alt="Go to the VBWire home page" border=0 height=26 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/logo.gif" 
+      width=113></A> <A href="http://www.internet.com/"><IMG border=0 height=15 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/icom.gif" 
+      width=96></A><BR>
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1>
+            <FORM action=/search.asp method=post>&nbsp;Search VBWire&nbsp; 
+            </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc vAlign=center>&nbsp;<INPUT maxLength=50 name=q 
+            size=12> </TD></TR></TBODY></TABLE><INPUT name=step type=hidden value=2> 
+      </FORM>
+      <P><FONT face="Arial, Helv" size=-1>&nbsp;<FONT color=#97cdf9 
+      face="Arial, Helv"><B>NEWS OPTIONS</B></FONT> <BR>&nbsp;<A 
+      href="http://vbwire.com/index.asp"><FONT color=#ffffff>Current 
+      News</FONT></A> <!--
+			<br>
+			&nbsp;<a href="/headlines.asp"><font color="#FFFFFF">Headlines</font></a>
+--><BR>&nbsp;<A href="http://vbwire.com/archive.asp"><FONT 
+      color=#ffffff>News Archive</FONT></A> <BR>&nbsp;<A 
+      href="javascript:desktopNews();" 
+      onmouseout="window.status=''; return true" 
+      onmouseover="window.status='Desktop news'; return true"><FONT 
+      color=#ffffff>Desktop News</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/agent.asp"><FONT color=#ffffff>Hear the 
+      News</FONT></A> <BR>&nbsp;<A href="http://vbwire.com/mobile/"><FONT 
+      color=#ffffff>Mobile News</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/companies.asp"><FONT color=#ffffff>By 
+      Company</FONT></A> <!--
+			<br>
+			&nbsp;<a href="http://ru.vbwire.com/"><font color="#FFFFFF">Russian Version</font></a>
+-->
+      <P>&nbsp;<FONT color=#97cdf9 face="Arial, Helv"><B>RESOURCES</B></FONT> 
+      <BR>&nbsp;<A href="http://vbchat.com/chatnow?1"><FONT color=#ffffff 
+      face="Arial, Helv">Chat with</FONT></A> <A 
+      href="http://vbchat.com/chatnow?1"><IMG border=0 height=9 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/1.gif"></A> 
+      <A href="http://vbchat.com/chatnow?1"><FONT color=#ffffff 
+      face="Arial, Helv">users</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/about.asp"><FONT color=#ffffff 
+      face="Arial, Helv">About VBWire</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/advanced/"><FONT color=#ffffff 
+      face="Arial, Helv">Advanced VB</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/new.asp"><FONT color=#ffffff 
+      face="Arial, Helv">What's New?</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/feedback.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Feedback</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/link.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Link to VBWire</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/links.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Links, Resources</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/newsletter.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Newsletter</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/stats.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Live Stats</FONT></A> 
+      <P>&nbsp;<FONT color=#97cdf9 face="Arial, Helv"><B>SERVICES</B></FONT> 
+      <BR>&nbsp;<A href="http://vbwire.com/advertising.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Advertising</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/addnews.asp"><FONT color=#ffffff 
+      face="Arial, Helv"><B>Add Your News</B></FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/affiliates.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Be an Affiliate</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/clicks.asp"><FONT color=#ffffff 
+      face="Arial, Helv">VBWire Clicks!</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/jobs.asp"><FONT color=#ffffff 
+      face="Arial, Helv">JobFinder</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/recommend.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Tell a Friend</FONT></A> 
+      <P>&nbsp;<FONT color=#97cdf9 face="Arial, Helv"><B>OUR SITES</B></FONT> 
+      <BR>&nbsp;<A href="http://aspwire.com/"><FONT color=#ffffff 
+      face="Arial, Helv">ASPWire</FONT></A> <BR>&nbsp;<A 
+      href="http://cewire.com/"><FONT color=#ffffff 
+      face="Arial, Helv">CEWire</FONT></A> <BR>&nbsp;<A 
+      href="http://sqlwire.com/"><FONT color=#ffffff 
+      face="Arial, Helv">SQLWire</FONT></A> 
+      <P>
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1><NOBR>&nbsp;Sponsors&nbsp;</NOBR> </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc>
+            <CENTER><A 
+            href="http://banners.duke.net/clickthru.asp?siteID=400"><IMG 
+            alt="Please visit our sponsors." border=0 height=30 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/vbce.gif" 
+            vspace=2 width=100></A><BR><A 
+            href="http://banners.duke.net/clickthru.asp?siteID=401"><IMG 
+            alt="Please visit our sponsors." border=0 height=30 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/sqlwire-ani.gif" 
+            vspace=2 width=100></A><BR><FONT face=Verdana,Arial,Helv size=1><A 
+            href="http://vbwire.com/advanced/howto/partners.asp"><I>More...</I></A></FONT> 
+            </CENTER></TD></TR></TBODY></TABLE></FONT><BR><FONT color=#ffffff 
+      face=Verdana,Arial,Helv size=1>&nbsp;<FONT color=yellow size=-1><B>Live 
+      Stats:</B></FONT> <BR>&nbsp;VBWire has <BR>&nbsp;generated over 
+      <BR>&nbsp;<B>399566</B> Free <BR>&nbsp;click-thrus and <BR>&nbsp;counting! 
+      <BR>&nbsp;<I><A href="http://vbwire.com/stats.asp"><FONT 
+      color=#ffffff>More...</FONT></A></I> </FONT>
+      <P>&nbsp;<A 
+      href="http://msdn.microsoft.com/vbasic/community/topsite1.asp"><IMG 
+      alt="Microsoft Visual Basic Top Site Award" border=0 height=50 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/topsite.gif" 
+      width=100></A> </P></TD>
+    <TD vAlign=top width=472><IMG border=0 height=1 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+      width=472> 
+      <TABLE border=0 cellPadding=2 cellSpacing=0>
+        <TBODY>
+        <TR>
+          <TD width=2>&nbsp;</TD>
+          <TD vAlign=top><FONT face=Verdana,Arial,Helv size=-1>
+            <TABLE border=0 cellPadding=2 cellSpacing=0 width="100%">
+              <TBODY>
+              <TR bgColor=#97cdf9>
+                <TD align=left><FONT face=Verdana,Arial,Helv 
+                  size=1><B>Advanced Visual Basic </B></FONT></TD>
+                <TD align=right><FONT face=Verdana,Arial,Helv size=1><A 
+                  href="http://vbwire.com/advanced/">Home</A> | <A 
+                  href="http://vbwire.com/advanced/new.asp">What's New</A> | <A 
+                  href="http://vbwire.com/advanced/comments.asp">Comments</A> | 
+                  <A href="http://vbwire.com/">VB News</A> &nbsp; </FONT></TD></TR>
+              <TR bgColor=#c7e4fc>
+                <TD colSpan=2>
+                  <CENTER><FONT face=Verdana,Arial,Helv size=1><B><A 
+                  href="http://vbwire.com/advanced/howto/">How-To's</A> | <A 
+                  href="http://vbwire.com/advanced/bestofkb.asp">Best of KB</A> 
+                  | <A href="http://vbwire.com/advanced/com.asp">COM</A> | <A 
+                  href="http://vbwire.com/advanced/threads.asp">Threading</A> | 
+                  <A href="http://vbwire.com/advanced/tuning.asp">Tuning</A> | 
+                  <A href="http://vbwire.com/advanced/approved.asp">Approved</A> 
+                  | <A 
+                  href="http://vbwire.com/cgi-win/winerror.exe">WinError</A> 
+                  </B></FONT></CENTER></TD></TR></TBODY></TABLE>
+            <P><FONT face=Verdana,Arial,Helv size=+1><B><U>How-To</U> Run Your 
+            Application as a Service</B> </FONT><BR><FONT 
+            face=Verdana,Arial,Helv size=-1>by Chris J. Duke (July, 1997) 
+            <P><IMG align=left alt=Services border=0 height=58 hspace=5 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/services.gif" 
+            width=54> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This article is the 
+            first in the "How-To" series exclusively by Advanced Visual Basic. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; So you've mastered Visual 
+            Basic, and now you want to release your latest masterpiece as a 
+            commercial application. At the last minute your boss tells you that 
+            your app has to run as a service under Windows NT. You tell him, "No 
+            problem!", and then you return to you workstation only to find out 
+            that your Visual Basic application can't do it. You search the 
+            Microsoft Knowledge Base for an answer, you search the net, the 
+            newsgroups, and then you wind up here... to the AVB How-To Series on 
+            Services. What you thought was impossible is now easier than you 
+            ever thought. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This article will focus on 
+            the little known secret of how to run a Visual Basic 4.0 or 5.0 
+            application as a service using Windows 95 and Windows NT 3.51 or 
+            higher. When your application is run as a service, your application 
+            can start prior to login so that your application is running at boot 
+            time. This is useful for network applications such as web servers, 
+            mail servers or any application that must be running all the time. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Look for a follow-up article 
+            coming soon on how to instantly turn your Visual Basic application 
+            into a <I>true</I> NT service application simply by dropping a free 
+            ActiveX control onto a form. 
+            <P><FONT size=+1>Windows 95 </FONT>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; You may ask yourself, why 
+            would you need to run your VB application as a service using Windows 
+            95. You may also ask if Windows 95, like Windows NT, can run 
+            applications as services. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Yes, Windows 95 can run an 
+            application as a service. The reason why you would do this is to 
+            start your application prior to login. This is commonly done for 
+            servers such as web or mail servers. Due to Windows 95's lack of 
+            security, it is extremely easy to run your application as a service. 
+            This is not the case for Windows NT (see below). 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Running a VB application 
+            using Windows 95 is quite simple, all it really takes is a registry 
+            entry. While this is a hell of a lot easier to do in Win95 vs. 
+            WinNT, don't think that it's trouble-free. This section will also 
+            provide you with an important work-around for a Windows 95 quirk. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; To run your application as a 
+            service using Windows 95, add a new string value to this registry 
+            key: 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <FONT face=courier 
+            size=-1>HKLM\SOFTWARE\Microsoft\ 
+            <BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Windows\CurrentVersion\RunServices</FONT> 
+
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; For example, if your 
+            application was called "MicroSpud", just create a string value 
+            called "MicroSpud" and enter the full path to your executable into 
+            the data field. Follow these steps: 
+            <P><IMG alt="Add a new string value" border=0 height=166 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/w95svc1.gif" 
+            width=450> <BR><B>Step 1:</B> Add a new string value 
+            <P><IMG alt="Enter the path to your executable" border=0 height=215 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/w95svc2.gif" 
+            width=450> <BR><B>Step 2:</B> Enter the path to your executable 
+            <P><IMG alt=Fini! border=0 height=166 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/w95svc3.gif" 
+            width=450> <BR><B>Step 3:</B> All done! Re boot and MicroSpud will 
+            start before login! 
+            <P><FONT size=+1>Windows 95 Tray Icon Quirk </FONT>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Now remember that "quirk" I 
+            mentioned earlier? Well here it is. If your application loads with 
+            an icon in the tray, you will want to read this work-around. When 
+            your application first loads, you most likely add your icon to the 
+            tray as one of your Form_Load or Main() events. If Windows 95 is set 
+            to auto logon upon re boot, this problem doesn't appear to exist. 
+            However, if a user is forced to login, what will happen is this: 
+            <UL>
+              <LI>Windows 95 starts 
+              <LI>Your application starts as a service 
+              <LI>Your application attempts to add its icon to the tray, but 
+              fails because there is no tray yet to add it to 
+              <LI>The login dialog appears 
+              <LI>The user enters in their username and password 
+              <LI>The desktop loads 
+              <LI>Your icon does not appear in the tray! </LI></UL>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The solution is to 
+            repeatedly call the Shell_NotifyIcon() API function until it returns 
+            a boolean true value. One way I've found to do this is to add a 
+            timer control, which is initially enabled, set at a 5 second 
+            interval. Put the Shell_NotifyIcon() call in its event 
+            (Timer1_Timer). Once the API call returns True, disable the timer. 
+            Voila! 
+            <HR SIZE=0>
+            <FONT size=+1>Windows NT </FONT>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; As you just found out, 
+            configuring your application run as a service under Windows 95 is a 
+            one-step process. NT, however, is a different animal entirely. Some 
+            might call it a beast. This method works well on Windows NT 3.51 or 
+            higher. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; One of the reasons why 
+            Windows NT is so much more difficult is because all services under 
+            NT are controlled by the Service Control Manager (SCM). While your 
+            application's whereabouts still resides in the registry, there's a 
+            few more keys which allow it run as a NT service. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; In order for any application 
+            to be able to be run as a NT service, it must first support 
+            multi-threading. This is because the application itself must create 
+            a few threads in order to communicate with the SCM. Since Visual 
+            Basic does not support threading, VB applications can not run as 
+            native NT service applications (VB5 supports "apartment model" 
+            threading, which is threading to a certain extent, but it is not 
+            <I>real</I> multi-threading.) 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Microsoft, realizing that 
+            this is a problem not only for Visual Basic applications, but 
+            <B>most</B> applications, developed a solution which works extremely 
+            well. They developed a small utility which is distributed with the 
+            Windows NT Resource Kit, and also available at the bottom of this 
+            page. The utility is called SRVANY.EXE and acts as a host (or 
+            service "wrapper") for your application. In other words, it becomes 
+            the service application which does all of the dirty work and 
+            communicates with the SCM for you. When it starts, it looks to the 
+            registry to find out where your application is located. If it finds 
+            it, it starts your application. The only drawback to using this 
+            utility is that when the SCM informs SRVANY to shut down, it uses 
+            the TerminateProcess() API to kill your VB application. This is a 
+            very crude way of shutting down an application. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The configuration of your 
+            application as a NT service is straight forward, but not nearly as 
+            easy as Windows 95. Before I show you the step-by-step instructions, 
+            it is important to understand what is going on. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; There are two programs 
+            Microsoft developed which pulls this trick off. The first, as I just 
+            mentioned, is SRVANY.EXE. SRVANY is a program which resides in your 
+            WINNT\SYSTEM32 folder, or the folder where your application resides. 
+            While in the end you may want to think of your application as a NT 
+            service, it's really this little gem that is the true service. When 
+            your service starts, it actually starts SRVANY, which starts your 
+            application. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The second program Microsoft 
+            developed is called INSTSRV.EXE. This program installs SRVANY as a 
+            NT service. It is a command-line driven program, and once used is no 
+            longer needed unless you wish to add another service which uses 
+            SRVANY, or you wish to un-install a previously added service. Keep 
+            it handy! 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; While the documentation 
+            provided with SRVANY does a good job detailing the steps involved in 
+            its use, here's a visual step-by-step guide to installing SRVANY 
+            based on a fictional application called "MicroSpud": 
+            <BLOCKQUOTE>Assumptions: 
+              <UL>
+                <LI>You are logged in as an Administrator. You cannot install a 
+                service otherwise 
+                <LI>Your VB application, MicroSpud, resides here: c:\Program 
+                Files\MicroSpud\mspud.exe 
+                <LI>You've installed both SRVANY.EXE and INSTSRV.EXE into 
+                MicroSpud's folder </LI></UL></BLOCKQUOTE><IMG 
+            alt="Install app using INSTSRV" border=0 height=255 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/wntsvc1.gif" 
+            width=397> 
+            <BLOCKQUOTE><BR><B>Step 1:</B> Install SRVANY.EXE as a service 
+              using INSTSRV.EXE 
+              <P></P></BLOCKQUOTE><IMG alt="Verify service was added" border=0 
+            height=232 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/wntsvc2.gif" 
+            width=420> 
+            <BLOCKQUOTE><BR><B>Step 2:</B> Verify that your service got added 
+              by bringing up your services applet (control panel) 
+              <P></P></BLOCKQUOTE><IMG alt="Configure service" border=0 height=334 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/wntsvc3.gif" 
+            width=288> 
+            <BLOCKQUOTE><BR><B>Step 3:</B> Configure your service's settings 
+              (defaults shown) </BLOCKQUOTE>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; At this point, your service 
+            has been created. However, if you were to try to start it now, it 
+            would fail. You next have to tell SRVANY where your VB application 
+            resides, so it can start it when the SCM starts SRVANY. Follow these 
+            steps to complete the installation of your new service: 
+            <P><IMG alt="Add a Parameters key" border=0 height=169 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/wntsvc4.gif" 
+            width=420> 
+            <BLOCKQUOTE><BR><B>Step 1:</B> Add a "Parameters" key: 
+              <OL>
+                <LI>Start your registry editor 
+                <LI>Find your service under <BR><FONT 
+                face=Courier>HKLM\SYSTEM\<BR>CurrentControlSet\Services\MicroSpud</FONT> 
+
+                <LI>Create a "Parameters" key </LI></OL>
+              <P></P></BLOCKQUOTE><IMG alt="Add an Application parameter" border=0 
+            height=188 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/wntsvc5.gif" 
+            width=420> 
+            <BLOCKQUOTE><BR><B>Step 2:</B> Add an "Application" value: 
+              <OL>
+                <LI>Open the "Parameters" key 
+                <LI>Create an "Application" string value (REG_SZ) within the 
+                "Parameters" key 
+                <LI>Edit "Application" and specify the full path of your app 
+                executable (including the extension) </LI></OL>
+              <P></P></BLOCKQUOTE><IMG alt="Add optional values?" border=0 
+            height=176 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/wntsvc6.gif" 
+            width=420> 
+            <BLOCKQUOTE><BR><B>Step 3:</B> Add optional values? <BR>While not 
+              necessary, you may wish to add optional values to the "Parameters" 
+              key 
+              <OL>
+                <LI>AppParameters (String) - Specify any parameters for your 
+                application 
+                <LI>AppDirectory (String) - Specify the current directory to use 
+                for your application </LI></OL></BLOCKQUOTE>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Congratulations! You have 
+            just successfully turned your Visual Basic application into a 
+            Windows NT service. At this point, you are probably anxious to test 
+            it out. So, shutdown NT and restart it! Your application will start 
+            prior to login and be already running long before your desktop 
+            appears. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; There are some other bits of 
+            information you should know about SRVANY and your new NT service 
+            application: (Note that MicroSpud is used throughout the examples 
+            for consistency) 
+            <UL>
+              <LI>The registry values are not case sensitive 
+              <LI>To un-install your service, use INSTSRV.EXE, eg: INSTSRV 
+              MicroSpud REMOVE 
+              <LI>There are three ways to <B>start</B> your service: 
+              <OL>
+                <LI>From the Services applet of the Control Panel 
+                <LI>Using the SC.EXE utility, eg: SC start MicroSpud 
+                <LI>Using the NET.EXE utility, eg: NET START MicroSpud </LI></OL>
+              <LI>There are three ways to <B>stop</B> your service: 
+              <OL>
+                <LI>From the Services applet of the Control Panel 
+                <LI>Using the SC.EXE utility, eg: SC stop MicroSpud 
+                <LI>Using the NET.EXE utility, eg: NET STOP MicroSpud </LI></OL>
+              <LI>When the service is stopped, it terminates the application via 
+              the WIN32 TerminateProcess() API. This is a drastic way to end an 
+              application. For example, it would not allow the application to 
+              prompt the user to save changes. Therefore, it is recommended to 
+              close the application <I>before</I> stopping the service. 
+              <LI>You may install SRVANY.EXE several times with different 
+              registry parameters (i.e. running different target applications) - 
+              just use a distinct service name for each instance (e.g. 
+              MicroSpud1, MicroSpud2 etc.) </LI></UL>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If your VB application 
+            interacts with the desktop, be sure to configure it to do so by 
+            clicking the Settings button for your service. You should also be 
+            aware of these programming considerations. Note that in order to 
+            trap the messages mentioned, you will need to use a utility such as 
+            SpyWorks from <A href="http://www.desaware.com/" 
+            target=_new>Desaware</A>. 
+            <UL>
+              <LI>For WIN32 graphical applications: when the currently logged-in 
+              user is logging-off, all WIN32 top-level windows receive 
+              WM_QUERYENDSESSION and WM_ENDSESSION messages. Some WIN32 
+              applications choose to terminate upon receipt of such messages. In 
+              order for your WIN32 application to survive logoff, it must not do 
+              that: instead, your windows procedure should call the default 
+              windows procedure on these messages. 
+              <LI>For WIN32 Console (i.e. character-mode) applications: when the 
+              currently logged-in user is logging-off, all Console applications 
+              receive a CTRL_LOGOFF_EVENT event from the Console. 
+              <LI>If your Console application has registered a Console event 
+              handler (via SetConsoleCtrlHandler), it must ignore 
+              CTRL_LOGOFF_EVENT in order to survive the logoff. </LI></UL>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Microsoft also advises you 
+            of the following: 
+            <UL>
+              <LI>If SRVANY fails to start your application, try specifying as 
+              current directory the directory where your application is 
+              installed (see "AppDirectory" registry key above). SRVANY may be 
+              running under an account different than the currently logged-on 
+              user therefore environment variables may be set differently: as a 
+              result, for example, the system might have been unable to find a 
+              DLL required for your application and running it from the 
+              application's directory might help. 
+              <LI>Due to a restriction enforced by Windows NT on services, the 
+              application can either be interactive (have a Console, read 
+              keyboard input etc.) or have network access (not both at the same 
+              time). </LI></UL>
+            <P><FONT size=+1>Service Dependencies </FONT>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An undocumented feature for 
+            SRVANY (which applies to any service, actually) you should know 
+            about is the "DependOnService" value. Suppose your service depends 
+            on other services. How does your service know that other services 
+            are available when your service starts? For example, let's say your 
+            service is a web server. You will want to make sure that TCP/IP is 
+            available before your service starts. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This binary value can be 
+            added to your service under the service key, along with the other 
+            values such as "DisplayName", "ObjectName", etc. Take a look at the 
+            following screen shot. It shows how I added a dependency for TCP/IP 
+            and the Event Log to my MicroSpud service. To find the name of the 
+            service to enter into the dialog box, use the key name from the 
+            registry for the service. For example, the key name under 
+            HKLM\SYSTEM\CurrentControlSet\Services for TCP/IP is "Tcpip", or for 
+            the event log you would enter "EventLog". For specifying more than 
+            one dependency, use 00 as a delimiter. This will show up as a period 
+            (.) in the ASCII display. 
+            <P><IMG alt="MicroSpud is dependent on TCP/IP and the Event Log" 
+            border=0 height=193 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/wntsvc7.gif" 
+            width=450> 
+            <P><FONT size=+1>Windows 95 and Windows NT Services </FONT>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This article focused on 
+            configuring your Visual Basic 4.0 or 5.0 application to run as a 
+            service using Windows 95 and Windows NT 3.51 or higher. With the 
+            release of Visual Basic 5.0 came new capabilities never available 
+            for VB programmers, however you still cannot create native NT 
+            services. According to <A href="http://www.desaware.com/" 
+            target=_new>Desaware</A>'s advertisements, their new SpyWorks 5.0 
+            product allows you to bypass SRVANY and create true Visual Basic NT 
+            services. I'll review this product (as well as a drop-in service 
+            OCX) and update this article in the future. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I hope you found this 
+            information useful. It is provided for free to readers of the 
+            Advanced Visual Basic web site (http://vb.duke.net). Reproduction in 
+            whole or part is prohibited. Your comments and feedback are welcome, 
+            however I'm afraid that I cannot provide technical support for 
+            SRVANY and INSTSRV. Please contact Microsoft technical support or 
+            search their knowledge base for help. 
+            <P><FONT size=+1>Download SRVANY </FONT>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; To download SRVANY.EXE, 
+            INSTSRV.EXE, and supporting documentation, click the following 
+            download link. It is the latest version at the time this article was 
+            written (Q2 1997) and supports Windows NT 3.51 and Windows NT 4.0. 
+            <P>&nbsp;<A href="http://vbwire.com/advanced/howto/srvany.zip"><IMG 
+            align=bottom border=0 height=16 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/dwnld.gif" 
+            width=16></A> &nbsp;&nbsp;<A 
+            href="http://vbwire.com/advanced/howto/srvany.zip">SRVANY.ZIP</A> 
+            (24k) 
+            <P><FONT size=+1>Related Links </FONT>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <A 
+            href="http://vbwire.com/advanced/howto/service2.asp">How-To Run Your 
+            Application as a Service: Part II</A> (8/97) 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <A 
+            href="http://msdn.microsoft.com/library/periodic/period98/html/VB98J1.HTM" 
+            target=_new>Creating an Agent NT Service with VB</A> (10/98) </FONT>
+            <P>
+            <FORM action=http://vbwire.com/newsletter.asp method=post><INPUT 
+            name=step type=hidden value=multi> 
+            <TABLE align=center bgColor=#97cdf9 border=0 cellPadding=0 
+            cellSpacing=0 width="100%">
+              <TBODY>
+              <TR>
+                <TD colSpan=4><IMG alt="" height=1 
+                  src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+                  width=1></TD></TR>
+              <TR>
+                <TD><IMG alt="" height=58 
+                  src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+                  width=1></TD>
+                <TD>
+                  <TABLE bgColor=#c7e4fc border=0 cellPadding=0 cellSpacing=0 
+                  width="100%">
+                    <TBODY>
+                    <TR>
+                      <TD><IMG alt="" height=58 
+                        src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+                        width=3></TD>
+                      <TD><FONT face=verdana,arial,helv size=-1><INPUT 
+                        name=list type=checkbox value=aspwire> <A 
+                        href="http://aspwire.com/"><B>ASP</B>Wire</A> <BR><INPUT 
+                        name=list type=checkbox value=cewire> <A 
+                        href="http://cewire.com/"><B>CE</B>Wire</A> 
+                      <BR></FONT></TD>
+                      <TD><FONT face=verdana,arial,helv size=-1><INPUT 
+                        name=list type=checkbox value=sqlwire> <A 
+                        href="http://sqlwire.com/"><B>SQL</B>Wire</A> <BR><INPUT 
+                        CHECKED name=list type=checkbox value=vbwire> <A 
+                        href="http://vbwire.com/"><B>VB</B>Wire</A> 
+                      <BR></FONT></TD>
+                      <TD><IMG alt="" height=2 
+                        src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+                        width=5></TD>
+                      <TD align=middle><IMG alt="Free Tech Newsletters" 
+                        border=0 height=13 
+                        src="Advanced Visual Basic How-To Run Your Application as a Service_files/freenewsletters.gif" 
+                        width=125><BR><INPUT name=email size=12 
+                        style="FONT-SIZE: 9pt" value="enter e-mail"><INPUT 
+                        name=Action type=hidden value=subscribe> <INPUT 
+                        align=absMiddle alt=Subscribe border=0 height=20 
+                        hspace=0 
+                        src="Advanced Visual Basic How-To Run Your Application as a Service_files/subscribe.gif" 
+                        type=image vspace=4 width=53> </TD></TR></TBODY></TABLE></TD>
+                <TD><IMG alt="" height=1 
+                  src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+                  width=1></TD></TR>
+              <TR>
+                <TD colSpan=4><IMG alt="" height=1 
+                  src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+                  width=1></TD></TR></TBODY></TABLE></FORM>
+            <TABLE border=0 cellPadding=3 cellSpacing=0 width="100%">
+              <TBODY>
+              <TR>
+                <TD bgColor=#97cdf9>
+                  <CENTER><FONT color=black face="Arial, Helvetica" 
+                  size=-1><B>internet.com</B> </FONT></CENTER></TD></TR>
+              <TR>
+                <TD bgColor=#c7e4fc vAlign=center>
+                  <CENTER><FONT face="Verdana, Arial, Helvetica" size=1><A 
+                  href="http://www.internet.com/sections/news.html">Internet 
+                  News</A> <A 
+                  href="http://www.internet.com/sections/stocks.html">Internet 
+                  Stocks</A> <A 
+                  href="http://www.internet.com/sections/it.html">Internet 
+                  Technology</A> <A 
+                  href="http://www.internet.com/sections/webdev.html">Web 
+                  Developer</A> <BR><A 
+                  href="http://www.internet.com/sections/marketing.html">Internet 
+                  Marketing</A> <A 
+                  href="http://www.internet.com/sections/isp.html">ISP</A> <A 
+                  href="http://www.internet.com/sections/downloads.html">Downloads</A> 
+                  <A 
+                  href="http://www.internet.com/sections/resources.html">Internet 
+                  Resources</A> <A 
+                  href="http://www.internet.com/sections/international.html">International</A> 
+                  <BR><A href="http://search.internet.com/">Search 
+                  internet.com</A> <A 
+                  href="http://www.internet.com/mediakit/">Advertising Info</A> 
+                  <A href="http://www.internet.com/corporate/">Corporate 
+                  Info</A> <A href="http://events.internet.com/">Internet Trade 
+                  Shows</A> </FONT></CENTER></TD></TR>
+              <TR>
+                <TD bgColor=#97cdf9>
+                  <CENTER><FONT color=black face="Arial, Helvetica" 
+                  size=-1><B>internet.commerce</B> </FONT></CENTER></TD></TR>
+              <TR>
+                <TD bgColor=#c7e4fc vAlign=center>
+                  <CENTER><FONT face="Verdana, Arial, Helvetica" size=1><A 
+                  href="http://www.internet.com/partners/index.html">Be a 
+                  Partner</A> <A href="http://software.internet.com/">Software 
+                  Store</A> <A 
+                  href="http://www.myhelpdesk.com/Membership/HomeVisitor.asp?AffiliateID=19901">Computer 
+                  Help</A> <A 
+                  href="http://ru.domainbank.net/refer.cfm?refer=iw1000">Register 
+                  a Domain</A><BR><A 
+                  href="http://ru.domainbank.net/affrefer.cfm?arefer=iw1000">Be 
+                  Domain Registrar</A> <A 
+                  href="http://www.hpcovision.com/">e-solutions</A> <A 
+                  href="http://jobs.internet.com/">Internet Jobs</A> <A 
+                  href="http://www.on24.com/">A/V Network</A> <A 
+                  href="http://www.mapquest.com/cgi-bin/ia_find?link=/b2b/b2b_homepage">Map 
+                  Your Website</A><BR><A 
+                  href="http://www.internet.com/postmaster.html">Rent E-mail 
+                  Lists</A> <A 
+                  href="http://www.fatbrain.com/home.html?from=YEJ244">Bookstore</A> 
+                  <A href="http://www.newsbureau.com/">Press Release dist.</A> 
+                  <A 
+                  href="http://click.avenuea.com/go/adclub_internet_060399mg_02/direct/01">Sell 
+                  Ad Space</A><BR><A 
+                  href="http://www.allnetresearch.com/">Internet Research</A> <A 
+                  href="http://www.internet.comvc.com/">Venture Capital</A> <A 
+                  href="http://www.newslinx.com/4linxinfo.html">Web 
+                  Publishing</A> <A href="http://www.planet-intra.com/">Build 
+                  Your Intranet</A><BR><A 
+                  href="http://www.exp.com/Affiliates?token=internet.com-u-c&amp;cat_id=7">Expert 
+                  Advice</A> <A 
+                  href="http://www.cyveillance.com/link/internet.asp">Get e-Biz 
+                  Intell.</A> <A 
+                  href="http://www.screamingmedia.net/alliance/internet.html">Content 
+                  for Websites</A> 
+            </FONT></CENTER></TD></TR></TBODY></TABLE></P></FONT></TD></TR></TBODY></TABLE></TD>
+    <TD><IMG height=1 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+      width=15> </TD>
+    <TD vAlign=top><IMG border=0 height=1 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+      width=115> 
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1>
+            <FORM action=/newsletter.asp method=post><IMG border=0 height=1 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+            width=110><BR>&nbsp;Free <A 
+            href="http://vbwire.com/newsletter.asp"><FONT 
+            color=#000000>Newsletter</FONT></A>&nbsp; </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc vAlign=center>&nbsp;<INPUT name=email size=12 
+            value="enter e-mail"><BR><FONT color=black 
+            face="Verdana, Arial, Helvetica" size=1>We offer a free weekly 
+            newsletter covering all news related to Visual Basic! Subscribe 
+            today! </FONT></TD></TR></TBODY></TABLE><INPUT name=siteno type=hidden 
+      value=0><INPUT name=step type=hidden value=2> </FORM>
+      <P>
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1><NOBR>&nbsp;Featured Book&nbsp;</NOBR> </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc>
+            <CENTER><IMG border=0 height=1 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+            width=110><BR><A 
+            href="http://banners.duke.net/clickthru.asp?siteID=402"><IMG 
+            alt="Buy Now!" border=0 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/1893115011.m.gif" 
+            vspace=2></A> </CENTER></TD></TR></TBODY></TABLE>
+      <P>
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1><NOBR>&nbsp;Featured Product&nbsp;</NOBR> </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc>
+            <CENTER><IMG border=0 height=1 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+            width=110><BR><A 
+            href="http://banners.duke.net/clickthru.asp?siteID=403"><IMG 
+            alt="Buy Now!" border=0 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/nortonantivirus5_box.gif" 
+            vspace=2></A> </CENTER></TD></TR></TBODY></TABLE><!--CNET Shopper --><BR>
+      <TABLE border=0 cellPadding=0 cellSpacing=0 width=125>
+        <TBODY>
+        <TR>
+          <TD align=middle bgColor=#006633 height=40 vAlign=center 
+            width=125><A 
+            href="http://service.bfast.com/bfast/click/mid1476905?siteid=7136741&amp;bfpage=index" 
+            target=_top><IMG alt="Compare prices from over 90 retailers!" 
+            border=0 height=38 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/shop-html-125-01a.gif" 
+            width=125></A></TD></TR>
+        <TR>
+          <FORM action=http://service.bfast.com/bfast/click/mid1476905><INPUT 
+          name=siteid type=hidden value=7136741><INPUT name=bfpage type=hidden 
+          value=searchbox> 
+          <TD align=middle bgColor=#ffffcc height=41 vAlign=center 
+            width=125><INPUT name=qt size=14><BR><INPUT border=0 height=15 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/shop-html-125-03.gif" 
+            type=image width=125> </TD></FORM></TR>
+        <TR>
+          <TD align=middle bgColor=#ffcc00 height=44 vAlign=bottom 
+            width=125><IMG border=0 height=1 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/mid1476905.gif" 
+            width=1 NOSAVE> <A 
+            href="http://service.bfast.com/bfast/click/mid1476905?siteid=7136741&amp;bfpage=index" 
+            target=_top><IMG alt="CNET Shopper.com. Click here." border=0 
+            height=40 
+            src="Advanced Visual Basic How-To Run Your Application as a Service_files/shop-html-125-04.gif" 
+            width=125></A></TD></TR></TBODY></TABLE></P></TD></TR></TR>
+  <TR>
+    <TD colSpan=4 vAlign=top><BR><IMG align=left border=0 height=5 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+      width=50> <!-- BEGIN LINKEXCHANGE CODE --><IFRAME frameBorder=0 height=60 
+      marginHeight=0 marginWidth=0 scrolling=no 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/showiframe.htm" 
+      width=468>
+					<a href="http://leader.linkexchange.com/223/X270773/clickle" target="_new"><img
+						width=468 height=60 border=0 ismap alt="" 
+						src="http://leader.linkexchange.com/223/X270773/showle?"></a>
+					</IFRAME><BR><IMG 
+      align=left border=0 height=5 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/blank.gif" 
+      width=50> <A href="http://leader.linkexchange.com/223/X270773/clicklogo" 
+      target=_new><IMG alt="" border=0 height=16 isMap 
+      src="Advanced Visual Basic How-To Run Your Application as a Service_files/lelogo.gif" 
+      width=468></A> <BR><!-- END LINKEXCHANGE CODE --></TD></TR>
+  <TR>
+    <TD><BR>&nbsp;&nbsp;<A 
+      href="http://vbwire.com/advanced/howto/service.asp#top" 
+      target=_self><B><FONT color=#ffffff face="Arial, Helvetica" size=1>Back to 
+      top</FONT></B></A> </TD>
+    <TD vAlign=center><BR><FONT color=#000000 face="Verdana, Geneva" 
+      size=-2>&nbsp;&nbsp;&nbsp; Copyright 1999 internet.com Corp. All rights 
+      reserved. <A href="http://www.internet.com/corporate/legal.html">Legal 
+      Notices,</A> <A 
+      href="http://www.internet.com/corporate/reprints.html">Reprints.</A> 
+      </FONT></TD></TR></TBODY></TABLE></BODY></HTML>

@@ -1,0 +1,751 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0045)http://vbwire.com/advanced/howto/service2.asp -->
+<HTML><HEAD><TITLE>Advanced Visual Basic: How-To Run Your Application as a Service: Part II</TITLE>
+<META content="text/html; charset=windows-1252" http-equiv=Content-Type>
+<META content="VBWire - Visual Basic News &amp; Information Source" 
+name=description>
+<META 
+content="visual basic, visual basic news, vb, vbasic, freeware, shareware, downloads, tutorials, winapi, news, wire, visual, basic, programmer, program, programming, vb, vb4, vb5, vb6, vb7, vb8, vb9, asp, ocx, vbx, ado, dao, odbc, rdo, vbscript, vba, dcom, ole, com, dna, jet, dll, win api, decompiling, decompiler, active server pages, sql server, dbgrid, msvb, avb, advanced, developer, technical, vbscript, performance, tuning, ole, activex, agent, headlines" 
+name=keywords>
+<META content="Copyright 1999 devWire.com. http://vbwire.com/copyright.asp" 
+name=copyright>
+<STYLE>@import url( ../ie.css );
+</STYLE>
+
+<SCRIPT language=JavaScript>
+<!-- 
+	function desktopNews(url)
+	{
+		newWin = window.open ('/desktop.asp','desktop','scrollbars,resizable,width=180,height=400')
+	}
+
+	function CheckFrames()
+	{
+		if (self.parent != self) {
+			parent.location = 'http://vbwire.com/';
+		}
+	}
+
+	function go(s)
+	{
+		if (s.options[s.selectedIndex].value != "none")
+		{
+			top.location = s.options[s.selectedIndex].value
+		}
+	}
+
+	if (navigator.userAgent.indexOf('MSIE 3') != -1)
+	{
+		document.write ('<body bgcolor="#ffffff" text="#000000" link="#6699ff" vlink="#3399ff" background="/images/back.gif" marginwidth=6 leftmargin=6 rightmargin=0 onLoad="CheckFrames()">');
+	}
+	else
+	{
+		document.write ('<body bgcolor="#ffffff" text="#000000" link="#054BBB" vlink="#006342" background="/images/back.gif" marginwidth=6 leftmargin=6 rightmargin=0 onLoad="CheckFrames()">');
+	}
+
+	function fz(c)
+	{
+		if (c <= 9)
+			c = "0" + c;
+		return c;
+	}
+	
+	function isSummertime(at)
+	{
+		var myDate = new Date
+		var myYear = myDate.getYear()
+		var d1 = new Date(myYear,3,5);
+		var d2 = new Date(myYear,9,25);
+
+		if ( (at >= d1.getTime()) && (at <= d2.getTime()) )
+			return true;
+	}
+	
+	function getSwatchTime(mode)
+	{
+		var myDate = new Date
+		var location = -480;
+		var h = myDate.getHours();
+		var m = myDate.getMinutes();
+		var s = myDate.getSeconds();
+		var mo = -480;
+		var td = new Date;
+		var at = td.getTime();
+		
+		if (isSummertime(at)) mo += 60;
+		
+		at += (-mo * 60000);
+		var iTime = Math.floor((h * 3600 + ((m - mo + 60) * 60) + s) * 1000 / 86400);
+		if (iTime >= 1000)
+			iTime -= 1000;
+		else if (iTime < 0)
+			iTime += 1000;
+	
+		var ad = new Date(at);
+		var date = "" + fz(ad.getDate()) + "." + fz(ad.getMonth() + 1) + "." + ad.getYear();
+		
+		if (mode == 1)
+			return iTime;
+		else
+			return date;
+	}
+//-->
+</SCRIPT>
+
+<META content="MSHTML 5.00.2314.1000" name=GENERATOR></HEAD>
+<BODY>
+<TABLE border=0 cellPadding=0 cellSpacing=0 width=735>
+  <TBODY>
+  <TR>
+    <TD colSpan=4 vAlign=top><IMG align=left border=0 height=5 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+      width=50> <A href="http://banners.duke.net/clickthru.asp?siteID=101"><IMG 
+      alt="Please visit our sponsors." border=1 height=60 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/bluesky.gif" 
+      width=468></A> </TD></TR>
+  <TR>
+    <TD vAlign=top><IMG height=1 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+      width=128> <A href="http://vbwire.com/" target=_top><IMG 
+      alt="Go to the VBWire home page" border=0 height=26 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/logo.gif" 
+      width=113></A> <A href="http://www.internet.com/"><IMG border=0 height=15 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/icom.gif" 
+      width=96></A><BR>
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1>
+            <FORM action=/search.asp method=post>&nbsp;Search VBWire&nbsp; 
+            </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc vAlign=center>&nbsp;<INPUT maxLength=50 name=q 
+            size=12> </TD></TR></TBODY></TABLE><INPUT name=step type=hidden value=2> 
+      </FORM>
+      <P><FONT face="Arial, Helv" size=-1>&nbsp;<FONT color=#97cdf9 
+      face="Arial, Helv"><B>NEWS OPTIONS</B></FONT> <BR>&nbsp;<A 
+      href="http://vbwire.com/index.asp"><FONT color=#ffffff>Current 
+      News</FONT></A> <!--
+			<br>
+			&nbsp;<a href="/headlines.asp"><font color="#FFFFFF">Headlines</font></a>
+--><BR>&nbsp;<A href="http://vbwire.com/archive.asp"><FONT 
+      color=#ffffff>News Archive</FONT></A> <BR>&nbsp;<A 
+      href="javascript:desktopNews();" 
+      onmouseout="window.status=''; return true" 
+      onmouseover="window.status='Desktop news'; return true"><FONT 
+      color=#ffffff>Desktop News</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/agent.asp"><FONT color=#ffffff>Hear the 
+      News</FONT></A> <BR>&nbsp;<A href="http://vbwire.com/mobile/"><FONT 
+      color=#ffffff>Mobile News</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/companies.asp"><FONT color=#ffffff>By 
+      Company</FONT></A> <!--
+			<br>
+			&nbsp;<a href="http://ru.vbwire.com/"><font color="#FFFFFF">Russian Version</font></a>
+-->
+      <P>&nbsp;<FONT color=#97cdf9 face="Arial, Helv"><B>RESOURCES</B></FONT> 
+      <BR>&nbsp;<A href="http://vbchat.com/chatnow?1"><FONT color=#ffffff 
+      face="Arial, Helv">Chat with</FONT></A> <A 
+      href="http://vbchat.com/chatnow?1"><IMG border=0 height=9 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/1.gif"></A> 
+      <A href="http://vbchat.com/chatnow?1"><FONT color=#ffffff 
+      face="Arial, Helv">users</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/about.asp"><FONT color=#ffffff 
+      face="Arial, Helv">About VBWire</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/advanced/"><FONT color=#ffffff 
+      face="Arial, Helv">Advanced VB</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/new.asp"><FONT color=#ffffff 
+      face="Arial, Helv">What's New?</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/feedback.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Feedback</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/link.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Link to VBWire</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/links.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Links, Resources</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/newsletter.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Newsletter</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/stats.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Live Stats</FONT></A> 
+      <P>&nbsp;<FONT color=#97cdf9 face="Arial, Helv"><B>SERVICES</B></FONT> 
+      <BR>&nbsp;<A href="http://vbwire.com/advertising.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Advertising</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/addnews.asp"><FONT color=#ffffff 
+      face="Arial, Helv"><B>Add Your News</B></FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/affiliates.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Be an Affiliate</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/clicks.asp"><FONT color=#ffffff 
+      face="Arial, Helv">VBWire Clicks!</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/jobs.asp"><FONT color=#ffffff 
+      face="Arial, Helv">JobFinder</FONT></A> <BR>&nbsp;<A 
+      href="http://vbwire.com/recommend.asp"><FONT color=#ffffff 
+      face="Arial, Helv">Tell a Friend</FONT></A> 
+      <P>&nbsp;<FONT color=#97cdf9 face="Arial, Helv"><B>OUR SITES</B></FONT> 
+      <BR>&nbsp;<A href="http://aspwire.com/"><FONT color=#ffffff 
+      face="Arial, Helv">ASPWire</FONT></A> <BR>&nbsp;<A 
+      href="http://cewire.com/"><FONT color=#ffffff 
+      face="Arial, Helv">CEWire</FONT></A> <BR>&nbsp;<A 
+      href="http://sqlwire.com/"><FONT color=#ffffff 
+      face="Arial, Helv">SQLWire</FONT></A> 
+      <P>
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1><NOBR>&nbsp;Sponsors&nbsp;</NOBR> </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc>
+            <CENTER><A 
+            href="http://banners.duke.net/clickthru.asp?siteID=400"><IMG 
+            alt="Please visit our sponsors." border=0 height=30 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/vbce.gif" 
+            vspace=2 width=100></A><BR><A 
+            href="http://banners.duke.net/clickthru.asp?siteID=401"><IMG 
+            alt="Please visit our sponsors." border=0 height=30 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/sqlwire-ani.gif" 
+            vspace=2 width=100></A><BR><FONT face=Verdana,Arial,Helv size=1><A 
+            href="http://vbwire.com/advanced/howto/partners.asp"><I>More...</I></A></FONT> 
+            </CENTER></TD></TR></TBODY></TABLE></FONT><BR><FONT color=#ffffff 
+      face=Verdana,Arial,Helv size=1>&nbsp;<FONT color=yellow size=-1><B>Live 
+      Stats:</B></FONT> <BR>&nbsp;VBWire has <BR>&nbsp;generated over 
+      <BR>&nbsp;<B>399569</B> Free <BR>&nbsp;click-thrus and <BR>&nbsp;counting! 
+      <BR>&nbsp;<I><A href="http://vbwire.com/stats.asp"><FONT 
+      color=#ffffff>More...</FONT></A></I> </FONT>
+      <P>&nbsp;<A 
+      href="http://msdn.microsoft.com/vbasic/community/topsite1.asp"><IMG 
+      alt="Microsoft Visual Basic Top Site Award" border=0 height=50 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/topsite.gif" 
+      width=100></A> </P></TD>
+    <TD vAlign=top width=472><IMG border=0 height=1 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+      width=472> 
+      <TABLE border=0 cellPadding=2 cellSpacing=0>
+        <TBODY>
+        <TR>
+          <TD width=2>&nbsp;</TD>
+          <TD vAlign=top><FONT face=Verdana,Arial,Helv size=-1>
+            <TABLE border=0 cellPadding=2 cellSpacing=0 width="100%">
+              <TBODY>
+              <TR bgColor=#97cdf9>
+                <TD align=left><FONT face=Verdana,Arial,Helv 
+                  size=1><B>Advanced Visual Basic </B></FONT></TD>
+                <TD align=right><FONT face=Verdana,Arial,Helv size=1><A 
+                  href="http://vbwire.com/advanced/">Home</A> | <A 
+                  href="http://vbwire.com/advanced/new.asp">What's New</A> | <A 
+                  href="http://vbwire.com/advanced/comments.asp">Comments</A> | 
+                  <A href="http://vbwire.com/">VB News</A> &nbsp; </FONT></TD></TR>
+              <TR bgColor=#c7e4fc>
+                <TD colSpan=2>
+                  <CENTER><FONT face=Verdana,Arial,Helv size=1><B><A 
+                  href="http://vbwire.com/advanced/howto/">How-To's</A> | <A 
+                  href="http://vbwire.com/advanced/bestofkb.asp">Best of KB</A> 
+                  | <A href="http://vbwire.com/advanced/com.asp">COM</A> | <A 
+                  href="http://vbwire.com/advanced/threads.asp">Threading</A> | 
+                  <A href="http://vbwire.com/advanced/tuning.asp">Tuning</A> | 
+                  <A href="http://vbwire.com/advanced/approved.asp">Approved</A> 
+                  | <A 
+                  href="http://vbwire.com/cgi-win/winerror.exe">WinError</A> 
+                  </B></FONT></CENTER></TD></TR></TBODY></TABLE>
+            <P><FONT face=Verdana,Arial,Helv size=+1><B><U>How-To</U> Run Your 
+            Application as a Service: Part II</B> </FONT><BR><FONT 
+            face=Verdana,Arial,Helv size=-1>by Chris J. Duke (August, 1997--<A 
+            href="http://vbwire.com/advanced/howto/service2.asp#march98">Updated 
+            March, 1998</A>) 
+            <P><IMG align=left alt=Services border=0 height=58 hspace=5 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/services.gif" 
+            width=54> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This article is the 
+            third in the "How-To" series exclusively by Advanced Visual Basic. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <A 
+            href="http://vbwire.com/advanced/howto/service.asp">Last month I 
+            introduced</A> the use of SRVANY (available in the Windows NT 
+            resource kit) as a means to run your Visual Basic application as a 
+            service. I briefly mentioned that there was another way to do it, in 
+            the form of an ActiveX OCX developed by Microsoft. As it turns out, 
+            there are two other ways as well. In this article, I'll introduce 
+            these additional methods that you can make an educated decision on 
+            which method is best for your situation. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; First, let's get a real good 
+            overview of what's out there. There are four options, but which one 
+            is best? 
+            <P>
+            <TABLE border=0 cellPadding=0 cellSpacing=0 width="100%">
+              <TBODY>
+              <TR>
+                <TH align=left bgColor=#97cdf9 vAlign=top><FONT 
+                  face=Arial,Helv size=-1>Method </FONT></TH>
+                <TH align=left bgColor=#97cdf9 vAlign=top><FONT 
+                  face=Arial,Helv size=-1>Price </FONT></TH>
+                <TH align=left bgColor=#97cdf9 vAlign=top><FONT 
+                  face=Arial,Helv size=-1>Size &nbsp;&nbsp; </FONT></TH>
+                <TH align=left bgColor=#97cdf9 vAlign=top><FONT 
+                  face=Arial,Helv size=-1>Compat </FONT></TH>
+                <TH align=left bgColor=#97cdf9 vAlign=top><FONT 
+                  face=Arial,Helv size=-1>Availability </FONT></TH>
+              <TR bgColor=#c7e4fc>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>SRVANY.EXE 
+                  &nbsp;&nbsp; </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>$100 (US) 
+                  &nbsp;&nbsp; </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>50k (w\ 
+                  INSTSRV.EXE) </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>VB4/5 </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>MS NT Resource 
+                  Kit </FONT></TD></TR>
+              <TR bgColor=#e1f2ff>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>NT Service 
+                  Control Module </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>FREE </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>34k </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>VB4/5 </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>MSDN Library 
+                  </FONT></TD></TR>
+              <TR bgColor=#c7e4fc>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>VB Source Code 
+                  </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>FREE </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>1k </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>VB5 </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>MS Knowledge Base 
+                  </FONT></TD></TR>
+              <TR bgColor=#e1f2ff>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>SpyWorks 5.0 
+                  </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>$249 (US) 
+                </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>? </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>VB5 </FONT></TD>
+                <TD vAlign=top><FONT face=Arial,Helv size=-1>Desaware, Inc. 
+                  </FONT></TD></TR></TBODY></TABLE>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; What is amazing is that 
+            prior to Visual Basic 5.0, there weren't many options -- just one, 
+            in fact. Although the new Microsoft OCX should work in the 32-bit 
+            version of Visual Basic 4.0, it wasn't available prior to v5.0. Now, 
+            with Visual Basic 5.0, there are several other options available to 
+            us. Let's take a look at them. 
+            <P><B>SRVANY</B> 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; While I often repeat myself 
+            in telephone conversations, especially after staying up until the 
+            wee hours of the morning writing articles for AVB, I try not to 
+            on-line. So, if you are interested in how SRVANY works, take a look 
+            at <A href="http://vbwire.com/advanced/howto/service.asp">my July 
+            1997 article</A>. It goes into great detail on using SRVANY to turn 
+            your Visual Basic application into a service. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; What I didn't get into, 
+            however, are the real downsides to using SRVANY. To begin with, 
+            Microsoft's licensing for distribution of the two key elements 
+            (SRVANY.EXE and INSTSRV.EXE) are a little hazy. Since SRVANY is part 
+            of the NT Resource Kit (RK), it included with Microsoft's rather 
+            harsh licensing terms: 
+            <P>
+            <CENTER>
+            <TABLE border=0 cellPadding=0 cellSpacing=0 width="90%">
+              <TBODY>
+              <TR>
+                <TD><FONT face=Courier>REDISTRIBUTION 
+                  LICENSES<BR>-----------------------<BR>Unfortunately the 
+                  Resource Kit team is unable to provide licenses to 
+                  redistribute one or more Resource Kit utilities to customers 
+                  who do not have the same Resource Kit. Remember that the 
+                  Resource Kit already provides a site license, which means that 
+                  you can freely copy the Resource Kit utilities within your 
+                  company (see license agreement for legal details).
+                  <P>Love,<BR><A href="mailto:billg@microsoft.com">Bill</A> 
+                  </P></FONT></TD></TR></TBODY></TABLE></CENTER>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reading that, it is clear 
+            that in order to use SRVANY in your own application, you have to 
+            make sure every user (outside of your own company) has a copy of the 
+            NT RK. This seems a little harsh to me, since prior to Visual Basic 
+            5.0 it was the only way to get around a Microsoft limitation -- 
+            where service applications have to be so tightly bound to the 
+            service control manager (SCM). Note that this was the redistribution 
+            clause for the RK from NT 4.0 -- I believe the license agreement 
+            prior to this one was a little bit friendlier (Bill was more 
+            humble?). 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Also, while SRVANY allowed 
+            your application to run as a service, <I>your application was not 
+            running as a service</I>. SRVANY was the application that was 
+            actually running as the service application, communicating with the 
+            SCM. Your application was shelled by SRVANY -- and SRVANY terminated 
+            (ugly!) your application when the SCM informed SRVANY to stop. 
+            Furthermore, your application could not respond to pause/continue 
+            requests from the services control panel applet. Nevertheless, there 
+            are other options now available, even for developers who are still 
+            using Visual Basic 4.0. 
+            <P><B>NT Service Control Module</B> 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Microsoft strikes again! But 
+            who knew about it? Amazingly enough, <A 
+            href="http://msdn.microsoft.com/" target=_new>MSDN</A> subscribers 
+            had access to a very little known gem since January of this year. It 
+            still seems like no one knows about it. That's a shame for Visual 
+            Basic developers, because I personally feel it's their best bet! One 
+            of the reasons might be because it's a multi-step process to get it. 
+            Read on! 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Last year, Mauricio Ordóñez 
+            (Microsoft Consulting Services) created an ActiveX control called 
+            "NTSVC.OCX" for the purpose of replacing the use of SRVANY, for the 
+            reasons stated above. The intended audience? <I>You</I>, the Visual 
+            Basic developer. How is it that very few people know about it? 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If you have the MSDN Library 
+            CD-ROM, search for "NTSRVOCX". All the information is there, 
+            complete with documentation and Visual C++ source code. As opposed 
+            to SRVANY's confusing distribution clause, there appears to be 
+            nothing stated against redistributing the OCX with your application. 
+            The catch? No support. Since you get the full C++ source code, 
+            however, you at least have the means to support it yourself. A 
+            Knowledge Base article is available at Microsoft which basically 
+            says the same thing. It is article <A 
+            href="http://support.microsoft.com/support/kb/articles/Q170/8/83.asp" 
+            target=_new>Q170883</A>. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The first hurdle you have to 
+            get over is getting the source code. The MSDN license agreement 
+            prohibits me from re-distributing it, so you'll have to shell out 
+            some money for a <A href="http://msdn.microsoft.com/" 
+            target=_new>MSDN</A> subscription, which includes the MSDN Library 
+            on CD-ROM. While it may cost you more than you would like, the MSDN 
+            subscription is well worth it for Visual Basic developers. Not only 
+            do you get the full Visual Basic 5.0 documentation in electronic 
+            form (and searchable), you also get full documentation for all other 
+            Microsoft development languages (such as Visual C++ / J++) and 
+            hundreds (if not thousands) of technical articles such as the one 
+            being referred to right now. 
+            <P><A name=march98><B>Update: September, 1997: Now that MSDN Online 
+            is free (after registering), you can obtain the source code <A 
+            href="http://premium.microsoft.com/msdn/library/techart/msdn_ntsrvocx.htm" 
+            target=_new>for free</A>. 
+            <P>Update: March, 1998: The above link keeps changing courtesy of 
+            Microsoft (the link now works as of 3/2/98). Also, the link to the 
+            source on the page has an error (a space before the .EXE) which 
+            makes it rather difficult to download. If you are interested in the 
+            <A href="http://vbwire.com/advanced/howto/ntsrvocx.exe">source</A> 
+            (which includes the documentation) or the <A 
+            href="http://vbwire.com/advanced/howto/ntsrvocx.zip">compiled 
+            OCX</A>, just click away! I promise not to change <I>my</I> links. 
+            </B>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Next, once you get the 
+            source code, you have to make the OCX. That's right, VB Kids, you 
+            get the Visual C++ source code, but you don't get the OCX (I think 
+            this was done to make us Visual Basic developers sweat since we 
+            normally have it easier than Visual C++ developers). But wait! All 
+            you have is Visual C++ 5.0? It won't compile without some tweaking 
+            (I had a friend of mine fix it). An AVB reader noted, "All it took 
+            was to change a variable called 'default' (which is now reserved) to 
+            something else, e.g. 'def'". If you have Visual C++ 4.0, you'll be 
+            okay. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Now that you have the 
+            ActiveX control, NTSVC.OCX, just plop it on one of your forms, 
+            follow the excellent documentation, and you're set. It really only 
+            takes 10-15 lines of code to get it going and is very straight 
+            forward, even if you have never dealt with SRVANY or developing a 
+            Visual C++ service application. Like I said, the hardest part of 
+            this method is getting the OCX. Should Microsoft make this OCX 
+            available for re-distribution, it will be here. The key word there 
+            is "should" :) 
+            <P><B>VB Source Code</B> 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Strike three for Microsoft? 
+            With SRVANY, each user supposedly needs a NT Resource Kit License. 
+            With the OCX, you need a MSDN Library subscription. Both methods 
+            cost money. This third method is completely free! The source code is 
+            entirely in Visual Basic 5.0 using callbacks and the Win32 API. The 
+            code and documentation is all on-line in a Microsoft Knowledge Base 
+            article. It's free to get, and free to use. So, what's the catch 
+            this time (there's always a catch)? 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The catch? I'm so glad you 
+            asked. Just read the Knowledge Base article. It's article <A 
+            href="http://support.microsoft.com/support/kb/articles/q175/9/48.asp" 
+            target=_new>Q175948</A>. Here's an excerpt: 
+            <BLOCKQUOTE><I>Microsoft does not currently recommend running 
+              Visual Basic applications as Microsoft Windows NT Services because 
+              they may exhibit unstable behavior when installed and run as 
+              Microsoft Windows NT Services. Microsoft Visual Basic 4.0 does not 
+              support Callbacks and neither Microsoft Visual Basic 4.0 or 
+              Microsoft Visual Basic 5.0 is thread-safe. This behavior is by 
+              design. </I></BLOCKQUOTE>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; There you have it! The 
+            article goes on to give you the complete source code (in Visual 
+            Basic 5.0) to pull it off. It's interesting that Microsoft starts 
+            off telling you it is such a bad idea, but then has complete source 
+            code to do it. The article does state the nasty things that can 
+            happen (all very minor, in my opinion) when using this method, and 
+            does state a work around -- using the ActiveX control as stated 
+            above. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; While Microsoft recommends 
+            against using the Visual Basic 5.0 method of turning your 
+            application into a service, it's actually better than using the 
+            ActiveX control. The reasons are because you have total control over 
+            the source code, and you don't have to manage a separate (difficult 
+            to understand) Visual C++ project. Just play it safe, and your 
+            Visual Basic application shouldn't encounter any problems when 
+            running as a service. There are some good tips in the Microsoft 
+            Knowledge Base article, such as making your application 
+            non-interactive, and reporting errors to the NT event logs or your 
+            own log files. Should you need to interact with your service 
+            application, create a separate application as many other services 
+            have done (WebSite, IIS, WebBoard, SQL Server, and many other mail, 
+            FTP and chat servers). 
+            <P><B>SpyWorks 5.0</B> 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Lastly, I have included a 
+            method that I'm afraid I know very little about. Daniel Appleman's 
+            company, <A href="http://www.desaware.com/" 
+            target=_new>Desaware</A>, recently released an update to their 
+            popular Visual Basic add-on called "SpyWorks". SpyWorks, like Dan's 
+            popular Visual Basic books, allows Visual Basic developers to take 
+            their applications places they never could before. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An addition to SpyWorks 5.0, 
+            Dynamic Export Technology allows you to export functions from your 
+            Visual Basic created ActiveX DLL's. With this technology, Visual 
+            Basic developers can create export function libraries, control panel 
+            applets, Internet ISAPI filters, and make true NT Services. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I have not had time to 
+            explore this last method, but I thought it would be better to 
+            mention it than to not mention it at all. If I had to guess, I would 
+            say that SpyWorks 5.0 will allow you to achieve results similar to 
+            using the Visual Basic source code, or perhaps more stable such as 
+            the ActiveX control. Give it a try and let me know how it works out 
+            for you! 
+            <P><FONT size=+1>Services: Part II </FONT>
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Whew! Needless to say, there 
+            are now many ways to turn your Visual Basic 4.0 and 5.0 applications 
+            into Windows NT services. The method you decide to choose is up to 
+            you, but my recommendation is to use the ActiveX control or take 
+            your chances by using the Visual Basic source code. 
+            <P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I hope you found this 
+            information useful. It is provided for free to readers of the 
+            Advanced Visual Basic web site. Reproduction in whole or part is 
+            prohibited. Your comments and feedback are welcome, however I'm 
+            afraid that I cannot provide technical support for any of the 
+            methods or products mentioned. Please contact Microsoft technical 
+            support, search their knowledge base for help, or check out <A 
+            href="http://vbchat.com/" target=_new>VBChat</A>. </FONT>
+            <P>
+            <FORM action=http://vbwire.com/newsletter.asp method=post><INPUT 
+            name=step type=hidden value=multi> 
+            <TABLE align=center bgColor=#97cdf9 border=0 cellPadding=0 
+            cellSpacing=0 width="100%">
+              <TBODY>
+              <TR>
+                <TD colSpan=4><IMG alt="" height=1 
+                  src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+                  width=1></TD></TR>
+              <TR>
+                <TD><IMG alt="" height=58 
+                  src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+                  width=1></TD>
+                <TD>
+                  <TABLE bgColor=#c7e4fc border=0 cellPadding=0 cellSpacing=0 
+                  width="100%">
+                    <TBODY>
+                    <TR>
+                      <TD><IMG alt="" height=58 
+                        src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+                        width=3></TD>
+                      <TD><FONT face=verdana,arial,helv size=-1><INPUT 
+                        name=list type=checkbox value=aspwire> <A 
+                        href="http://aspwire.com/"><B>ASP</B>Wire</A> <BR><INPUT 
+                        name=list type=checkbox value=cewire> <A 
+                        href="http://cewire.com/"><B>CE</B>Wire</A> 
+                      <BR></FONT></TD>
+                      <TD><FONT face=verdana,arial,helv size=-1><INPUT 
+                        name=list type=checkbox value=sqlwire> <A 
+                        href="http://sqlwire.com/"><B>SQL</B>Wire</A> <BR><INPUT 
+                        CHECKED name=list type=checkbox value=vbwire> <A 
+                        href="http://vbwire.com/"><B>VB</B>Wire</A> 
+                      <BR></FONT></TD>
+                      <TD><IMG alt="" height=2 
+                        src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+                        width=5></TD>
+                      <TD align=middle><IMG alt="Free Tech Newsletters" 
+                        border=0 height=13 
+                        src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/freenewsletters.gif" 
+                        width=125><BR><INPUT name=email size=12 
+                        style="FONT-SIZE: 9pt" value="enter e-mail"><INPUT 
+                        name=Action type=hidden value=subscribe> <INPUT 
+                        align=absMiddle alt=Subscribe border=0 height=20 
+                        hspace=0 
+                        src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/subscribe.gif" 
+                        type=image vspace=4 width=53> </TD></TR></TBODY></TABLE></TD>
+                <TD><IMG alt="" height=1 
+                  src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+                  width=1></TD></TR>
+              <TR>
+                <TD colSpan=4><IMG alt="" height=1 
+                  src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+                  width=1></TD></TR></TBODY></TABLE></FORM>
+            <TABLE border=0 cellPadding=3 cellSpacing=0 width="100%">
+              <TBODY>
+              <TR>
+                <TD bgColor=#97cdf9>
+                  <CENTER><FONT color=black face="Arial, Helvetica" 
+                  size=-1><B>internet.com</B> </FONT></CENTER></TD></TR>
+              <TR>
+                <TD bgColor=#c7e4fc vAlign=center>
+                  <CENTER><FONT face="Verdana, Arial, Helvetica" size=1><A 
+                  href="http://www.internet.com/sections/news.html">Internet 
+                  News</A> <A 
+                  href="http://www.internet.com/sections/stocks.html">Internet 
+                  Stocks</A> <A 
+                  href="http://www.internet.com/sections/it.html">Internet 
+                  Technology</A> <A 
+                  href="http://www.internet.com/sections/webdev.html">Web 
+                  Developer</A> <BR><A 
+                  href="http://www.internet.com/sections/marketing.html">Internet 
+                  Marketing</A> <A 
+                  href="http://www.internet.com/sections/isp.html">ISP</A> <A 
+                  href="http://www.internet.com/sections/downloads.html">Downloads</A> 
+                  <A 
+                  href="http://www.internet.com/sections/resources.html">Internet 
+                  Resources</A> <A 
+                  href="http://www.internet.com/sections/international.html">International</A> 
+                  <BR><A href="http://search.internet.com/">Search 
+                  internet.com</A> <A 
+                  href="http://www.internet.com/mediakit/">Advertising Info</A> 
+                  <A href="http://www.internet.com/corporate/">Corporate 
+                  Info</A> <A href="http://events.internet.com/">Internet Trade 
+                  Shows</A> </FONT></CENTER></TD></TR>
+              <TR>
+                <TD bgColor=#97cdf9>
+                  <CENTER><FONT color=black face="Arial, Helvetica" 
+                  size=-1><B>internet.commerce</B> </FONT></CENTER></TD></TR>
+              <TR>
+                <TD bgColor=#c7e4fc vAlign=center>
+                  <CENTER><FONT face="Verdana, Arial, Helvetica" size=1><A 
+                  href="http://www.internet.com/partners/index.html">Be a 
+                  Partner</A> <A href="http://software.internet.com/">Software 
+                  Store</A> <A 
+                  href="http://www.myhelpdesk.com/Membership/HomeVisitor.asp?AffiliateID=19901">Computer 
+                  Help</A> <A 
+                  href="http://ru.domainbank.net/refer.cfm?refer=iw1000">Register 
+                  a Domain</A><BR><A 
+                  href="http://ru.domainbank.net/affrefer.cfm?arefer=iw1000">Be 
+                  Domain Registrar</A> <A 
+                  href="http://www.hpcovision.com/">e-solutions</A> <A 
+                  href="http://jobs.internet.com/">Internet Jobs</A> <A 
+                  href="http://www.on24.com/">A/V Network</A> <A 
+                  href="http://www.mapquest.com/cgi-bin/ia_find?link=/b2b/b2b_homepage">Map 
+                  Your Website</A><BR><A 
+                  href="http://www.internet.com/postmaster.html">Rent E-mail 
+                  Lists</A> <A 
+                  href="http://www.fatbrain.com/home.html?from=YEJ244">Bookstore</A> 
+                  <A href="http://www.newsbureau.com/">Press Release dist.</A> 
+                  <A 
+                  href="http://click.avenuea.com/go/adclub_internet_060399mg_02/direct/01">Sell 
+                  Ad Space</A><BR><A 
+                  href="http://www.allnetresearch.com/">Internet Research</A> <A 
+                  href="http://www.internet.comvc.com/">Venture Capital</A> <A 
+                  href="http://www.newslinx.com/4linxinfo.html">Web 
+                  Publishing</A> <A href="http://www.planet-intra.com/">Build 
+                  Your Intranet</A><BR><A 
+                  href="http://www.exp.com/Affiliates?token=internet.com-u-c&amp;cat_id=7">Expert 
+                  Advice</A> <A 
+                  href="http://www.cyveillance.com/link/internet.asp">Get e-Biz 
+                  Intell.</A> <A 
+                  href="http://www.screamingmedia.net/alliance/internet.html">Content 
+                  for Websites</A> 
+            </FONT></CENTER></TD></TR></TBODY></TABLE></P></FONT></TD></TR></TBODY></TABLE></TD>
+    <TD><IMG height=1 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+      width=15> </TD>
+    <TD vAlign=top><IMG border=0 height=1 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+      width=115> 
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1>
+            <FORM action=/newsletter.asp method=post><IMG border=0 height=1 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+            width=110><BR>&nbsp;Free <A 
+            href="http://vbwire.com/newsletter.asp"><FONT 
+            color=#000000>Newsletter</FONT></A>&nbsp; </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc vAlign=center>&nbsp;<INPUT name=email size=12 
+            value="enter e-mail"><BR><FONT color=black 
+            face="Verdana, Arial, Helvetica" size=1>We offer a free weekly 
+            newsletter covering all news related to Visual Basic! Subscribe 
+            today! </FONT></TD></TR></TBODY></TABLE><INPUT name=siteno type=hidden 
+      value=0><INPUT name=step type=hidden value=2> </FORM>
+      <P>
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1><NOBR>&nbsp;Featured Book&nbsp;</NOBR> </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc>
+            <CENTER><IMG border=0 height=1 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+            width=110><BR><A 
+            href="http://banners.duke.net/clickthru.asp?siteID=402"><IMG 
+            alt="Buy Now!" border=0 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/1861002432.m.gif" 
+            vspace=2></A> </CENTER></TD></TR></TBODY></TABLE>
+      <P>
+      <TABLE border=0 cellPadding=3 cellSpacing=0 width="95%">
+        <TBODY>
+        <TR>
+          <TD bgColor=#97cdf9><FONT color=black face="Arial, Helvetica" 
+            size=-1><NOBR>&nbsp;Featured Product&nbsp;</NOBR> </FONT></TD></TR>
+        <TR>
+          <TD bgColor=#c7e4fc>
+            <CENTER><IMG border=0 height=1 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+            width=110><BR><A 
+            href="http://banners.duke.net/clickthru.asp?siteID=403"><IMG 
+            alt="Buy Now!" border=0 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/vsourcesafe_v6_box.gif" 
+            vspace=2></A> </CENTER></TD></TR></TBODY></TABLE><!--CNET Shopper --><BR>
+      <TABLE border=0 cellPadding=0 cellSpacing=0 width=125>
+        <TBODY>
+        <TR>
+          <TD align=middle bgColor=#006633 height=40 vAlign=center 
+            width=125><A 
+            href="http://service.bfast.com/bfast/click/mid1476905?siteid=7136741&amp;bfpage=index" 
+            target=_top><IMG alt="Compare prices from over 90 retailers!" 
+            border=0 height=38 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/shop-html-125-01a.gif" 
+            width=125></A></TD></TR>
+        <TR>
+          <FORM action=http://service.bfast.com/bfast/click/mid1476905><INPUT 
+          name=siteid type=hidden value=7136741><INPUT name=bfpage type=hidden 
+          value=searchbox> 
+          <TD align=middle bgColor=#ffffcc height=41 vAlign=center 
+            width=125><INPUT name=qt size=14><BR><INPUT border=0 height=15 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/shop-html-125-03.gif" 
+            type=image width=125> </TD></FORM></TR>
+        <TR>
+          <TD align=middle bgColor=#ffcc00 height=44 vAlign=bottom 
+            width=125><IMG border=0 height=1 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/mid1476905.gif" 
+            width=1 NOSAVE> <A 
+            href="http://service.bfast.com/bfast/click/mid1476905?siteid=7136741&amp;bfpage=index" 
+            target=_top><IMG alt="CNET Shopper.com. Click here." border=0 
+            height=40 
+            src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/shop-html-125-04.gif" 
+            width=125></A></TD></TR></TBODY></TABLE></P></TD></TR></TR>
+  <TR>
+    <TD colSpan=4 vAlign=top><BR><IMG align=left border=0 height=5 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+      width=50> <!-- BEGIN LINKEXCHANGE CODE --><IFRAME frameBorder=0 height=60 
+      marginHeight=0 marginWidth=0 scrolling=no 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/showiframe.htm" 
+      width=468>
+					<a href="http://leader.linkexchange.com/663/X270773/clickle" target="_new"><img
+						width=468 height=60 border=0 ismap alt="" 
+						src="http://leader.linkexchange.com/663/X270773/showle?"></a>
+					</IFRAME><BR><IMG 
+      align=left border=0 height=5 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/blank.gif" 
+      width=50> <A href="http://leader.linkexchange.com/663/X270773/clicklogo" 
+      target=_new><IMG alt="" border=0 height=16 isMap 
+      src="Advanced Visual Basic How-To Run Your Application as a Service Part II_files/lelogo.gif" 
+      width=468></A> <BR><!-- END LINKEXCHANGE CODE --></TD></TR>
+  <TR>
+    <TD><BR>&nbsp;&nbsp;<A 
+      href="http://vbwire.com/advanced/howto/service2.asp#top" 
+      target=_self><B><FONT color=#ffffff face="Arial, Helvetica" size=1>Back to 
+      top</FONT></B></A> </TD>
+    <TD vAlign=center><BR><FONT color=#000000 face="Verdana, Geneva" 
+      size=-2>&nbsp;&nbsp;&nbsp; Copyright 1999 internet.com Corp. All rights 
+      reserved. <A href="http://www.internet.com/corporate/legal.html">Legal 
+      Notices,</A> <A 
+      href="http://www.internet.com/corporate/reprints.html">Reprints.</A> 
+      </FONT></TD></TR></TBODY></TABLE></BODY></HTML>

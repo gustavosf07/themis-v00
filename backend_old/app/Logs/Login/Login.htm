@@ -1,0 +1,38 @@
+<HTML>
+<HEAD>
+<!-
+/****************************************************************************************/
+/* Pagina : login.htm									*/
+/* Funcion: ingreso de usuario y password						*/
+/* Relizado por: Gustavo San Felipe							*/
+/* Fecha : 28/03/2003									*/
+/* Objetivo: Proyecto SGL - UNLM							*/
+/* Comentario: 	La pagina presenta dos cuadros de texto para ingresar los datos corresp	*/
+/*		y envia los mismos a la pagina conectar.php. Si los datos del usuario   */
+/*		son correcto ,se accede al sistema caso contrario, se muestra un mensaje*/
+/*		de error y se debe volver a ingresar los datos				*/
+/****************************************************************************************/
+->
+<LINK REL="stylesheet" Type="text/css" HREF="../Estilos/themis2.css">
+</HEAD>
+<BODY bgcolor='darkblue'>
+<HR>
+<FORM action="../Conectar/Conectar.php" method="post" >
+  <div align="left">
+    <p><FONT size=3 Face="Times New Roman, Times, serif" COLOR="WHITE"><em><strong>Acceso 
+      al Sistema</strong></em></FONT> </p>
+  </div>
+  <TABLE>
+<TR>
+      <TD width="33"><FONT SIZE=1><img src="../Imagenes/INFO.GIF"></FONT></TD>
+      <TD width="74">
+<Input type=text name=usr size=10 CLASS="SmallFonts"></TD></TR>
+<TR><TD><FONT SIZE=1><img src="../Imagenes/ICON_KEY.jpg"></FONT></TD><TD><Input type=password name=pwd size=10 CLASS="SmallFonts"></TD></TR>
+</TABLE>
+<TABLE>
+<TR><TD><Input type=submit name=cmdEnviar value='Conectar' CLASS="SmallFonts"></TD>
+<TD><Input type=Reset name=cmdCancelar value='Cancelar' CLASS="SmallFonts"></TD></TR>
+</TABLE>
+</FORM>
+</BODY>
+</HTML>

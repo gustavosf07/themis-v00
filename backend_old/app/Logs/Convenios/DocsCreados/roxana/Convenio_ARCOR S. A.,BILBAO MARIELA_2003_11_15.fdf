@@ -1,0 +1,29 @@
+%FDF-1.2
+%‚„œ”
+1 0 obj
+<< /FDF
+<< /Fields
+[
+<< /V (S/PEDIDO DE QUIEBRA CONTRA BONAFIDE S.A.) /T (txCaratula) >>
+<< /V (ROXANA MATURO) /T (txAbogado) >>
+<< /V (ARCOR S. A.,BILBAO MARIELA) /T (txCliente) >>
+<< /V (20) /T (txTomo) >>
+<< /V (12) /T (txFolio) >>
+<< /V ( Representar al cliente por pedido de quiebra ) /T (txLabor) >>
+<< /V ( 10.000 pesos) /T (txHonorario) >>
+<< /V ( 10 por ciento por demoras en el pago.) /T (txPlusHonorario) >>
+<< /V (CORDOBA 1230) /T (txcDirec) >>
+<< /V (CAPITAL FEDERAL) /T (txdCiudad) >>
+<< /V (Capital Federal) /T (txteProvincia) >>
+<< /V (Cordoba 5426) /T (txtfLetrado) >>
+<< /V (Palomar) /T (txtgCiudad) >>
+<< /V (Buenos Aires) /T (txthProvincia) >>
+]
+/F (c:\\apache\\htdocs\\Themis\\Convenios\\DocsCreados\\Convenio.pdf)>>
+>>
+endobj
+trailer
+<<
+/Root 1 0 R
+>>
+%%EOF

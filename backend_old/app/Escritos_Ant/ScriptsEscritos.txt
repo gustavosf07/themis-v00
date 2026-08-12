@@ -1,0 +1,102 @@
+/*Tabla Tipo de Escrito. Es paramétrica*/
+CREATE TABLE `ESC_TipoEscrito` (
+`idTipo` int not null,
+`Tipo_escrito` varChar(10) NOT NULL, 
+`Descripcion` varChar(100) NOT NULL,
+`fecAlta` TIMESTAMP(14), 
+`fecUmod` TIMESTAMP(14), 
+`usrAlta` INT, 
+`usrUmod` INT,
+UNIQUE (`idTipo`)
+) TYPE = InnoDB
+COMMENT = 'tabla de Tipos de Escritos';
+
+#
+# Volcar la base de datos para la tabla `ESC_TipoEscrito`
+#
+
+INSERT INTO ESC_TipoEscrito (idTipo,tipo_escrito, Descripcion, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (100,'ACUM', 'Acumulacion', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_TipoEscrito (idTipo,tipo_escrito, Descripcion, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (101, 'CACUM', 'Consciente acumulación', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_TipoEscrito (idTipo,tipo_escrito, Descripcion, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (102, 'L6716', 'Pago Ley 6716',null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_TipoEscrito (idTipo,tipo_escrito, Descripcion, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (103, 'PACUMS', 'Pedido de acumulación de sucesiones', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_TipoEscrito (idTipo,tipo_escrito, Descripcion, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (104, 'PE', 'Poder especial', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_TipoEscrito (idTipo,tipo_escrito, Descripcion, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (105, 'PG', 'Poder General', null,null,null,null);
+
+/* Tabla de Escritos */
+CREATE TABLE `ESC_Codigo_Relleno` (
+`idRelleno` INT NOT NULL, 
+`Tipo` VARCHAR(10) NOT NULL,
+`subtipo` VARCHAR(10) NOT NULL,  
+`Relleno` varChar(100) not null,
+`fecAlta` TIMESTAMP(14), 
+`fecUmod` TIMESTAMP(14), 
+`usrAlta` INT, 
+`usrUmod` INT,
+UNIQUE (`idRelleno`)
+) TYPE = InnoDB
+COMMENT = 'Tabla de Escritos';
+/*
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, Relleno, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (101, 'ACUM', '01', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (102, 'ACUM', '02', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (103, 'ACUM', '03', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (104, 'ACUM', '04', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (105, 'ACUM', '05', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (106, 'ACUM', '06', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (107, 'ACUM', '07', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (108, 'ACUM', '08', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (100, 'ACUM', '10', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (100, 'ACUM', '10', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (100, 'ACUM', '10', null,null,null,null);
+
+#********************************************************
+INSERT INTO ESC_Codigo_Relleno (idRelleno,Tipo, subTipo, fecAlta, fecUmod, usrAlta, usrUmod) 
+VALUES (100, 'ACUM', '10', null,null,null,null);
+*/

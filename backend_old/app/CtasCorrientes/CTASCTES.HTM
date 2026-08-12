@@ -1,0 +1,50 @@
+<!-- 
+/****************************************************************************************/
+/* Pagina ctas ctes.htm															*/
+/* Funcion: Presentar el menu de opciones para ctas ctes						*/
+/* Relizado por: Roxana Maturo														*/
+/* Fecha : 10/08/03																	*/
+/* Objetivo: Proyecto SGL - UNLM														*/
+/* Comentario: 	Se abre despues de seleccionar de la pagina de menu principal la opcion */
+/*		ctasctes.										*/
+/****************************************************************************************/
+-->
+<html>
+<head>
+<title>Themis - Administracion de Clientes</title>
+<link rel="stylesheet"  href="../Estilos/themis1.css" type="text/css">
+<script language = "JavaScript">
+var contents = true;
+</script>
+</head>
+<body onLoad="parent.der.location.href='CtaCteFrame.htm' ;return true;">
+<body>
+Menu Principal<BR>
+<HR>
+<table>
+ <tr><td><img src="../Imagenes/VINE180.GIF" longdesc="../Imagenes/VINE180.GIF"></td><td><Font Class="item1">Cuentas Corrientes</Font></td>  </tr>  
+
+</table>
+<table>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="formCtaCte.php" target="bottomFrame"><Font Class="submenu">Alta 
+      en Cuenta Cte.</Font></a></td>
+  </tr>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="formCobro.php" target="bottomFrame"><Font Class="submenu">Ingresar 
+      Cobro </Font></a></td>
+  </tr>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="lstCliente.php" target="bottomFrame"><Font Class="submenu">Listado 
+      de situaci&oacute;n</Font></a></td>
+  </tr>
+</table>
+
+<table>
+<tr><td><img src="../Imagenes/VINE180.GIF" longdesc="../Imagenes/VINE180.GIF"></td><td><a name="02" href="../Menu/Menu.php" target="izq"><Font Class="smallfonts">Volver al Menu Principal</Font></a></td>  </tr>
+</table>
+</body>
+</html>

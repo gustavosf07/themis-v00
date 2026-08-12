@@ -1,0 +1,43 @@
+BODY
+{
+    BACKGROUND-COLOR: darkblue;
+    COLOR: white
+}
+A:link
+{
+    COLOR: #33ccff;
+    FONT-FAMILY: Arial;
+    FONT-SIZE: 8pt;
+    TEXT-DECORATION: none
+}
+A:active
+{
+    COLOR: #ff0000;
+    FONT-FAMILY: Arial;
+    FONT-SIZE: 8pt;
+    TEXT-DECORATION: none
+}
+A:visited
+{
+    COLOR: #33ccff;
+    FONT-FAMILY: Arial;
+    FONT-SIZE: 8pt;
+    TEXT-DECORATION: none
+}
+.menuppal
+{
+    FONT-FAMILY: Arial, 'MS Sans Serif', Tahoma, Verdana;
+    FONT-SIZE: 10pt
+}
+.submenu
+{
+    COLOR: lime;
+    FONT-FAMILY: Arial, 'MS Sans Serif', Tahoma, Verdana;
+    FONT-SIZE: 8pt
+	}
+.item
+{
+	FONT-FAMILY: Tahoma, Arial, 'Microsoft Sans Serif', Verdana;
+	FONT-SIZE: 8pt;
+	color: #00CCFF;
+}

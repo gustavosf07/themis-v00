@@ -1,0 +1,43 @@
+.titulo {
+	FONT-WEIGHT: bold; FONT-SIZE: 18px; FONT-STYLE: oblique; FONT-FAMILY: Arial, Helvetica, sans-serif; TEXT-ALIGN: justify
+}
+.texto {
+	FONT-SIZE: 12px; FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.titulo1 {
+	FONT-WEIGHT: bold;
+	FONT-SIZE: 24px;
+	TEXT-TRANSFORM: capitalize;
+	FONT-FAMILY: "Times New Roman", Times, serif;
+	font-style: normal;
+	color: #3366CC;
+	background-repeat: no-repeat;
+	background-image: none;
+	background-color: #FFFFFF;
+
+
+
+}
+.titulo2 {
+	FONT-WEIGHT: bold;
+	FONT-SIZE: 12px;
+	TEXT-TRANSFORM: uppercase;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	TEXT-DECORATION: underline;
+	background-color: #FFFFFF;
+	color: #99CC99;
+
+}
+
+.fila1 {
+	background-color: #FFFFCC;
+	}
+.fila2 {
+	background-color: #FFCC99;
+	
+	}.fila3 {
+	background-color: #9999FF;
+}
+.fila4 {
+	background-color: #99CCFF;
+}

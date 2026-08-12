@@ -1,0 +1,54 @@
+<!-- 
+/****************************************************************************************/
+/* Pagina CasosExpedientes.htm															*/
+/* Funcion: Presentar el menu de opciones para casos-expedientes						*/
+/* Relizado por: Gustavo San Felipe														*/
+/* Fecha : 21/07/2003																	*/
+/* Objetivo: Proyecto SGL - UNLM														*/
+/* Comentario: 	Se abre despues de seleccionar de la pagina de menu principal la opcion */
+/*		casos-expedientes.	Desde aqui se accede a la pagina accCasExp.php la cual 		*/
+/*		determina cual accion se ha seleccionado.										*/
+/****************************************************************************************/
+-->
+<html>
+<head>
+<title>Themis - Administracion de Causas</title>
+<link rel="stylesheet"  href="../Estilos/themis1.css" type="text/css">
+</head>
+
+<body onLoad="parent.der.location.href='CausasFrame.htm' ;return true;">
+Menu Principal<BR>
+<HR>
+<table>
+<tr><td><img src="../Imagenes/VINE180.GIF" longdesc="../Imagenes/VINE180.GIF"></td>
+    <td><Font Class="item1">Causas</Font></td>
+  </tr>
+</table>
+<table>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accCausa.php?accion=0" target="bottomFrame"><Font Class="submenu">Abrir Causa</Font></a></td></tr>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accCausa.php?accion=1" target="bottomFrame"><Font Class="submenu">Consulta de Causa</Font></a></td></tr>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accCausa.php?accion=2" target="bottomFrame"><Font Class="submenu">Agregar Testigo</Font></a></td></tr>
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accCausa.php?accion=3" target="bottomFrame"><Font Class="submenu">Consultar Testigo</Font></a></td></tr>
+
+<tr><TD>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+    <td> <img src="../Imagenes/Tilde_Verde.gif" width="14" height="10" longdesc="../Imagenes/Tilde_Verde.gif"></td>
+    <td><a href="accCausa.php?accion=4" target="bottomFrame"><Font Class="submenu">Seguimiento de Causa</Font></a></td></tr>
+</table>
+
+
+</table>
+<table>
+<tr><td> <img src="../Imagenes/VINE180.GIF" longdesc="../Imagenes/VINE180.GIF"></td><td><a name="03" href="../Menu/Menu.php" target="izq"><Font Class="smallfonts">Volver al Menu Principal</Font></a></td>  </tr>
+
+</table>
+
+</body>
+</html>
