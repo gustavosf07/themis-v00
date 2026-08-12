@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : CasExpListaClientes.php														*/
 /* Funcion: Muestra un listado de clientes para realizar la consulta					*/
@@ -35,10 +35,10 @@ if(!isset($_SESSION['PHPSESSID']))
 }
 ?>
 
-     <form action="ConsExpCliente.php?titulo=" <? echo $titulo; ?> method="post" name="frmConExpCli">
+     <form action="ConsExpCliente.php?titulo=" <?php  echo $titulo; ?> method="post" name="frmConExpCli">
     <table>
 		<tr>
-			<td><img src="../Imagenes/Cliente1.gif" border="no"></td><td><? include ('../Include/CboClientesExpediente.php'); ?></td>
+			<td><img src="../Imagenes/Cliente1.gif" border="no"></td><td><?php  include ('../Include/CboClientesExpediente.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>

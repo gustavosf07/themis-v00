@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updCliente.php																	*/
 /* Funcion: actualiza los datos del cliente seleccionado 					*/

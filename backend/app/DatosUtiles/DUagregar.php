@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :DUAagregar.php															*/
 /* Funcion: Ingreso de datos en la base datos utiles en el sistema				*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Modulo: cboProv.php									*/
 /* Funcion : arma y muestra un combobox(pulldown) con las provincias		*/

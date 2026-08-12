@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : DUmodificar.php															*/
 /* Funcion: opcion para buscar segun la categoria de  tipo de datos utiles cargados								*/

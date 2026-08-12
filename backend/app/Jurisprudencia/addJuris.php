@@ -1,4 +1,4 @@
-<?
+<?php 
 /**********************************************************/
 /* Modulo :addJursi.php									*/
 /* Funcion: da de alta a la web seleccionada				*/

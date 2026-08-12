@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboClientesCausa.php																*/
 /* Funcion: Muestra en un combobox los clientes que tienen causa asociada											*/

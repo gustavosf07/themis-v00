@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updTestigo.php																		*/
 /* Funcion: actualiza los datos del  testigo seleccionado 							*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboCaratulas.php															*/
 /* Funcion: Muestra en un combobox los caratulas de los expedientes existentes			*/

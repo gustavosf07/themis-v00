@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboCausaIngreso.php															*/
 /* Funcion: Muestra en un combobox los Nros Expedientes que no han sido agregado en la causa		*/

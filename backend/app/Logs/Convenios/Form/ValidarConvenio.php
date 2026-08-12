@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :ValidarValConvenio.php														*/
 /* Funcion: Valida los campos a ingresar obligatorios									*/
@@ -41,21 +41,21 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
 
-<? 
+<?php  
 	$err1 = 0;
 	if($_POST['idExpediente']=='null') {
 		$err1 = 1;
 	}
 	$err2 = 0;
-	if(ereg("^[ ]*$",$_POST['labor'])) {
+	if(preg_match('/^\s*$/', )) {
 		$err2 = 1;
 	}
 	$err3 = 0;
-	if(ereg("^[ ]*$",$_POST['honorario'])) {
+	if(preg_match('/^\s*$/', )) {
 		$err3 = 1;
 	}
 	$err4 = 0;
-	if(ereg("^[ ]*$",$_POST['plusHonorario'])) {
+	if(preg_match('/^\s*$/', )) {
 		$err4 = 1;
 	}	
 	$suma=$err1+$err2+$err3+$err4;
@@ -64,31 +64,31 @@ if(!isset($_SESSION['PHPSESSID']))
 		<strong class="tituloConvenio">	Control de Datos Ingresados:<br> 
 		<HR>
 		<BR>
-<?
+<?php 
 		if( $err1 != 0) {
 ?>
 			<font color="#FF0000"><strong>Debe Seleccionar una <em>Causa</em>.</strong></font>
 			<BR>
-<? 
+<?php  
 		}
 		if($err2!=0) {
 ?>
 			<font color="#FF0000"><strong>Debe Ingresar el texto correspondiente a <em>Labor</em></strong></font>
 			<BR>
-<? 
+<?php  
 		}
 		if($err3!=0) {
 ?>
 			<font color="#FF0000"><strong>Debe Ingresar el texto correspondiente a <em>Honorarios</em></strong></font>
 			<BR>
-<? 
+<?php  
 		}
 		if($err4!=0) {
 ?>
 			<font color="#FF0000"><strong>Debe Ingresar el texto correspondiente a <em>Plus Honorarios</em></strong></font>
 			<BR>
 
-<?
+<?php 
 		}
 	}
 	else
@@ -96,7 +96,7 @@ if(!isset($_SESSION['PHPSESSID']))
 ?>
 <BR>
 </table>
-<?/*
+<?php /*
 	echo "<a href=\"ImprimirConvenio.php?recup_honorario={$_POST['honorario']}&
 											 recup_labor={$_POST['labor']}&
 											 recup_plusHonorario={$_POST['plusHonorario']}&
@@ -108,7 +108,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <TABLE>
 <TR>
 <TD>
-<?
+<?php 
 	echo "<a href=\"../ConvenioCompletar.php?recup_honorario={$_POST['honorario']}&
 											 recup_labor={$_POST['labor']}&
 											 recup_plusHonorario={$_POST['plusHonorario']}&

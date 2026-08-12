@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : Calendario.php																*/
 /* Funcion: Muestra un almanaque con el mes actual										*/
@@ -47,7 +47,7 @@ if(!isset($_GET["dia"]))
 }
 else
 {
-	$dia=$HTTP_GET_VARS["dia"];
+	$dia=$_GET["dia"];
 }
 
 if(!isset($_GET["mes"]))
@@ -118,19 +118,19 @@ else
 <TR align='center'><TD colspan=7>
 
 <TABLE>
-<TR><TD><A href="calendario.php?<? echo "mes=".$mes."&anio=".($anio-1); ?>"> <IMAGE SRC='../imagenes/Flech_D_izq.gif' border=0></A></TD>
-<TD><CENTER><FONT CLASS="mediumFonts"> <? echo $anio ?></FONT></CENTER></TD>
-<TD><A href="calendario.php?<? echo "mes=".$mes."&anio=".($anio+1); ?> "><IMAGE SRC='../imagenes/Flech_D_der.gif'  border=0 ></A></TD></TR>
-<?
+<TR><TD><A href="calendario.php?<?php  echo "mes=".$mes."&anio=".($anio-1); ?>"> <IMAGE SRC='../imagenes/Flech_D_izq.gif' border=0></A></TD>
+<TD><CENTER><FONT CLASS="mediumFonts"> <?php  echo $anio ?></FONT></CENTER></TD>
+<TD><A href="calendario.php?<?php  echo "mes=".$mes."&anio=".($anio+1); ?> "><IMAGE SRC='../imagenes/Flech_D_der.gif'  border=0 ></A></TD></TR>
+<?php 
 	$anio_prox=$anio;
 	$anio_ante=$anio;
 
 	if($mes==12) $anio_prox=$anio+1;
 	else if($mes==1)$anio_ante=$anio-1;
 ?>
-<TR><TD><A href="calendario.php?<? echo "mes=".($mes-1)."&anio=".$anio_ante; ?>" ><IMAGE SRC='../imagenes/Flech_D_izq.gif' border=0></A></TD>
-<TD><B><FONT CLASS="mediumFonts"><? echo nombre_mes($mes); ?></FONT></B></TD>
-<TD><A href="calendario.php?<? echo "mes=" .($mes+1)."&anio=".$anio_prox ; ?>"><IMAGE SRC='../imagenes/Flech_D_der.gif'  border=0 ></A></TD></TR>
+<TR><TD><A href="calendario.php?<?php  echo "mes=".($mes-1)."&anio=".$anio_ante; ?>" ><IMAGE SRC='../imagenes/Flech_D_izq.gif' border=0></A></TD>
+<TD><B><FONT CLASS="mediumFonts"><?php  echo nombre_mes($mes); ?></FONT></B></TD>
+<TD><A href="calendario.php?<?php  echo "mes=" .($mes+1)."&anio=".$anio_prox ; ?>"><IMAGE SRC='../imagenes/Flech_D_der.gif'  border=0 ></A></TD></TR>
 </TABLE>
 
 <TR align='center' class="filaTipoHead">
@@ -142,7 +142,7 @@ else
 <TD><FONT CLASS="mediumFonts" COLOR=WHITE><B>V</B></FONT></TD>
 <TD><FONT CLASS="mediumFonts" COLOR=WHITE><B>S</B></FONT></TD>
 </TR>
-<?
+<?php 
 	for($semana=1;$semana<=6 && $dia_mes<=$dias_mes;$semana++)
 	{
 	    echo "<TR align='center'>";

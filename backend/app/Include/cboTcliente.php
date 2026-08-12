@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Modulo: cboTcliente.php																*/
 /* Funcion : arma y muestra un combobox(pulldown) con los tipos de cliente			*/

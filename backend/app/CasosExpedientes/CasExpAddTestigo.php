@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :CasExpAddTestigo.php															*/
 /* Funcion: Ingreso de datos para dar de alta un Testigo para un expediente				*/
@@ -46,7 +46,7 @@ if(!isset($_SESSION['PHPSESSID']))
 
 <body>
 <img src="../Imagenes/ico103.jpg" width="34" height="38" border="no"> <font class="titulo"> 
-<? echo echo "Agregar Testigo";
+<?php  echo echo "Agregar Testigo";
 			if ($accion >=0 )
 				echo "<HR>"; 
 		?></font> 

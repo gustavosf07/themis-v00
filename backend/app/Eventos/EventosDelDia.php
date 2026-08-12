@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : eventosDelDia.php															*/
 /* Funcion: Muestra los eventos que se hay creado para la fecha que se recibe como para	*/
@@ -94,9 +94,9 @@ else
 			<LINK REL="stylesheet" Type="text/css" HREF="../estilos/themis2.css">
 			</HEAD>
 			<BODY>
-			<FONT Class="titulo">Eventos del día <? echo $fecEvTitulo; ?></FONT>
+			<FONT Class="titulo">Eventos del día <?php  echo $fecEvTitulo; ?></FONT>
 			<HR>
-			<?
+			<?php 
 			if ( mysql_num_rows($resultado) != 0)
 			{
 			?>
@@ -109,7 +109,7 @@ else
    				<TD ><FONT  Class="mediumFonts" >Hora Evento</FONT></TD>
   				<TD ><FONT  Class="mediumFonts" >Alarma</FONT></TD>
 				</TR>
-				<?
+				<?php 
 				$i=0;
 				while($row=mysql_fetch_array($resultado))
 				{
@@ -146,7 +146,7 @@ else
 				 }
 				?>
 				</TABLE>
-				<?
+				<?php 
 			}
 			echo "<FONT class=\"mediumFonts\">Se registraron ". mysql_num_rows($resultado) ." eventos</FONT>";			
 			mysql_close($link);
@@ -159,7 +159,7 @@ else
 ?>
 <Br>
 <A href="../Menu/Menu.php" target="izq"><img src="../Imagenes/volverMenu.gif" width="89" height="11" border="no"></A> 
-<?
+<?php 
 	}
 ?>
 </BODY>

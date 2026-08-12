@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : convenios.php																																			*/
 /* Funcion: Formulario  ayuda: Convenios         */

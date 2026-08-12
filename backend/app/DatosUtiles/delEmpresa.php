@@ -1,4 +1,4 @@
-<?
+<?php 
 /******************************************************************************************************/
 /* Pagina : DelEmpresa.php																						*/
 /* Funcion: Elimina la empresa selecionada de la base de datos													*/

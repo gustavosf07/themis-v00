@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modifJuris.php															*/
 /* Funcion: modifica la web seleccionada										*/
@@ -94,10 +94,10 @@ $StrSql = $select . $from .$where .$idJuris;
 Modificar Datos de la Web</font> 
 <form action="../jurisprudencia/updJuris.php" method="post">
 		<table>
-			<tr><td class="filaTipo4">Cliente Nª:  </td><TD><input  name="idJuris" type="text" value="<? echo $idJuris ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
-			<tr><td class="filaTipo4">Web:</td><td><input name="web" type="text" size="50" maxlength="50" class="cuadroTexto" value="<? echo $web; ?>"></td></tr>
+			<tr><td class="filaTipo4">Cliente Nª:  </td><TD><input  name="idJuris" type="text" value="<?php  echo $idJuris ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
+			<tr><td class="filaTipo4">Web:</td><td><input name="web" type="text" size="50" maxlength="50" class="cuadroTexto" value="<?php  echo $web; ?>"></td></tr>
             <TR><TD valign="top" class="filaTipo3">Observación:</TD>
-			<TD><textarea name="observacion" cols="50" rows="5" class="cuadrotexto"><? echo $observacion; ?></textarea></TD></TR>
+			<TD><textarea name="observacion" cols="50" rows="5" class="cuadrotexto"><?php  echo $observacion; ?></textarea></TD></TR>
 
         </table>
 

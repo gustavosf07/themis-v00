@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsTestigosClie.php 														*/
 /* Funcion: Consulta los Testigos por cliente   										*/
@@ -88,12 +88,12 @@ $StrSqlCli="select ApyNom from CLI_Clientes where idCliente = ". $idCliente ;
 </head>
 <body>
 <img src="../Imagenes/ico42.jpg" width="43" height="39"> <font class="titulo"> 
-<? echo $titulo;
+<?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?> </font> <img src="../Imagenes/ConsTestigClie.gif" border="no"> <br><Font face=Tahoma size=2><BR>
 </FONT><Font size=2><font color="#000099" size="4"><strong>Cliente:</strong></font></FONT><Font face=Tahoma size=2><font color="#000099" size="4"><strong><font color="#669966" size="2"> 
-</font><font color="#669966"><? echo strtoupper($cliente)?> </font></strong></font></FONT> 
+</font><font color="#669966"><?php  echo strtoupper($cliente)?> </font></strong></font></FONT> 
 <br><br>
 
 <font color="#000099" size="4" face="Times New Roman, Times, serif"><strong>Testigos:</strong></font> 
@@ -109,7 +109,7 @@ $StrSqlCli="select ApyNom from CLI_Clientes where idCliente = ". $idCliente ;
 			
 			</TR>
 
-<? 
+<?php  
 			while($rcsTestigo = mysql_fetch_array($resultado))
 			{
 				if($i==0)
@@ -135,8 +135,8 @@ $StrSqlCli="select ApyNom from CLI_Clientes where idCliente = ". $idCliente ;
 			}
 ?>
 			</TABLE>
-			<FONT  Class="SmallFonts"><? echo  mysql_num_rows($resultado); ?> registros encontrados</Font>
-   		 <? mysql_close($link1) ?>
+			<FONT  Class="SmallFonts"><?php  echo  mysql_num_rows($resultado); ?> registros encontrados</Font>
+   		 <?php  mysql_close($link1) ?>
 <BR>
 <BR><BR>
 <a href="accCausa.php?accion=3"><img src="../Imagenes/volver.gif" border="no"></a> 

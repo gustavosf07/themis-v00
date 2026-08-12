@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updEF.php																	*/
 /* Funcion: actualiza los datos de LA ENTIDAD FINANCIERA 					*/

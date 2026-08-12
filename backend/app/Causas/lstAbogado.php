@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : lstUsuarios.php															*/
 /* Funcion: Consulta los expedientes por usuario										*/
@@ -38,17 +38,17 @@ if(!isset($_SESSION['PHPSESSID']))
  {
 ?>
 	<form action="ConsCausaUsuario.php" method="post" >
-	<input type="hidden" name="titulo" value="<? echo $titulo ?>">
+	<input type="hidden" name="titulo" value="<?php  echo $titulo ?>">
 	<table>
 		<tr>	
 			
       <td valign="top"><strong><em><font size="4">Abogado:</font></em></strong></td>
-			<td><? include ('../Include/CboUsuarios.php'); ?></td>
+			<td><?php  include ('../Include/CboUsuarios.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>
 	
 	</form>
-<?
+<?php 
  }
 ?>

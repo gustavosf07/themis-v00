@@ -11,7 +11,7 @@
     <TD width="195" height="60"><img src="../Imagenes/banner_themis.jpg" width="195" height="52" align="top"></TD>
   <TR> 
   <TR> 
-    <TD><div align="center"><strong><font color="#FFFFFF"> <? 
+    <TD><div align="center"><strong><font color="#FFFFFF"> <?php  
 $fecha=getdate();
 $mes=$fecha["mon"];
 $anio=$fecha["year"]; 

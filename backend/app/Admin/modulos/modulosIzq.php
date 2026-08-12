@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modulosIzq.php																    */
 /* Funcion: Administracion de Modulos - Modulos												    */
@@ -43,7 +43,7 @@ if(!isset($_SESSION['PHPSESSID']))
 	<link href="../Estilos/themis2.css" rel="stylesheet" type="text/css">
 </head>
 <body>
-<? 
+<?php  
 	$SqlMod="Select idModulo, nombre, pagPrincipal
 		 From USR_Modulos";		 		
 
@@ -70,7 +70,7 @@ if(!isset($_SESSION['PHPSESSID']))
 				exit;
 		}
 ?>
-<form action="modulosDer.php?idModulo=<? echo $Modulos ?>" method="post"  target="ag_frder">
+<form action="modulosDer.php?idModulo=<?php  echo $Modulos ?>" method="post"  target="ag_frder">
 
 	<TABLE>
 	<TR><TD>
@@ -79,11 +79,11 @@ if(!isset($_SESSION['PHPSESSID']))
 	<TR><TD>
 	<select name="Modulos" size="10" >
 				
-<?
+<?php 
 		while($rst=mysql_fetch_array($resultado)) {	
 ?>
-			<option  id="<? echo $rst['idModulo']; ?>"><? echo $rst['nombre']; ?> </option>
-<?
+			<option  id="<?php  echo $rst['idModulo']; ?>"><?php  echo $rst['nombre']; ?> </option>
+<?php 
 		}
 	}
 ?>

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :CasExpAgregar.php															*/
 /* Funcion: Presenta los datos necesarios para dar el alta del expediente				*/
@@ -41,7 +41,7 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <img src="../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="titulo"> 
-<? echo "Agregar Causa";
+<?php  echo "Agregar Causa";
 			if ($accion >=0 )
 				echo "<HR>"; 
 		?></font> 
@@ -76,14 +76,14 @@ if(!isset($_SESSION['PHPSESSID']))
     </tr>
     <tr> 
       <td> <div align="center"> 
-          <? include('../Include/CboSitCliente.php');?>
+          <?php  include('../Include/CboSitCliente.php');?>
         </div></td>
       <td width="154"> <div align="center"> 
-          <? include('../Include/CboTipoProc.php');?>
+          <?php  include('../Include/CboTipoProc.php');?>
         </div></td>
       <td width="322"> 
         <div align="center">
-          <? include('../Include/CboFueros.php');?>
+          <?php  include('../Include/CboFueros.php');?>
         </div></td>
     </tr>
   </table>

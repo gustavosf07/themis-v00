@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : agenda.php																																			*/
 /* Funcion: Formulario  ayuda: Agenda y Mensajería         */

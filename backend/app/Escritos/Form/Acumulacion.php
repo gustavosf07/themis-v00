@@ -1,4 +1,4 @@
-<?
+<?php 
 //******************************************************************
 // Modulo : Acumulacion.php
 // Funcion: Formulario para carga de datos del escrito Acumulación

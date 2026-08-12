@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : actEF.php															*/
 /* Funcion: Consulta EF										*/
@@ -100,17 +100,17 @@ $StrSql = $select . $from .$where .$idEmpresa;
 Modificar Datos Entidad Financiera</font> 
 <form action="../../DatosUtiles/ModEF/UpdEF.php" method="post">
 <table>
-			<tr><td>Empresa Nª:  </td><TD><input  name="idEmpresa" type="text" value="<? echo $idEmpresa ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
-			<tr><td>Razon Social:</td><td><input name="nombres" type="text" size="40" maxlength="30" class="cuadrotexto" value="<? echo $razonSocial; ?>"></td></tr>
+			<tr><td>Empresa Nª:  </td><TD><input  name="idEmpresa" type="text" value="<?php  echo $idEmpresa ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
+			<tr><td>Razon Social:</td><td><input name="nombres" type="text" size="40" maxlength="30" class="cuadrotexto" value="<?php  echo $razonSocial; ?>"></td></tr>
 			<tr>
-      		<td height="26">Domicilio:</td><td><input name="domicilio" type="text" size="30" maxlength="30" class="cuadrotexto" value="<? echo $domicilio;?>"></td></tr>
-			<tr><td>Localidad:</td><td><input name="localidad" type="text" size="30" maxlength="30" class="cuadrotexto" value="<? echo $localidad; ?>"></td></tr>
-			<tr><td>Codigo Postal:</td><td><input name="codPostal" type="text" size="10" maxlength="10" class="cuadroTexto" value="<? echo $codPostal; ?>"></td></tr>
+      		<td height="26">Domicilio:</td><td><input name="domicilio" type="text" size="30" maxlength="30" class="cuadrotexto" value="<?php  echo $domicilio;?>"></td></tr>
+			<tr><td>Localidad:</td><td><input name="localidad" type="text" size="30" maxlength="30" class="cuadrotexto" value="<?php  echo $localidad; ?>"></td></tr>
+			<tr><td>Codigo Postal:</td><td><input name="codPostal" type="text" size="10" maxlength="10" class="cuadroTexto" value="<?php  echo $codPostal; ?>"></td></tr>
   			<tr> <td>Provincia<td><?php include('../../include/CboProvincias.php'); ?></td>  </tr>
-			<tr><td>Telefono:</td><td><input name="telPartic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<? echo $telParticular?>"></td></tr>
-			<tr><td>FAX:</td><td><input name="telAdic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<? echo $telAdicional; ?>"></td></tr>
-			<tr><td>Email:</td><td><input name="email" type="text" size="50" maxlength="50" class="cuadroTexto" value="<? echo $email; ?>"></td></tr>
-			<tr><td>Web:</td><td><input name="wev" type="text" size="50" maxlength="50" class="cuadroTexto" value="<? echo $web; ?>"></td></tr>
+			<tr><td>Telefono:</td><td><input name="telPartic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<?php  echo $telParticular?>"></td></tr>
+			<tr><td>FAX:</td><td><input name="telAdic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<?php  echo $telAdicional; ?>"></td></tr>
+			<tr><td>Email:</td><td><input name="email" type="text" size="50" maxlength="50" class="cuadroTexto" value="<?php  echo $email; ?>"></td></tr>
+			<tr><td>Web:</td><td><input name="wev" type="text" size="50" maxlength="50" class="cuadroTexto" value="<?php  echo $web; ?>"></td></tr>
 		</table>
 
 

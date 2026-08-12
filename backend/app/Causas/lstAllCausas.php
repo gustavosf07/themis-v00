@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : lstAllExpedientes.php															*/
 /* Funcion: Consulta todos los expedientes 												*/
@@ -47,7 +47,7 @@ $StrSqlExped=$s1 . $f1 .$w1;
 	<link href="../Estilos/themis2.css" rel="stylesheet" type="text/css">
 </head>
 <body>
-<?
+<?php 
 	//echo $StrSqlExped ."<BR>";
 	$link = mysql_pconnect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	if(!$link)

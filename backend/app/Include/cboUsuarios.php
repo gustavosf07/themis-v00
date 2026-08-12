@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Modulo: cboUsuarios.php																*/
 /* Funcion : arma y muestra un combobox(pulldown) con los usuarios						*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : usuarios.php															    */
 /* Funcion: Administracion de Usuarios												    */
@@ -47,7 +47,7 @@ if(!isset($_SESSION['PHPSESSID']))
 </font>
 <HR>
 <FORM action="editarUsuario.php?accion=alta" method="post" name = "frmalraUsr">
-<?
+<?php 
 $SqlPer="Select u.idPersonal idPersonal,
 			    u.tipoPersonal tipoPersonal,
 				t.descripcion descripcion,
@@ -115,7 +115,7 @@ $SqlPer="Select u.idPersonal idPersonal,
 ?>
 <!--			<TD align="center"><input name="btnAgregar" type="submit" value="Agregar Usuario" class="smallFonts"></TD>-->
 </FORM>
-<?
+<?php 
 		echo "</center>";
 
 	}

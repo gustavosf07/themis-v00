@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : actCausa.php															*/
 /* Funcion: Muestra los datos de la causa  seleccionado para actualizarlo			*/
@@ -93,34 +93,34 @@ logText($fileLog,$StrSql);
     <TR>
 		
       <TD width="32%" class="filatipo1">Causa Nro:</TD>
-		<TD><input type="text" name="idCausa" value="<? echo $idCausa ?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
+		<TD><input type="text" name="idCausa" value="<?php  echo $idCausa ?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
 	</TR>
   	<TR>
 		<TD class="filatipo2">Expediente:</TD>
-		<TD><input type="text" name="nroExp" value="<? echo $nroExp ;?>"  readonly="true" size="20" maxlength="20" class="filatipohead"></TD>
+		<TD><input type="text" name="nroExp" value="<?php  echo $nroExp ;?>"  readonly="true" size="20" maxlength="20" class="filatipohead"></TD>
 	</TR>
     <tr > 
       <td  class="filatipo1">Apellido y Nombres:</td>
       <td width="68%"> 
-        <? $flgUpdCboClientes = true;
+        <?php  $flgUpdCboClientes = true;
 //		   include('../Include/CboClientes.php');
 //						echo $ApyNom; ?>
-        <font color="#0033CC" size="3"><strong><? echo $ApyNom; ?></strong></font> </td>
+        <font color="#0033CC" size="3"><strong><?php  echo $ApyNom; ?></strong></font> </td>
   </tr>
   <tr > 
     <td  class="filatipo2">Situacion:</td>
 	  <td width="68%" > 
-        <? include('../Include/CboSitCliente.php'); ?>
+        <?php  include('../Include/CboSitCliente.php'); ?>
    </td>
   </tr>
   <tr> 
-    <td  class="filatipo1">Fuero:</td><td ><? include('../Include/CboFueros.php'); ?></td>
+    <td  class="filatipo1">Fuero:</td><td ><?php  include('../Include/CboFueros.php'); ?></td>
   </tr>
   <tr > 
-    <td  class="filatipo2">Tipo Proceso:</td><td ><?  include('../Include/CboTipoProc.php');?></td>
+    <td  class="filatipo2">Tipo Proceso:</td><td ><?php   include('../Include/CboTipoProc.php');?></td>
   </tr>
   <tr > 
-    <td class="filatipo1">Observacion:</td><td><textarea name="Observacion" cols="50" rows="5"><? echo $observacion; ?></textarea></td>
+    <td class="filatipo1">Observacion:</td><td><textarea name="Observacion" cols="50" rows="5"><?php  echo $observacion; ?></textarea></td>
   </tr>
 </table>
 <Center>

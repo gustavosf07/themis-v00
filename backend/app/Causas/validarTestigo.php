@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :ValidarTestigo.php														*/
 /* Funcion: Valida los campos a ingresar obligatorios									*/
@@ -59,7 +59,7 @@ if(!isset($_SESSION['PHPSESSID']))
 	}
 	
 	$err4 = 0;
-	if(ereg("^[ ]*$",$_POST['domicilio'])) 
+	if(preg_match('/^\s*$/', )) 
 	{
 		$err4 = 1;
 	}	
@@ -71,28 +71,28 @@ if(!isset($_SESSION['PHPSESSID']))
 		<strong class="tituloConvenio">	Control de Datos Ingresados:<br> 
 		<HR>
 		<BR>
-<?
+<?php 
 		if( $err0 != 0) {
 ?>
 <font color="#FF0000"><strong>Debe Seleccionar ingresar el <em>Expediente </em>asociado.</strong></font> 
 <BR>
-<?      }
+<?php       }
 		if( $err1 != 0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar una <em>Apellido </em>válido.</strong></font> 
 <BR>
-<? 
+<?php  
 		}
 		if($err2!=0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar un <em>Nombre </em><font color="#FF0000"><strong>válido.</strong></font></strong></font> 
 <BR>
-<? 
+<?php  
 		}
 		if($err3!=0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar un Numero de <em>Documento </em><font color="#FF0000"><strong><font color="#FF0000"><strong>válido</strong></font></strong></font></strong></font>.<BR>
-<? 
+<?php  
 		}
 		if($err4!=0) {
 ?>
@@ -103,7 +103,7 @@ if(!isset($_SESSION['PHPSESSID']))
 
 
 
-<? }
+<?php  }
 
 	echo "<a href=\"causaAddTestigo.php?flgUpdCboCausa=1&
 										expediente={$_POST['idExpediente']}&

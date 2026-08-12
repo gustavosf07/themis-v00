@@ -1,4 +1,4 @@
-<?
+<?php 
 /************************************************************************************/
 /* Pagina : addEvento.php															*/
 /* Funcion: Graba un nuevo evento en la base de datos 								*/

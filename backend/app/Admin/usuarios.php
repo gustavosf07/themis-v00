@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : usuarios.php															    */
 /* Funcion: Administracion de Usuarios												    */
@@ -46,7 +46,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <img src="../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="titulo">Usuarios
 </font>
 <HR>
-<? 
+<?php  
 $SqlPer="Select u.idPersonal idPersonal, 
 			    u.tipoPersonal tipoPersonal, 
 				t.descripcion descripcion,
@@ -109,7 +109,7 @@ $SqlPer="Select u.idPersonal idPersonal,
 <FORM action="altaUsuario.php" method="post" name = "frmalraUsr">
 			<TD align="center"><input name="btnAgregar" type="submit" value="Agregar Usuario" class="smallFonts"></TD>
 </FORM>		
-<?
+<?php 
 		echo "</center>";
 	}
 ?>

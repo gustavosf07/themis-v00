@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modifAFJP.php															*/
 /* Funcion: Consulta LA AFJP										*/
@@ -44,7 +44,7 @@ $StrSql = "SELECT idEmpresa, razonSocial, domicilio,localidad, telParticular, em
 <body>
 <img src="../../imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> Modificar Datos AFJP 
 </font>
-<?  
+<?php   
 	$link = mysql_connect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	
 	if(!$link)

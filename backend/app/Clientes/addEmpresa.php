@@ -1,4 +1,4 @@
-<?
+<?php 
 /**********************************************************/
 /* Modulo :addEmpresa.php									*/
 /* Funcion: da de alta al Cliente en la BD				*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboPerfil.php																																		*/
 /* Funcion: Muestra en un combobox los perfiles que existen en el sistema														*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /************************************************************************************/
 /* Pagina : MensajesERRLogin.php															*/
 /* Funcion: Muestra mensajes de Error 					 							*/
@@ -15,7 +15,7 @@
 </HEAD>
 <BODY BGCOLOR='DARKBLUE'>
 <HR>
-<Font color="#FFFFFF" class="SmallFonts"><? echo $mensaje ; ?></FONT><BR>
-<A Href= "<? echo $pagina; ?>"><Font CLASS="mediumFonts" color="#FF0000">ir a Login</FONT></A>
+<Font color="#FFFFFF" class="SmallFonts"><?php  echo $mensaje ; ?></FONT><BR>
+<A Href= "<?php  echo $pagina; ?>"><Font CLASS="mediumFonts" color="#FF0000">ir a Login</FONT></A>
 </BODY>
 </HTML>

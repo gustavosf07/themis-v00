@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : causaSeguimiento.php															*/
 /* Funcion: Listado de Caratulas				 										*/
@@ -43,19 +43,19 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 
 <img src="../Imagenes/ico70.jpg" width="36" height="39" border="no"> <font class="titulo"> 
-<? echo "Seguimiento de la Causa";
+<?php  echo "Seguimiento de la Causa";
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?>
 
-	<form action="ConsSeguimiento.php?idExpediente=<? echo $idExpediente; ?>&titulo=<? echo "Seguimiento de la Causa" ?>" method="post" name="frmSeguimoiento">
+	<form action="ConsSeguimiento.php?idExpediente=<?php  echo $idExpediente; ?>&titulo=<?php  echo "Seguimiento de la Causa" ?>" method="post" name="frmSeguimoiento">
 	<table>
 		<tr>	
 			
-      <td><img src="../Imagenes/Caratula.gif" border="no"></td><td><? include ('../Include/CboExpedientes.php'); ?></td>
+      <td><img src="../Imagenes/Caratula.gif" border="no"></td><td><?php  include ('../Include/CboExpedientes.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>
 	</form>
-<?
+<?php 
 }?> 

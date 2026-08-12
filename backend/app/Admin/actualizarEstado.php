@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : actualizaEstado.php														*/
 /* Funcion: Actualiza el de EnviMe en la registry 							*/
@@ -41,7 +41,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
 
-<?
+<?php 
 // Grabo  en la Registry
 $cmdg = "c:\\apache\\htdocs\\{$DIRWORK}\\ejec\\grabarReg.exe ";
 //$cmdI = "c:\\apache\\htdocs\\{$DIRWORK}\\ejec\\iniciar.bat ";

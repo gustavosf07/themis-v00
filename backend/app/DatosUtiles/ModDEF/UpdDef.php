@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updDEF.php																	*/
 /* Funcion: actualiza los datos del expedientes seleccionado 					*/

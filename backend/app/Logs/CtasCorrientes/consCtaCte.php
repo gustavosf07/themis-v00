@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :consCtaCte.php															*/
 /* Funcion: Consulta un cliente seleccionado y tira el estado de cta del mismo										*/
@@ -39,8 +39,8 @@ if(!isset($_SESSION['PHPSESSID']))
 
 <?php
 $colname_Rec_ctacte = 6;
-if (isset($HTTP_POST_VARS['selectCli'])) {
-  $colname_Rec_ctacte = (get_magic_quotes_gpc()) ? $HTTP_POST_VARS['selectCli'] : addslashes($HTTP_POST_VARS['selectCli']);
+if (isset($_POST['selectCli'])) {
+  $colname_Rec_ctacte = (get_magic_quotes_gpc()) ? $_POST['selectCli'] : addslashes($_POST['selectCli']);
 }
 mysql_select_db($database_ConnBDGAMMA, $ConnBDGAMMA);
 $query_Rec_ctacte = sprintf("SELECT CLI_Clientes.idCliente, CLI_Clientes.ApyNom, CLI_Creditos.idCredito, 

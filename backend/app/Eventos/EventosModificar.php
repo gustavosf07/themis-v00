@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : EventoModificar.php															*/
 /* Funcion: Muestra un listado con los eventos que se pueden modificar e invoca a la    */
@@ -38,14 +38,14 @@ if(!isset($_SESSION['PHPSESSID']))
 <LINK REL="stylesheet" Type="text/css" HREF="../estilos/themis2.css">
 </HEAD>
 <BODY>
-	<?
+	<?php 
 		if(!isset($idEvento))
 		{
 			$flgAccion='U';
 ?>
 <img src="../Imagenes/ico93.jpg" width="34" height="35" border="no"><FONT Class="tituloAgenda">Modificar Evento </FONT>
 <HR>
-<?
+<?php 
 			include('./EventosListado.php');
 		}
 		else
@@ -54,9 +54,9 @@ if(!isset($_SESSION['PHPSESSID']))
 <!--		 	<Form action="Ev_Modificar.php?idAlarma={$alarma}&idEvento={$idEvento}" method="post">
 -->
 		 	<Form action="ValidarModEvento.php?idAlarma={$alarma}&idEvento={$idEvento}" method="post">
-			<img src="../Imagenes/ico93.jpg" width="34" height="35" border="no"><FONT Class="tituloAgenda">Modificar Evento <input  name="idEvento" type="text" value="<? echo $idEvento ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></FONT>
+			<img src="../Imagenes/ico93.jpg" width="34" height="35" border="no"><FONT Class="tituloAgenda">Modificar Evento <input  name="idEvento" type="text" value="<?php  echo $idEvento ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></FONT>
 			<HR>
-				<? include('./updEvento.php'); ?>
+				<?php  include('./updEvento.php'); ?>
 				<Center>
 				<table>
 					<TR><TD><input  type="submit" value="Modificar" name="cmdEnviar" ></TD><TD><input type="reset" name="cmdCancelar" value="Cancelar"></TD></TR>
@@ -64,7 +64,7 @@ if(!isset($_SESSION['PHPSESSID']))
 			</Center>
 			</Form>
 
-<?
+<?php 
 			 }
 		?>
 <!-- <a href="../Agenda/Agenda.htm" target="der"><img src="../Imagenes/volver.gif" border="no"></a> -->

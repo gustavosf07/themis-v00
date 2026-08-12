@@ -1,4 +1,4 @@
-<?
+<?php 
    $StrSql = "SELECT a.ApyNom abogado,
    					 a.tomo atomo,
 					 a.folio afolio,

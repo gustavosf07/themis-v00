@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : causaConsultar.php															*/
 /* Funcion: Muestra un listado con los expedientes creados								*/
@@ -43,16 +43,16 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <img src="../Imagenes/ico70.jpg" width="36" height="39" border="no"> <font class="titulo"> 
-<? echo "Consultar Causa";
+<?php  echo "Consultar Causa";
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font> 
-<?
+<?php 
 	if(!isset($opcionBusq))
 	{
 ?>
 <form action="CausaConsultar.php" method="post">
-		<input type="hidden" name="titulo"  value="<? echo "Consultar Causa"; ?> ">
+		<input type="hidden" name="titulo"  value="<?php  echo "Consultar Causa"; ?> ">
 		<table>
 		<TR>
       <TD><font color="#003399" size="3"><strong>Consultar por:</strong></font></TD>
@@ -78,7 +78,7 @@ if(!isset($_SESSION['PHPSESSID']))
 		<TR><TD></TD><TD align="center"><input type="submit" name="cmdTipoCons" value="Consultar"></TD></TR>		
 		</table>
 		</form>
-<?
+<?php 
 	}
 	else
 	{

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :AcreditaPagos.php															*/
 /* Funcion: Presenta Acredita Pagos en pantalla			*/
@@ -38,21 +38,21 @@ if(!isset($_SESSION['PHPSESSID']))
 <head>
 </head>
 <body>
-<?
+<?php 
  include("ObtenerBase.php");
 ?>
 		<p align="center"><strong class="tituloConvenio">	Acredita Pagos<br>
-		<em><? $expCaratula=$nroExp." - ".$caratula; echo $nroExp; ?> -
-		    <? echo $caratula; ?></em></strong></p>
-<?
+		<em><?php  $expCaratula=$nroExp." - ".$caratula; echo $nroExp; ?> -
+		    <?php  echo $caratula; ?></em></strong></p>
+<?php 
 			  if ($accion >=0 )
 					echo "<HR>";
 			  ?>
 				<table><TR><TD width="80%" class="smallfonts" >
 				Señor Juez:<BR>
-				<strong><em><? echo $abogado; ?></em></strong> , en mi carácter de Letrado inscripto en el Tomo<strong><em> <? echo $tomo; ?></em></strong>
-				Folio <? echo $folio ?> constituyendo domicilio en
-				<strong><em> <? $adomic=$adomicilio." - ".$alocalidad.", ".$aprovincia; echo $adomic;?></em></strong>
+				<strong><em><?php  echo $abogado; ?></em></strong> , en mi carácter de Letrado inscripto en el Tomo<strong><em> <?php  echo $tomo; ?></em></strong>
+				Folio <?php  echo $folio ?> constituyendo domicilio en
+				<strong><em> <?php  $adomic=$adomicilio." - ".$alocalidad.", ".$aprovincia; echo $adomic;?></em></strong>
 				<BR><BR>
 				a V.S.  muy respetuosamente digo: <br><br>
 
@@ -66,14 +66,14 @@ if(!isset($_SESSION['PHPSESSID']))
 
 </font>
 <br>
-<FORM name="frmCreaConv" action="AcreditaPagosImprimir.php?expediente=<? echo $idExpediente; ?>&
-													 nroExp=<? echo $nroExp; ?>&
-													 caratula=<? echo $caratula; ?>&
-													 cliente=<? echo $cliente; ?>&
-													 abogado=<? echo $abogado; ?>&
-													 adomicilio=<? echo $adomic; ?>&
-													 tomo=<? echo $tomo; ?>&
-													 folio=<? echo $folio; ?>" method="post">
+<FORM name="frmCreaConv" action="AcreditaPagosImprimir.php?expediente=<?php  echo $idExpediente; ?>&
+													 nroExp=<?php  echo $nroExp; ?>&
+													 caratula=<?php  echo $caratula; ?>&
+													 cliente=<?php  echo $cliente; ?>&
+													 abogado=<?php  echo $abogado; ?>&
+													 adomicilio=<?php  echo $adomic; ?>&
+													 tomo=<?php  echo $tomo; ?>&
+													 folio=<?php  echo $folio; ?>" method="post">
 <table>
 </table>
 <br>

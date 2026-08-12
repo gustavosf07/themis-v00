@@ -1,6 +1,6 @@
 <html>
 <body>
-<?
+<?php 
 /****************************************************************************************/
 /* Modulo :conCliente.php																																			*/
 /* Funcion: consulta en la base al cliente seleccionado														*/

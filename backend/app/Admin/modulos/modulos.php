@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modulos.php															    */
 /* Funcion: Administracion de Modulos												    */
@@ -47,7 +47,7 @@ if(!isset($_SESSION['PHPSESSID']))
 </font>
 <HR>
 <center>
-<?
+<?php 
 $SqlMod="Select idModulo, nombre, pagPrincipal
 		 From USR_Modulos";
 
@@ -79,7 +79,7 @@ $SqlMod="Select idModulo, nombre, pagPrincipal
 		<TD ><FONT  Class="mediumFonts" >Modulos de Themis</FONT></TD>
 		</TR>
 
-<?
+<?php 
 		echo "<TABLE>";
 		$i=0;
 		while($rst=mysql_fetch_array($resultado)) {
@@ -93,9 +93,9 @@ $SqlMod="Select idModulo, nombre, pagPrincipal
 				$i=0;
 			}
 ?>
-			<TD ><FONT  Class="SmallFonts" ><? echo $rst['nombre']; ?></FONT></TD>
+			<TD ><FONT  Class="SmallFonts" ><?php  echo $rst['nombre']; ?></FONT></TD>
             </TR>
-<?
+<?php 
 		}
         echo "</TABLE>";
 	}

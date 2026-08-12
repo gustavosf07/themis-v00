@@ -6,7 +6,7 @@ $Rec_Juris = mysql_query($query_Rec_Juris, $ConnBDGAMMA) or die(mysql_error());
 $row_Rec_Juris = mysql_fetch_assoc($Rec_Juris);
 $totalRows_Rec_Juris = mysql_num_rows($Rec_Juris);
 ?>
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : jursivisitar.php															*/
 /* Funcion: Muestra un listado con links a las paginas								*/

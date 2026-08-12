@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Modulo: cboTdoc.php									*/
 /* Funcion : arma y muestra un combobox(pulldown) con los tipos de documento		*/

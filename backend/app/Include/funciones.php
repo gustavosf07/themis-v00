@@ -1,4 +1,4 @@
-<?
+<?php 
 /************************************************************************************************/
 /* Pagina	: funciones.php									*/
 /* Funcion	: Busca en la tabla de parametros y devuelve los valores nuemrico u string 	*/ 

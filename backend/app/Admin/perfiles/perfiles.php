@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : perfiles.php															    */
 /* Funcion: Administracion de Perfiles												    */
@@ -47,7 +47,7 @@ if(!isset($_SESSION['PHPSESSID']))
 </font>
 <HR>
 <center>
-<?
+<?php 
 $SqlMod="Select t.tipoPersonal idPerfil,
 				t.descripcion perfil,
 				m.nombre modulo
@@ -91,19 +91,19 @@ $StrUpd="Insert into CAU_Convenios (idExpediente, fecAlta, usrAlta)
 ?>
 				</TABLE>
 				<BR>
-<?  		if($rst['idPerfil']==9){     ?>
-				<strong>Perfil: </strong><? echo $rst['perfil']; ?>
-<?			}
+<?php   		if($rst['idPerfil']==9){     ?>
+				<strong>Perfil: </strong><?php  echo $rst['perfil']; ?>
+<?php 			}
 			else { ?>
-<!--				<strong>Perfil: </strong><a href="editarPerfil.php?accion=modificar&idPerfil={$rst['idPerfil']}" target="_self"><? echo $rst['perfil']; ?></a>
+<!--				<strong>Perfil: </strong><a href="editarPerfil.php?accion=modificar&idPerfil={$rst['idPerfil']}" target="_self"><?php  echo $rst['perfil']; ?></a>
 -->
-					<strong>Perfil: </strong><? echo $rst['perfil']; ?>
-<?			} ?>
+					<strong>Perfil: </strong><?php  echo $rst['perfil']; ?>
+<?php 			} ?>
 				<TABLE>
 				<TR Class="filaTipoHead">
 				<TD ><FONT  Class="mediumFonts" >Modulos con Acceso</FONT></TD>
 				</TR>
-<?
+<?php 
 			}
 			if($i==0) {
 				echo "<TR Class=\"filaTipo3\">";
@@ -114,9 +114,9 @@ $StrUpd="Insert into CAU_Convenios (idExpediente, fecAlta, usrAlta)
 				$i=0;
 			}
 ?>
-			<TD ><FONT  Class="SmallFonts" ><? echo $rst['modulo']; ?></FONT></TD>
+			<TD ><FONT  Class="SmallFonts" ><?php  echo $rst['modulo']; ?></FONT></TD>
             </TR>
-<?
+<?php 
 			$perfAnt=$rst['perfil'];
 		}
 	}

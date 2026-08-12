@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : consEmpresa.php															*/
 /* Funcion: Consulta  la empresa para  eliminar o modificar 										*/
@@ -46,7 +46,7 @@ $StrSql = "SELECT * FROM CLI_Clientes where idCliente = ". $_POST['idCliente'];
 <link href="../Estilos/themis2.css" rel="stylesheet" type="text/css">
 </head>
 <body>
-<?
+<?php 
 	//echo $StrSql ."<BR>";
 	$link = mysql_pconnect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	if(!$link)

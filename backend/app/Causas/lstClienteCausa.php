@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : lstClienteCausa.php															*/
 /* Funcion: Consulta los causas que tienen asociado expedientes										*/
@@ -37,7 +37,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <form action="ConsCausaCliente.php" method="post">
   <table>
 		<tr>	
-			<td><img src="../Imagenes/Cliente1.gif" border="no"></td><td><? include ('../Include/CboClientesCausa.php'); ?></td>
+			<td><img src="../Imagenes/Cliente1.gif" border="no"></td><td><?php  include ('../Include/CboClientesCausa.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 		</table>

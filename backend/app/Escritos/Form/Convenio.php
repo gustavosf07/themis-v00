@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :Convenio.php															*/
 /* Funcion: Presenta los datos necesarios para crear convenio				*/
@@ -38,7 +38,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <head>
 </head>
 <body>
-<?
+<?php 
    $StrSql = "SELECT a.ApyNom abogado,
    					 a.tomo atomo,
 					 a.folio afolio,
@@ -97,28 +97,28 @@ if(!isset($_SESSION['PHPSESSID']))
 			}
 ?>
 		<p align="center"><strong class="tituloConvenio">	Convenio de Honorarios Para<br>
-		<em><? $expCaratula=$rcs['enroExp']." - ".$rcs['ecaratula']; echo $rcs['enroExp']; ?> -
-		    <? echo $rcs['ecaratula']; ?></em></strong></p>
-<?
+		<em><?php  $expCaratula=$rcs['enroExp']." - ".$rcs['ecaratula']; echo $rcs['enroExp']; ?> -
+		    <?php  echo $rcs['ecaratula']; ?></em></strong></p>
+<?php 
 			  if ($accion >=0 )
 					echo "<HR>";
 			  ?>
 				<table><TR><TD width="80%" class="smallfonts" >
-				Entre el letrado <strong><em> <? echo $rcs['abogado'] ?></em></strong>
-				, inscripto al tomo <strong><em><? echo $rcs['atomo'] ?></em></strong>
-				  folio <em><strong><? echo $rcs['afolio'] ?></strong></em>
-				y el señor<strong><em> <? echo $rcs['cliente'] ?></em></strong> convienen: <br><br>
+				Entre el letrado <strong><em> <?php  echo $rcs['abogado'] ?></em></strong>
+				, inscripto al tomo <strong><em><?php  echo $rcs['atomo'] ?></em></strong>
+				  folio <em><strong><?php  echo $rcs['afolio'] ?></strong></em>
+				y el señor<strong><em> <?php  echo $rcs['cliente'] ?></em></strong> convienen: <br><br>
 
-				PRIMERO: El señor <strong><em> <? echo $rcs['cliente'] ?></em></strong> encarga al dr.
-				<strong><em> <? echo $rcs['abogado']; ?></em></strong> y éste acepta, la labor profesional de
-				<strong><em><? echo $_POST['labor']; $recup_labor=$_POST['labor']; ?></em></strong>.
+				PRIMERO: El señor <strong><em> <?php  echo $rcs['cliente'] ?></em></strong> encarga al dr.
+				<strong><em> <?php  echo $rcs['abogado']; ?></em></strong> y éste acepta, la labor profesional de
+				<strong><em><?php  echo $_POST['labor']; $recup_labor=$_POST['labor']; ?></em></strong>.
 				<br><br>
 				SEGUNDO: El honorario del abogado, y su forma de pago, por su labor profesional aludida en
 				cláusula anterior, se conviene en la siguiente forma: (ver nota 1 art. 4°; ley 21.839)
-				<strong><em><? echo $_POST['honorario']?></em></strong>.
+				<strong><em><?php  echo $_POST['honorario']?></em></strong>.
 				<br>En caso de obtener el resultado perseguido por las tareas profesionales encomendadas, el
 				honorario se incrementará en la siguiente forma:
-				<strong><em><? echo $_POST['plusHonorario']?></em></strong>.
+				<strong><em><?php  echo $_POST['plusHonorario']?></em></strong>.
 				<br><br>TERCERO: La revocación del poder o rescisión unilateral por el mandante, no anulará el presente
 				convenio, teniendo entonces derecho el letrado nombrado a cobrar todos sus gastos, trabajos y
 				honorarios. Lo establecido en esta cláusula no será de aplicación cuando la revocación o
@@ -130,12 +130,12 @@ if(!isset($_SESSION['PHPSESSID']))
 				efectivamente desarrollada.
 				<br><br>
 				QUINTO: Para todos los efectos del presente convenio, las partes constituyen domicilio
-				especial: el comitente, en <strong><em><? echo $rcs['cdomicilio'] ?></em></strong>,
-				de la ciudad de <strong><em><? echo $rcs['clocalidad'] ?></em></strong>,
-				provincia de <strong><em><? echo $row['Descripcion'] ?></em></strong> y el letrado,
-				en <strong><em><? echo $rcs['adomicilio'] ?></em></strong>,
-				de la ciudad de <strong><em><? echo $rcs['alocalidad'] ?></em></strong>,
-				provincia de <strong><em><? echo $rcs['adesProv'] ?></em></strong>,
+				especial: el comitente, en <strong><em><?php  echo $rcs['cdomicilio'] ?></em></strong>,
+				de la ciudad de <strong><em><?php  echo $rcs['clocalidad'] ?></em></strong>,
+				provincia de <strong><em><?php  echo $row['Descripcion'] ?></em></strong> y el letrado,
+				en <strong><em><?php  echo $rcs['adomicilio'] ?></em></strong>,
+				de la ciudad de <strong><em><?php  echo $rcs['alocalidad'] ?></em></strong>,
+				provincia de <strong><em><?php  echo $rcs['adesProv'] ?></em></strong>,
 				lugares estos donde se tendrán por válidas y eficaces todas las notificaciones
 				que se efectúen.
 				<br><br>
@@ -144,22 +144,22 @@ if(!isset($_SESSION['PHPSESSID']))
 				</TD></TR>
 				</table>
 
-			  <?
+			  <?php 
 			 }
 	  		 mysql_close($link);
 		}
 ?></font>
 <br>
-<FORM name="frmCreaConv" action="ImprimirConvenio.php?nroExp=<? echo $nroExp; ?>&
- 													 expediente=<? echo $_POST['idExpediente']; ?>&
-													 caratula=<? echo $caratula; ?>&
-													 cliente=<? echo $cliente; ?>&
-													 abogado=<? echo $abogado; ?>&
-													 tomo=<? echo $tomo; ?>&
-													 folio=<? echo $folio; ?>&
-													 labor=<? echo $labor; ?>&
-													 honorario=<? echo $honorario; ?>&
-													 plusHonorario=<? echo $plusHonorario; ?>" method="post">
+<FORM name="frmCreaConv" action="ImprimirConvenio.php?nroExp=<?php  echo $nroExp; ?>&
+ 													 expediente=<?php  echo $_POST['idExpediente']; ?>&
+													 caratula=<?php  echo $caratula; ?>&
+													 cliente=<?php  echo $cliente; ?>&
+													 abogado=<?php  echo $abogado; ?>&
+													 tomo=<?php  echo $tomo; ?>&
+													 folio=<?php  echo $folio; ?>&
+													 labor=<?php  echo $labor; ?>&
+													 honorario=<?php  echo $honorario; ?>&
+													 plusHonorario=<?php  echo $plusHonorario; ?>" method="post">
 <table>
 </table>
 <br>

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : lstUsuarios.php															*/
 /* Funcion: Consulta los expedientes por usuario										*/
@@ -37,14 +37,14 @@ if(!isset($_SESSION['PHPSESSID']))
  if(!isset($cmdEnviar)) 
  {
 ?>
-	<form action="ConsExpUsuario.php?titulo=<? echo $titulo ?>" method="post" name="frmConExpCli">
+	<form action="ConsExpUsuario.php?titulo=<?php  echo $titulo ?>" method="post" name="frmConExpCli">
 	<table>
 		<tr>	
-			<td valign="top"><img src="../Imagenes/Usuario1.gif" border="no"></td><td><? include ('../Include/CboUsuarios.php'); ?></td>
+			<td valign="top"><img src="../Imagenes/Usuario1.gif" border="no"></td><td><?php  include ('../Include/CboUsuarios.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>
 	</form>
-<?
+<?php 
  }
 ?>

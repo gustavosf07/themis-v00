@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : lstExpedientes.php															*/
 /* Funcion: Listado de expedientes				 										*/
@@ -37,17 +37,17 @@ if(!isset($_SESSION['PHPSESSID']))
  if(!isset($cmdEnviar)) 
  {
 ?>
-	<form action="ConsTestigosExped.php?titulo=<? echo $titulo ?>" method="post" name="frmConsTestExp">
+	<form action="ConsTestigosExped.php?titulo=<?php  echo $titulo ?>" method="post" name="frmConsTestExp">
   <font color="#000099" size="4"><strong>Seleccione la Car&aacute;tula para saber 
   el Cliente y Testigo asociado: </strong> </font> 
   <table>
 		<tr>	
 			
-      <td><img src="../Imagenes/Expediente2.gif" border="no"></td><td><? include ('../Include/CboExpedientesTestigo.php'); ?></td>
+      <td><img src="../Imagenes/Expediente2.gif" border="no"></td><td><?php  include ('../Include/CboExpedientesTestigo.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>
 	</form>
-<?
+<?php 
  }
 ?>

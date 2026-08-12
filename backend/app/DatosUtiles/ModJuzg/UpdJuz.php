@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updjuzgados.php																	*/
 /* Funcion: actualiza los datos del juzgado					*/

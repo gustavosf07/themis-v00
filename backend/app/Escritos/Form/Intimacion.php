@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :Intimacion.php															*/
 /* Funcion: Presenta la Intimacion en pantalla			*/
@@ -38,51 +38,51 @@ if(!isset($_SESSION['PHPSESSID']))
 <head>
 </head>
 <body>
-<?
+<?php 
  include("ObtenerBase.php");
 ?>
 		<p align="center"><strong class="tituloConvenio">	Intimación<br>
-		<em><? $expCaratula=$nroExp." - ".$caratula; echo $nroExp; ?> -
-		    <? echo $caratula; ?></em></strong></p>
-<?
+		<em><?php  $expCaratula=$nroExp." - ".$caratula; echo $nroExp; ?> -
+		    <?php  echo $caratula; ?></em></strong></p>
+<?php 
 			  if ($accion >=0 )
 					echo "<HR>";
 			  ?>
 				<table><TR><TD width="80%" class="smallfonts" >
-				<strong><em><? echo $cliente; ?></em></strong> en representacion de <strong><em> <? echo $razonSoc; ?></em></strong>
+				<strong><em><?php  echo $cliente; ?></em></strong> en representacion de <strong><em> <?php  echo $razonSoc; ?></em></strong>
 				con domicilio constituido conjuntamente con mi letrado patrocinante 
-				<strong><em> <? echo $abogado ?> (Tomo <? echo $tomo ?>, Folio <? echo $folio ?>) </em></strong> en 
-				<strong><em> <? $adomic=$adomicilio." - ".$alocalidad.", ".$aprovincia; echo $adomic;?></em></strong>
+				<strong><em> <?php  echo $abogado ?> (Tomo <?php  echo $tomo ?>, Folio <?php  echo $folio ?>) </em></strong> en 
+				<strong><em> <?php  $adomic=$adomicilio." - ".$alocalidad.", ".$aprovincia; echo $adomic;?></em></strong>
 				<BR><BR>				
 				a V.S. digo: <br><br>
 
 				Que en tiempo y forma vengo a cumplir intimación del proveído de fecha 
-				<strong><em><? $fechaProv=$evDia."-".$evMes."-".$evAnio; echo $evDia."-".$evMes."-".$evAnio; ?></em></strong>
+				<strong><em><?php  $fechaProv=$evDia."-".$evMes."-".$evAnio; echo $evDia."-".$evMes."-".$evAnio; ?></em></strong>
 				acompañando el legajo y documentacion pertinente de:
-				<strong><em> <? echo $docum ?></em></strong>
+				<strong><em> <?php  echo $docum ?></em></strong>
 				</TD></TR>
 				</table>
 
 </font>
 <br>
-<FORM name="frmCreaConv" action="IntimacionImprimir.php?expediente=<? echo $idExpediente; ?>&
-													 nroExp=<? echo $nroExp; ?>&
-													 caratula=<? echo $caratula; ?>&
-													 cliente=<? echo $cliente; ?>&
-													 razonSoc=<? echo $razonSoc; ?>&
-													 abogado=<? echo $abogado; ?>&
-													 adomicilio=<? echo $adomic; ?>&
-													 tomo=<? echo $tomo; ?>&
-													 folio=<? echo $folio; ?>&
-													 fechaProv=<? echo $fechaProv; ?>&
-													 docum=<? echo $docum; ?>" method="post">
+<FORM name="frmCreaConv" action="IntimacionImprimir.php?expediente=<?php  echo $idExpediente; ?>&
+													 nroExp=<?php  echo $nroExp; ?>&
+													 caratula=<?php  echo $caratula; ?>&
+													 cliente=<?php  echo $cliente; ?>&
+													 razonSoc=<?php  echo $razonSoc; ?>&
+													 abogado=<?php  echo $abogado; ?>&
+													 adomicilio=<?php  echo $adomic; ?>&
+													 tomo=<?php  echo $tomo; ?>&
+													 folio=<?php  echo $folio; ?>&
+													 fechaProv=<?php  echo $fechaProv; ?>&
+													 docum=<?php  echo $docum; ?>" method="post">
 <table>
 </table>
 <br>
 </table>
 <center><input name="btnCrearConv" type="submit" value="Crear Intimación" class="smallFonts"></center>
 
-<?
+<?php 
 	echo "<a href=\"IntimacionCompletar.php?recup_docum={$docum}&
 											   diaActual={$evDia}&
 											   mesActual={$evMes}&

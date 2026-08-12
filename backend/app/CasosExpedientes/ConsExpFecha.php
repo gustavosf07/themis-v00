@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpFecha.php															*/
 /* Funcion: Consulta los expedientes por Fechas desde-hasta								*/
@@ -60,13 +60,13 @@ logText($fileLog,$StrSql);
 </head>
 <body>
 <img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo">
-<? echo $titulo;
+<?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>";
 ?>
 </font>
 <img src="../Imagenes/ConsExpFechas.gif" border="no">
-<?
+<?php 
 
 	$link = mysql_connect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	if(!$link)

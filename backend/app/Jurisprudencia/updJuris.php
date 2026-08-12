@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updJuris.php																	*/
 /* Funcion: actualiza los datos de la web elegida					*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsTestigosExped.php 														*/
 /* Funcion: Consulta los Testigos por numero de Expediente								*/
@@ -121,7 +121,7 @@ $StrSqlTesti=$s3 . $f3 .$w3;
 </head>
 <body>
 <p><img src="../Imagenes/ico42.jpg" width="43" height="39"> <font class="titulo"> 
-  <? echo $titulo;
+  <?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font> <img src="../Imagenes/ConsTestigExped.gif" border="no"> <br>
@@ -138,7 +138,7 @@ $StrSqlTesti=$s3 . $f3 .$w3;
 				<TD ><FONT  Class="mediumFonts" >Tel.Adic.</FONT></TD>
 				<TD ><FONT  Class="mediumFonts" >Email</FONT></TD>
 	 			</TR>
-				<? 
+				<?php  
 					while($rcsTestigo = mysql_fetch_array($resultado3))
 					{
 						if($i==0)
@@ -164,7 +164,7 @@ $StrSqlTesti=$s3 . $f3 .$w3;
 					}
 					?>
 					</TABLE>
-					<FONT  Class="SmallFonts" ><? echo mysql_num_rows($resultado3) ?> registros encontrados</Font>
+					<FONT  Class="SmallFonts" ><?php  echo mysql_num_rows($resultado3) ?> registros encontrados</Font>
 <table width="80%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td><img src="../Imagenes/hand.up.gif"><em><strong>Presione Nro de Testigo 
@@ -181,7 +181,7 @@ $StrSqlTesti=$s3 . $f3 .$w3;
 			<TD ><FONT  Class="mediumFonts" >Caratula</FONT></TD>			
 			<!-- TD ><FONT  Class="mediumFonts" >Fecha Alta</FONT></TD-->
 			</TR>
-<? 			
+<?php  			
 			while($rcsExpediente = mysql_fetch_array($resultado1))
 			{
 				if($i==0)
@@ -204,7 +204,7 @@ $StrSqlTesti=$s3 . $f3 .$w3;
 			}
 ?>			
 			</TABLE>
-			<FONT  Class="SmallFonts" ><? echo mysql_num_rows($resultado1) ;?> registros encontrados</Font>
+			<FONT  Class="SmallFonts" ><?php  echo mysql_num_rows($resultado1) ;?> registros encontrados</Font>
 
 
 
@@ -220,7 +220,7 @@ $StrSqlTesti=$s3 . $f3 .$w3;
 			 <TD ><FONT  Class="mediumFonts" >Tel.Adic.</FONT></TD>
 			 <TD ><FONT  Class="mediumFonts" >Email</FONT></TD>
  			 </TR>
-<? 				
+<?php  				
 				while($rcsCliente = mysql_fetch_array($resultado2))
 				{
 					if($i==0)
@@ -246,10 +246,10 @@ $StrSqlTesti=$s3 . $f3 .$w3;
 				}
 ?>				
 				</TABLE>
-				<FONT  Class="SmallFonts" ><?  echo mysql_num_rows($resultado2) ?>  registros encontrados</Font>
+				<FONT  Class="SmallFonts" ><?php   echo mysql_num_rows($resultado2) ?>  registros encontrados</Font>
 				
 				<BR>
-			<? 	  mysql_close($link); ?>
+			<?php  	  mysql_close($link); ?>
 	<BR><BR><BR>
 	<a href="accCausa.php?accion=3"><img src="../Imagenes/volver.gif" border="no"></a> 
 </body>

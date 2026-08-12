@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :CasExpAddTestigo.php															*/
 /* Funcion: Ingreso de datos para dar de alta un Testigo para un expediente				*/
@@ -46,7 +46,7 @@ if(!isset($_SESSION['PHPSESSID']))
 
 <body>
 <img src="../Imagenes/ico103.jpg" width="34" height="38" border="no"> <font class="titulo"> 
-<? echo "Agregar Testigo";
+<?php  echo "Agregar Testigo";
 			if ($accion >=0 )
 				echo "<HR>"; 
 		?></font> 
@@ -59,11 +59,11 @@ if(!isset($_SESSION['PHPSESSID']))
   </TR>
   <tr> 
     <td class="filaTipo2"><label>Apellido (*):</label></td>
-    <td><input name="apellido" type="text" class="cuadrotexto" size="25" maxlength="25" value="<? echo $recup_apellido; ?>"></td>
+    <td><input name="apellido" type="text" class="cuadrotexto" size="25" maxlength="25" value="<?php  echo $recup_apellido; ?>"></td>
   </tr>
   <TR>
       <TD class="filaTipo1">Nombres (*):</TD>
-  <TD><input name="nombres" type="text" class="cuadrotexto" size="35" maxlength="35" value="<? echo $recup_nombre; ?>"></TD>
+  <TD><input name="nombres" type="text" class="cuadrotexto" size="35" maxlength="35" value="<?php  echo $recup_nombre; ?>"></TD>
   </TR>
  <TR>
   		
@@ -73,7 +73,7 @@ if(!isset($_SESSION['PHPSESSID']))
   <TR>
   	  <TD class="filaTipo2">Tipo y Número Documento (*):</TD>
 	<TD><?php require_once('../Include/cboTDoc.php'); ?> 
-        <input name="documNro" type="text" class="cuadrotexto" size="11" maxlength="11" value="<? echo $recup_documento; ?>" ></TD>
+        <input name="documNro" type="text" class="cuadrotexto" size="11" maxlength="11" value="<?php  echo $recup_documento; ?>" ></TD>
   </TR>
   <TR>
   	  <TD class="filaTipo1">Estado Civil:</TD>
@@ -88,7 +88,7 @@ if(!isset($_SESSION['PHPSESSID']))
   <TR>
   		
       <TD class="filaTipo1">Domicilio (*):</TD>
-		<TD><input name="domicilio" type="text" size="30" maxlength="30" class="cuadrotexto"  value="<? echo $recup_domicilio; ?>" ></TD>
+		<TD><input name="domicilio" type="text" size="30" maxlength="30" class="cuadrotexto"  value="<?php  echo $recup_domicilio; ?>" ></TD>
   </TR>
   <TR>
   		

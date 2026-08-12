@@ -1,4 +1,4 @@
-<?
+<?php 
 /******************************************************************************************/
 /* Pagina : addExpediente.php																		*/
 /* Funcion: Realiza el alta de un expediente en la base de datos					*/

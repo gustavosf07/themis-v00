@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsTestigosClie.php 														*/
 /* Funcion: Consulta los Testigos por cliente   										*/
@@ -50,12 +50,12 @@ $StrSqlCli="select ApyNom from CLI_clientes where idCliente = ". $_POST['idClien
 </head>
 <body>
 <img src="../Imagenes/ico42.jpg" width="43" height="39"> <font class="titulo"> 
-<? echo $titulo;
+<?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?>
 </font> <img src="../Imagenes/ConsTestigClie.gif" border="no"> 
-<?
+<?php 
 
 	$link1 = mysql_connect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	if(!$link1)

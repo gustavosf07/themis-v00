@@ -1,4 +1,4 @@
-<?
+<?php 
 /**************************************************************************/
 /* Modulo : formConsGral.php																																			*/
 /* Funcion: Formulario para Busqueda si es un cliente determinado o si esta en una caterg												*/
@@ -45,11 +45,11 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../Imagenes/ico70.jpg" width="36" height="39" border="no"> <font class="titulo1"> Listar
 </font> <br>
-<?
+<?php 
 	if(!isset($opcionBusq))
 	{
 ?>
-<form action="form_cons_gral.php?titulo=<? echo $titulo ;?>" method="post">
+<form action="form_cons_gral.php?titulo=<?php  echo $titulo ;?>" method="post">
 		
   <table>
     <TR> 
@@ -77,7 +77,7 @@ if(!isset($_SESSION['PHPSESSID']))
   </table>
   
 </form>
-<?
+<?php 
 	}
 	else
 	{

@@ -1,4 +1,4 @@
-<?
+<?php 
 //***************************************************************************
 // Modulo : Contrato de Inmueble.php
 // Funcion: Formulario para carga de datos del escrito Contrato de Inmueble

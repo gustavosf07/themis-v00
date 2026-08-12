@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboClientesIdCliente.php																*/
 /* Funcion: Muestra en un combobox los clientes											*/

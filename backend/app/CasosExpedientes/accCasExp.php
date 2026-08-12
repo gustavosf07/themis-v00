@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :CasExp.php																	*/
 /* Funcion:Define que accion se ha seleccionado realizar con un expediente				*/
@@ -52,7 +52,7 @@ switch($accion)
 <head>
 </head>
 <body>
-		<?
+		<?php 
 			switch($accion)
 			{
 				case  0: include('CasExpAgregar.php');break;

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : actualizaPara,.php														*/
 /* Funcion: Actualiza los parametros de EnviMe en la registry 							*/
@@ -41,7 +41,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
 
-<?
+<?php 
 //  $output = exec("c:\\apache\\htdocs\\{$DIRWORKS}\\ejec\\test.exe",$err);
   // echo $output;
 //  echo "FIN";

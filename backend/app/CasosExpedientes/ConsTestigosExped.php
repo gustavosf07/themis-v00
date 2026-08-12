@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsTestigosExped.php 														*/
 /* Funcion: Consulta los Testigos por numero de Expediente								*/
@@ -55,12 +55,12 @@ $StrSqlTesti=$s3 . $f3 .$w3;
 	<link href="../Estilos/themis2.css" rel="stylesheet" type="text/css">
 </head>
 <body>
-<img src="../Imagenes/ico42.jpg" width="43" height="39"> <font class="titulo"> <? echo $titulo;
+<img src="../Imagenes/ico42.jpg" width="43" height="39"> <font class="titulo"> <?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font> 
 <img src="../Imagenes/ConsTestigExped.gif" border="no">
-<?
+<?php 
 	$link = mysql_pconnect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	if(!$link)
 	{

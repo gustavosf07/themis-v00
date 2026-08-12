@@ -1,4 +1,4 @@
-<?
+<?php 
 /************************************************************************/
 /* Pagina : cfg.php														*/
 /* Funcion: define variables globales de configuracion					*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :CasExpAgregar.php															*/
 /* Funcion: Presenta los datos necesarios para dar el alta del expediente				*/
@@ -41,7 +41,7 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <img src="../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="titulo">
-<? echo "Agregar Expediente";
+<?php  echo "Agregar Expediente";
 			if ($accion >=0 )
 				echo "<HR>";
 		?></font>
@@ -52,22 +52,22 @@ if(!isset($_SESSION['PHPSESSID']))
       <TD width="197" height="25"> 
 <div align="left"><img src="../Imagenes/Cliente.gif" border="no"></div></TD>
       <TD width="300">
-        <? include('../Include/CboClientes.php');?></TD>
+        <?php  include('../Include/CboClientes.php');?></TD>
     </TR>
     <TR> 
       <TD height="28">
 <div align="left"><img src="../Imagenes/Caratula1.gif" border="no"> 
         </div></TD>
-      <TD><input type="text" maxlength="80" class="cuadroTexto" name="caratula" size="70" value="<? echo $recup_caratula; ?>"></TD>
+      <TD><input type="text" maxlength="80" class="cuadroTexto" name="caratula" size="70" value="<?php  echo $recup_caratula; ?>"></TD>
     </TR>
     <TR> 
       <TD height="27"> 
 <div align="left"><img src="../Imagenes/NroExped.gif" border="no"></div></TD>
-      <td><input type="text" maxlength="50" class="cuadroTexto" name="nroExp" size="20" value="<? echo $recup_nroExp; ?>"></td>
+      <td><input type="text" maxlength="50" class="cuadroTexto" name="nroExp" size="20" value="<?php  echo $recup_nroExp; ?>"></td>
     </TR>
       <TD height="26"> 
 <div align="left"><strong><em><img src="../Imagenes/AbogadoPatrocinante.gif"></em></strong></div></TD>
-    <td><? include('../Include/cboUsuarios.php');?></td>
+    <td><?php  include('../Include/cboUsuarios.php');?></td>
     </TR>
     <tr>
            <td><div align="center"><img src="../Imagenes/Suceso.gif" border="no"> 
@@ -77,7 +77,7 @@ if(!isset($_SESSION['PHPSESSID']))
 
   <table>
 	<TR>
-		<TD><img src="../Imagenes/FecSuceso.gif" border="no"> </TD><TD><? $flag=4; include('../Include/CboFecha.php')?></TD>
+		<TD><img src="../Imagenes/FecSuceso.gif" border="no"> </TD><TD><?php  $flag=4; include('../Include/CboFecha.php')?></TD>
 	</TR>
 	</table>
 

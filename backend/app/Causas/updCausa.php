@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updCausa.php																	*/
 /* Funcion: actualiza los datos de la  causa seleccionada 					*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboClientesTestigo.php																*/
 /* Funcion: Muestra en un combobox los clientes que tienen testigos											*/

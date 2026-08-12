@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :addCtaCte.php																*/
 /* Funcion: reliza el  alta fisica en CtaCte				*/

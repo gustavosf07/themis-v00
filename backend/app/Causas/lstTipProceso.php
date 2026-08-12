@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpTProceso.php															*/
 /* Funcion: Consulta los expedientes por Tipo de Proceso								*/
@@ -37,14 +37,14 @@ if(!isset($_SESSION['PHPSESSID']))
  if(!isset($cmdEnviar)) 
  {
 ?>
-	<form action="ConsCausaTProceso.php?titulo=<? echo $titulo ?>" method="post" name="frmConCausaCli">
+	<form action="ConsCausaTProceso.php?titulo=<?php  echo $titulo ?>" method="post" name="frmConCausaCli">
 	<table>
 		<tr>	
-			<td valign="top">Tipo Proceso</td><td><? include ('../Include/CboTipoProc.php'); ?></td>
+			<td valign="top">Tipo Proceso</td><td><?php  include ('../Include/CboTipoProc.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>
 	</form>
-<?
+<?php 
  }
 ?>

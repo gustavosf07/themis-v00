@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ImprimirConvenio.php															*/
 /* Funcion: Imprime el Convenio y graba la base de datos				*/
@@ -41,7 +41,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
 
-<?
+<?php 
 
 getIdUser($_SESSION['host'],$_SESSION['bddConnect'],$_SESSION['usuario'],$_SESSION['password'],$idusuario);
 $fechaAct=date("Y_m_d_H_i",time());
@@ -108,7 +108,7 @@ $fileFdf=str_replace("\\","\\\\",$fileS);
 ?>
 	<font color="#0000FF" class="titulo"><p align="center"><strong>Se creó correctamente el Escrito</strong></p></font>
 
-	<a href="<? echo $file; ?>" >Ver Escrito</a>
+	<a href="<?php  echo $file; ?>" >Ver Escrito</a>
 
 </body>
 </html>

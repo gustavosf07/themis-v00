@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :PedQuiebra.php															*/
 /* Funcion: Presenta Pedido de Quiebra en pantalla			*/
@@ -38,25 +38,25 @@ if(!isset($_SESSION['PHPSESSID']))
 <head>
 </head>
 <body>
-<?
+<?php 
  include("ObtenerBase.php");
 ?>
 		<p align="center"><strong class="tituloConvenio">	Pedido de Quiebra<br>
-		<em><? $expCaratula=$nroExp." - ".$caratula; echo $nroExp; ?> -
-		    <? echo $caratula; ?></em></strong></p>
-<?
+		<em><?php  $expCaratula=$nroExp." - ".$caratula; echo $nroExp; ?> -
+		    <?php  echo $caratula; ?></em></strong></p>
+<?php 
 			  if ($accion >=0 )
 					echo "<HR>";
 			  ?>
 				<table><TR><TD width="80%" class="smallfonts" >
 				Señor Juez Nacional:<BR>
-				<strong><em><? echo $abogado; ?></em></strong> abogado inscripto en el Tomo<strong><em> <? echo $tomo; ?></em></strong>
-				Folio <? echo $folio ?> constituyendo domicilio en
-				<strong><em> <? $adomic=$adomicilio." - ".$alocalidad.", ".$aprovincia; echo $adomic;?></em></strong>
+				<strong><em><?php  echo $abogado; ?></em></strong> abogado inscripto en el Tomo<strong><em> <?php  echo $tomo; ?></em></strong>
+				Folio <?php  echo $folio ?> constituyendo domicilio en
+				<strong><em> <?php  $adomic=$adomicilio." - ".$alocalidad.", ".$aprovincia; echo $adomic;?></em></strong>
 				<BR><BR>
 				a V.S. digo: <br><br>
 				I) Según el documento que acompaño, un pagaré firmado por el deudor se adeuda a mi conferente la cantidad
-				<strong><em> <? echo $deuda ?></em></strong>
+				<strong><em> <?php  echo $deuda ?></em></strong>
 		<br>		La deuda no ha sido pagada a su vencimiento, conforme a su protesto, estando comprendido el deudor en el art. 77 ley 24.522.
 				<br><br>
 			  	II) Con arreglo al art. 77 de la ley 24.522 y atento a lo expuesto, solicito a V.S. se sirva,
@@ -76,22 +76,22 @@ if(!isset($_SESSION['PHPSESSID']))
 
 </font>
 <br>
-<FORM name="frmCreaConv" action="PedQuiebraImprimir.php?expediente=<? echo $idExpediente; ?>&
-													 nroExp=<? echo $nroExp; ?>&
-													 caratula=<? echo $caratula; ?>&
-													 cliente=<? echo $cliente; ?>&
-													 abogado=<? echo $abogado; ?>&
-													 adomicilio=<? echo $adomic; ?>&
-													 tomo=<? echo $tomo; ?>&
-													 folio=<? echo $folio; ?>&
-													 deuda=<? echo $deuda; ?>" method="post">
+<FORM name="frmCreaConv" action="PedQuiebraImprimir.php?expediente=<?php  echo $idExpediente; ?>&
+													 nroExp=<?php  echo $nroExp; ?>&
+													 caratula=<?php  echo $caratula; ?>&
+													 cliente=<?php  echo $cliente; ?>&
+													 abogado=<?php  echo $abogado; ?>&
+													 adomicilio=<?php  echo $adomic; ?>&
+													 tomo=<?php  echo $tomo; ?>&
+													 folio=<?php  echo $folio; ?>&
+													 deuda=<?php  echo $deuda; ?>" method="post">
 <table>
 </table>
 <br>
 </table>
 <center><input name="btnCrearConv" type="submit" value="Crear Intimación" class="smallFonts"></center>
 
-<?
+<?php 
 	echo "<a href=\"PedQuiebraCompletar.php?recup_deuda={$deuda}&
 											   idExpediente={$idExpediente}
 											 \">Volver a Modificar</a>";

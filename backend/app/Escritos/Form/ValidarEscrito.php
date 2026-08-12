@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :ValidarEscrito.php														*/
 /* Funcion: Valida los campos a ingresar obligatorios									*/
@@ -41,7 +41,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
 
-<? 
+<?php  
 	$err1 = 0;
 	if($idExpediente=='null') {
 		$err1 = 1;
@@ -57,18 +57,18 @@ if(!isset($_SESSION['PHPSESSID']))
 		<strong class="tituloConvenio">	Control de Datos Ingresados:<br> 
 		<HR>
 		<BR>
-<?
+<?php 
 		if( $err1 != 0) {
 ?>
 			<font color="#FF0000"><strong>Debe Seleccionar una <em>Causa</em>.</strong></font>
 			<BR>
-<? 
+<?php  
 		}
 		if( $err2 != 0) {
 ?>
 			<font color="#FF0000"><strong>Debe Seleccionar un <em>Escrito</em>.</strong></font>
 			<BR>
-<? 
+<?php  
 		}
 
 	}
@@ -81,7 +81,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <TR>
 <TD>
 
-<a href="../EscritoCompletar.php?recup_Escrito=<? echo $idEscrito; ?>&flgUpdCboCausa=1&expediente=<? echo $idExpediente; ?>"><img src="../../Imagenes/volver.gif" border="no"></a>
+<a href="../EscritoCompletar.php?recup_Escrito=<?php  echo $idEscrito; ?>&flgUpdCboCausa=1&expediente=<?php  echo $idExpediente; ?>"><img src="../../Imagenes/volver.gif" border="no"></a>
 
 </TD>
 </TABLE>

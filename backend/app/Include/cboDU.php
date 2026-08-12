@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Modulo: cboDU.php																*/
 /* Funcion : arma y muestra un combobox(pulldown) con los tipos de DU			*/

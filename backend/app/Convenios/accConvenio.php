@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :accConvenio.php																	*/
 /* Funcion: Convenio														*/
@@ -48,7 +48,7 @@ switch($accion)
 <head>
 </head>
 <body>
-		<?
+		<?php 
 			switch($accion)
 			{
 				case  0: include('../Convenios/ConvenioCompletar.php');break;

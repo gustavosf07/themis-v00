@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updEmpresa.php																	*/
 /* Funcion: actualiza los datos del empresa					*/

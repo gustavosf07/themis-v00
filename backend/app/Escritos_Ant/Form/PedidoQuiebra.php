@@ -1,4 +1,4 @@
-<?
+<?php 
 //************************************************************************
 // Modulo : pedidoQuiebre.php
 // Funcion: Formulario para carga de datos del escrito Pedido de Quiebre

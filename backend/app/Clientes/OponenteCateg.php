@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : lstOponente.php															*/
 /* Funcion: Consulta de Clientes										*/
@@ -44,7 +44,7 @@ $StrSql2 = "SELECT * FROM CLI_Clientes where categoria=2 and idEmpresa=1";
 <link href="../Estilos/themis2.css" rel="stylesheet" type="text/css">
 </head>
 <body>
-<?
+<?php 
 	//echo $StrSql ."<BR>";
 	$link = mysql_pconnect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	if(!$link)

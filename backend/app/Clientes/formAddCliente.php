@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : formAddCliente.php																																			*/
 /* Funcion: Formulario para carga de datos de clientes nuevos														*/
@@ -158,32 +158,32 @@ function checkEmail(emailStr)
    
      <TR>
         <TD width="37%" class="fila1" >Apellido (*):</TD>
-        <TD  width="63%"><INPUT  name=apellido type= "text" size=25 maxlength="25" value="<? echo $recup_apellido; ?>">
+        <TD  width="63%"><INPUT  name=apellido type= "text" size=25 maxlength="25" value="<?php  echo $recup_apellido; ?>">
         </TD>
 
 	 <TR>
         <TD width="37%" class="fila2">Nombre (*):</TD>
-         <TD><INPUT  name=nombre type= "text" value="<? echo $recup_nombre; ?>" size=35 maxlength="35"></TD></TR>
+         <TD><INPUT  name=nombre type= "text" value="<?php  echo $recup_nombre; ?>" size=35 maxlength="35"></TD></TR>
 	
 	 <TR>
         <TD width="37%" height="28" class="fila1">Fecha Nacimiento: <font size="1">(dia/mes/a&ntilde;o)</font></TD>
-         <TD ><? $flag=2; include('../Include/CboFecha.php')?></TD></TR>
+         <TD ><?php  $flag=2; include('../Include/CboFecha.php')?></TD></TR>
 	<!--<INPUT type= "text"  name=cajaFecha onChange='fechas(this.value); this.value=""' size=25>-->
 	 <TR>
         <TD width="37%" height="25" class="fila2" >Tipo de Doc:</TD>
-         <TD><? include('../Include/cboTDoc.php'); ?></TD></TR>  
+         <TD><?php  include('../Include/cboTDoc.php'); ?></TD></TR>  
 	 <TR>
         <TD width="202" class="fila1" >Documento N&deg; (*):</TD>
-         <TD><INPUT  name=doc type= "text"  value="<? echo $recup_documento; ?>"  size=11 maxlength="11"></TD></TR>
+         <TD><INPUT  name=doc type= "text"  value="<?php  echo $recup_documento; ?>"  size=11 maxlength="11"></TD></TR>
 	 <TR>
         <TD width="202" class="fila2" >Nacionalidad:</TD>
-         <TD><? include('../Include/cboPais.php'); ?></TD></TR>
+         <TD><?php  include('../Include/cboPais.php'); ?></TD></TR>
 	 <TR>
         <TD width="202" class="fila1" >Estado Civil:</TD>
-         <TD><? include('../Include/cboEcivil.php'); ?></TD></TR>  
+         <TD><?php  include('../Include/cboEcivil.php'); ?></TD></TR>  
 	 <TR>
         <TD width="202" class="fila2" >Domicilio (*):</TD>
-         <TD><INPUT  name=domicilio type= "text"  value="<? echo $recup_domicilio; ?>" size=30 maxlength="30"></TD></TR>
+         <TD><INPUT  name=domicilio type= "text"  value="<?php  echo $recup_domicilio; ?>" size=30 maxlength="30"></TD></TR>
 	 <TR>
         <TD width="202" class="fila1">Localidad:</TD>
          <TD><INPUT  name=localidad type= "text" size=20 maxlength="20"></TD></TR>
@@ -192,7 +192,7 @@ function checkEmail(emailStr)
          <TD><INPUT  name=codigoPostal type= "text" size="10" maxlength="10"></TD></TR>	 
 	 <TR>
         <TD width="202" class="fila1" >Provincia:</TD>
-         <TD><? include('../Include/cboProvincias.php'); ?></TD></TR>	
+         <TD><?php  include('../Include/cboProvincias.php'); ?></TD></TR>	
 	 <TR>
         <TD width="202" class="fila2">Tel&eacute;fono Particular:</TD>
          <TD><INPUT name=telp type= "text" size="12" maxlength="12"></TD></TR>
@@ -201,7 +201,7 @@ function checkEmail(emailStr)
          <TD><INPUT name=telo type= "text" size="12" maxlength="12"></TD></TR> 
 	 <TR>
         <TD width="202" class="fila2">E-mail :</TD>
-         <TD><INPUT name=email type="text" value="<? echo $recup_email; ?>" size="50"></TD></TR>
+         <TD><INPUT name=email type="text" value="<?php  echo $recup_email; ?>" size="50"></TD></TR>
 <!--<INPUT name=email onChange='checkEmail(this.value); this.value=""' type="text" size="50" >-->
      <TR>
         <TD  class="fila1" height="90" align=left vAlign=top>Observaci&oacute;n:</TD>

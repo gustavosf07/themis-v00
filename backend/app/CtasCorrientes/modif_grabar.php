@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : modif_grabar.php																	*/
 /* Funcion: actualiza los datos del registro seleccionado					*/

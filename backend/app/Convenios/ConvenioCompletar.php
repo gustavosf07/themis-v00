@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConvenioCompletar.php														*/
 /* Funcion: Seleccion de Causa para crear Convenio 		*/
@@ -45,7 +45,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="titulo">Convenio de Honorarios
 </font>
-<? echo "<HR>"; ?>
+<?php  echo "<HR>"; ?>
 <FORM name = "frmenvio" action="Form/ValidarConvenio.php" method="post">
 <TABLE>
 	<TR><TD><img src="../Imagenes/ExpedCartula.gif" border="no"></TD><TD><?php include('../Include/CboExpedConvenio.php'); ?></TD></TR>
@@ -53,12 +53,12 @@ if(!isset($_SESSION['PHPSESSID']))
 
  <!-- <HR><img src="../Imagenes/CON_CompCampos.gif"> -->
   <table><TR><TD><img src="../Imagenes/CON_labor.gif"></TD></TR>
-		 <TR><TD><textarea name="labor" cols="55" rows="2"><? echo $recup_labor; ?> </textarea>
+		 <TR><TD><textarea name="labor" cols="55" rows="2"><?php  echo $recup_labor; ?> </textarea>
          </TD></TR>
 	     <TR><TD><img src="../Imagenes/CON_honorarios.gif"></TD></TR>
-		 <TR><TD><textarea name="honorario" cols="55" rows="2"><? echo $recup_honorario; ?> </textarea><br> </TD></TR><TR></TR>
+		 <TR><TD><textarea name="honorario" cols="55" rows="2"><?php  echo $recup_honorario; ?> </textarea><br> </TD></TR><TR></TR>
 		 <TR><TD><img src="../Imagenes/CON_plushonorario.gif"></TD></TR>
-		 <TR><TD><textarea name="plusHonorario" cols="55" rows="2"><? echo $recup_plusHonorario; ?> </textarea> </TD></TR>		   
+		 <TR><TD><textarea name="plusHonorario" cols="55" rows="2"><?php  echo $recup_plusHonorario; ?> </textarea> </TD></TR>		   
 </table>
 
 <br>

@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : clientes.php																																			*/
 /* Funcion: Formulario  ayuda: clientes        */

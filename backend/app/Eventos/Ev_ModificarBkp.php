@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : Ev_Modificar.php															*/
 /* Funcion: Realiza la modificacion fisica del evento en la base de datos 			    */

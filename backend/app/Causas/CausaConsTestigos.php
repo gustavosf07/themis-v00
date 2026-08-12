@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :CasExpConsTestigos.php.php													*/
 /* Funcion: Consulta de Testigos														*/
@@ -41,15 +41,15 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <img src="../Imagenes/ico70.jpg" width="36" height="39" border="no"> <font class="titulo"> 
-<? echo $titulo;
+<?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font> 
-<?
+<?php 
 	if(!isset($opcionBusq))
 	{
 ?>
-		<form action="CausaConsTestigos.php?titulo=<? echo $titulo ;?>" method="post">
+		<form action="CausaConsTestigos.php?titulo=<?php  echo $titulo ;?>" method="post">
 		<table>
 		<TR>
       <TD width="124"><font color="#000099" size="4"><strong>Consultar por:</strong></font></TD>
@@ -62,7 +62,7 @@ if(!isset($_SESSION['PHPSESSID']))
 		</table>
 		</form>
 		
-<?
+<?php 
 	}
 	else
 	{

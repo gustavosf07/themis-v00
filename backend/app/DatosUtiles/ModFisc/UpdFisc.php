@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updFISCALIA.php																	*/
 /* Funcion: actualiza los datos de LA FISCALIA					*/

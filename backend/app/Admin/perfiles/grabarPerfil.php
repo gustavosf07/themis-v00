@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : grabarUsuario.php															*/
 /* Funcion: Graba un usuario en la base de datos.				*/
@@ -41,7 +41,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
 
-<?
+<?php 
 
 getIdUser($_SESSION['host'],$_SESSION['bddConnect'],$_SESSION['usuario'],$_SESSION['password'],$idusuario);
 

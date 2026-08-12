@@ -3,7 +3,7 @@
 <body>
 <p><font size="+3"><b>ACREDITA PAGOS LEY 6.716 ART. 20</b></font> </p>
 <p>
-<?
+<?php 
 /****************************************************************************************
  Pagina : Ley6716_Art20.php
  Funcion: Levanta Ley6716_Art20.php, y lo copia a n plano <.TXT>

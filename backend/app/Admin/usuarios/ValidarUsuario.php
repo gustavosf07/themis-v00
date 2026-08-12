@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :ValidarUsuario.php														*/
 /* Funcion: Valida los campos a ingresar obligatorios									*/
@@ -41,7 +41,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
 
-<?
+<?php 
 
 	$err2 = 0;
 	if($apyNom=='') {
@@ -58,18 +58,18 @@ if(!isset($_SESSION['PHPSESSID']))
 		<strong class="tituloConvenio">	Control de Datos Ingresados:<br>
 		<HR>
 		<BR>
-<?
+<?php 
 		if($err2!=0) {
 ?>
 			<font color="#FF0000"><strong>Debe Ingresar el <em>Nombre y Apellido</em> del Usuario.</strong></font>
 			<BR>
-<?
+<?php 
 		}
 		if($err3!=0) {
 ?>
 			<font color="#FF0000"><strong>Debe Ingresar la <em>identificacion</em> del usuario.</strong></font>
 			<BR>
-<?
+<?php 
 		}
 	}
 	else
@@ -77,14 +77,14 @@ if(!isset($_SESSION['PHPSESSID']))
 ?>
 <BR>
 </table>
-<?
+<?php 
 	if( $suma > 0) {
 ?>
 
 <TABLE>
 <TR>
 <TD>
-<?
+<?php 
 		echo "<a href=\"editarUsuario.php?bd=1&idPersonal={$idPersonal}
 			&provincia=${idProvincia}
 			&tipoPersonal=${idTipoPersonal}

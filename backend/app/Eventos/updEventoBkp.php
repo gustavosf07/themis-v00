@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : updEvento.php																*/
 /* Funcion: Permite cambiar la informacion de un evento seleccionado 					*/

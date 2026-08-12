@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updAFJP.php																	*/
 /* Funcion: actualiza los datos del expedientes seleccionado 					*/

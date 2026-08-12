@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboExpedConvenio.php															*/
 /* Funcion: Muestra en un combobox los Nros Expedientes y caratulas  para crear convenio*/

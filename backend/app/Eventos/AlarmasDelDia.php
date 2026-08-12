@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : alarmassDelDia.php															*/
 /* Funcion: Muestra las alarmas que se han creado para el evento que se recibe como para	*/
@@ -36,10 +36,10 @@ if(!isset($_SESSION['PHPSESSID']))
 <LINK REL="stylesheet" Type="text/css" HREF="../estilos/themis2.css">
 </HEAD>
 <BODY>
-<FONT Class="titulo">Alarmas del Evento <? echo $idEvento; ?></FONT>
+<FONT Class="titulo">Alarmas del Evento <?php  echo $idEvento; ?></FONT>
 <HR>
 
-<?
+<?php 
 
 if(isset($_GET['dia']) && isset($_GET['mes']) && isset($_GET['anio'])) {
 	$fecEvento=$_GET['anio']."-".$_GET['mes']."-".$_GET['dia'];
@@ -99,28 +99,28 @@ else {
 				<TR>
 				<TD><strong>Evento:</strong></TD>
 				<TD></TD>
-				<TD><? echo $descrip; ?></TD>
+				<TD><?php  echo $descrip; ?></TD>
 				</TR>
 				<TR>
 				<TD><strong>Causa:</strong></TD>
 				<TD></TD>
-				<TD><? echo $nroexp." - ". $caratula; ?></TD>
+				<TD><?php  echo $nroexp." - ". $caratula; ?></TD>
 				</TR>
 				</TABLE>
 				<TABLE>
 				<TR>
 				<TD><strong>Fecha del Evento:</strong></TD>
 				<TD></TD>
-				<TD><? echo $fechaEvento; ?></TD>
+				<TD><?php  echo $fechaEvento; ?></TD>
 				<TD></TD>
 				<TD></TD>
 				<TD><strong>Hora:</strong></TD>
-				<TD><? echo $horaEvento; ?></TD>
+				<TD><?php  echo $horaEvento; ?></TD>
 				</TR>
 				<TR>
 				<TD><strong>Destinatario:</strong></TD>
 				<TD></TD>
-				<TD><? echo $row['apellido'].", ".$row['nombres']; ?></TD>
+				<TD><?php  echo $row['apellido'].", ".$row['nombres']; ?></TD>
 				</TR>
 				<TR></TR>
 				<TR></TR>
@@ -139,7 +139,7 @@ else {
 			   	<TD ><FONT  Class="mediumFonts" >Estado</FONT></TD>
 				<TD ><FONT  Class="mediumFonts" >Observación</FONT></TD>
 				</TR>
-				<?
+				<?php 
 				}
 				mysql_select_db ($_SESSION['bddConnect'], $link);
 				$resultado=mysql_db_query($_SESSION['bddConnect'], $StrSql);
@@ -188,7 +188,7 @@ else {
 				?>
 				</TABLE>
 				</Center>
-				<?
+				<?php 
 			}
 			mysql_close($link);
 		}
@@ -196,6 +196,6 @@ else {
 
 ?>
 <Br><Br><Br>
-<A href="EventosDelDia.php" target="_self">Ver Eventos del día  <? echo $fecEvTitulo; ?></A>
+<A href="EventosDelDia.php" target="_self">Ver Eventos del día  <?php  echo $fecEvTitulo; ?></A>
 </BODY>
 </HTML>

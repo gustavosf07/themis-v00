@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpFueros.php															*/
 /* Funcion: Consulta los expedientes por fueros 										*/
@@ -37,14 +37,14 @@ if(!isset($_SESSION['PHPSESSID']))
  if(!isset($cmdEnviar)) 
  {
 ?>
-	<form action="ConsExpFueros.php?titulo=<? echo $titulo ?>" method="post" name="frmConExpCli">
+	<form action="ConsExpFueros.php?titulo=<?php  echo $titulo ?>" method="post" name="frmConExpCli">
 	<table>
 		<tr>	
-			<td valign="top">Fuero</td><td><? include ('../Include/CboFueros.php'); ?></td>
+			<td valign="top">Fuero</td><td><?php  include ('../Include/CboFueros.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>
 	</form>
-<?
+<?php 
  }
 ?>

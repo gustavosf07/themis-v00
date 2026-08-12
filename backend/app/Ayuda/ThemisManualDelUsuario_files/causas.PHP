@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : causas.php																																			*/
 /* Funcion: Formulario  ayuda: Modulo Causas         */

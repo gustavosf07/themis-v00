@@ -1,4 +1,4 @@
-<?
+<?php 
 /******************************************************************************************************/
 /* Pagina : DelExpediente.php																						*/
 /* Funcion: Elimina un expediente de la base de datos													*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : conectar.php																*/
 /* Funcion: valida si el usuario y password ingresados son correctos					*/

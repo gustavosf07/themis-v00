@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : delEvento.php																*/
 /* Funcion: Ejecuta el borrado del evento seleccionado				 					*/

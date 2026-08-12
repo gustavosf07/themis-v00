@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : formAddCliente.php																																			*/
 /* Funcion: Formulario para carga de datos de clientes nuevos														*/
@@ -53,34 +53,34 @@ if(!isset($_SESSION['PHPSESSID']))
     <TBODY >
    	 <TR>
         <TD width="37%" class="fila2">Tipo de Cliente (*):</TD>
-         <TD ><? include('../Include/cboTcliente.php'); ?></TD></TR>
+         <TD ><?php  include('../Include/cboTcliente.php'); ?></TD></TR>
    
      <TR>
         <TD width="37%" class="fila1" >Denominacion Social (*):</TD>
-        <TD  width="63%"><INPUT  name=apellido type= "text" size=30 maxlength="30"  value="<? echo $recup_apellido; ?>"></TD>
+        <TD  width="63%"><INPUT  name=apellido type= "text" size=30 maxlength="30"  value="<?php  echo $recup_apellido; ?>"></TD>
  
 	 <TR>
         <TD width="37%" class="fila2">Socio Nombre (*):</TD>
-         <TD><INPUT  name=nombre type= "text" size=30 maxlength="30" value="<? echo $recup_nombre; ?>"></TD></TR>
+         <TD><INPUT  name=nombre type= "text" size=30 maxlength="30" value="<?php  echo $recup_nombre; ?>"></TD></TR>
 	
 	 <TR>
         <TD width="37%" height="28" class="fila1">Fecha Nacimiento: <font size="1">(dia/mes/a&ntilde;o)</font></TD>
-         <TD ><? $flag=2; include('../Include/CboFecha.php')?></TD></TR>
+         <TD ><?php  $flag=2; include('../Include/CboFecha.php')?></TD></TR>
 	 <TR>
         <TD width="37%" height="25" class="fila2" >Tipo de Doc/Inscripci&oacute;n:</TD>
-         <TD><? include('../Include/cboTDoc.php'); ?></TD></TR>  
+         <TD><?php  include('../Include/cboTDoc.php'); ?></TD></TR>  
 	 <TR>
         <TD width="202" class="fila1" >Documento N&deg; (*):</TD>
-         <TD><INPUT  name=doc type= "text" size=11 maxlength="11" value="<? echo $recup_documento; ?>"></TD></TR>
+         <TD><INPUT  name=doc type= "text" size=11 maxlength="11" value="<?php  echo $recup_documento; ?>"></TD></TR>
 	 <TR>
         <TD width="202" class="fila2" >Nacionalidad:</TD>
-         <TD><? include('../Include/cboPais.php'); ?></TD></TR>
+         <TD><?php  include('../Include/cboPais.php'); ?></TD></TR>
 	 <TR>
         <TD width="202" class="fila1" >Estado Civil:</TD>
-         <TD><? include('../Include/cboEcivil.php'); ?></TD></TR>  
+         <TD><?php  include('../Include/cboEcivil.php'); ?></TD></TR>  
 	 <TR>
         <TD width="202" class="fila2" >Domicilio Legal (*):</TD>
-         <TD><INPUT  name=domicilio type= "text" size=30 maxlength="30"  value="<? echo $recup_domicilio; ?>"></TD></TR>
+         <TD><INPUT  name=domicilio type= "text" size=30 maxlength="30"  value="<?php  echo $recup_domicilio; ?>"></TD></TR>
 	 <TR>
         <TD width="202" class="fila1">Localidad:</TD>
          <TD><INPUT  name=localidad type= "text" size=20 maxlength="20"></TD></TR>
@@ -89,7 +89,7 @@ if(!isset($_SESSION['PHPSESSID']))
          <TD><INPUT  name=codigoPostal type= "text" size="10" maxlength="10"></TD></TR>	 
 	 <TR>
         <TD width="202" class="fila1" >Provincia:</TD>
-         <TD><? include('../Include/cboProvincias.php'); ?></TD></TR>	
+         <TD><?php  include('../Include/cboProvincias.php'); ?></TD></TR>	
 	 <TR>
         <TD width="202" class="fila2">Tel&eacute;fono Particular:</TD>
          <TD><INPUT name=telp type= "text" size="12" maxlength="12"></TD></TR>
@@ -98,7 +98,7 @@ if(!isset($_SESSION['PHPSESSID']))
          <TD><INPUT name=telo type= "text" size="12" maxlength="12"></TD></TR> 
 	 <TR>
         <TD width="202" class="fila2">E-mail :</TD>
-         <TD><INPUT name=email type="text" size="50" maxlength="50"  value="<? echo $recup_email; ?>"></TD></TR>
+         <TD><INPUT name=email type="text" size="50" maxlength="50"  value="<?php  echo $recup_email; ?>"></TD></TR>
      <TR>
         <TD  class="fila1" height="90" align=left vAlign=top>Observaci&oacute;n:</TD>
           

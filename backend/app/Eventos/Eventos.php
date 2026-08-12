@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : eventos.php																	*/
 /* Funcion: Muestra los eventos del dia y permite cargar un nuevo evento en la base de  */

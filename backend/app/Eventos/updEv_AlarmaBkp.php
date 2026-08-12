@@ -1,4 +1,4 @@
-<?
+<?php 
 if(isset($fileLog))
 	$fileLog=$FPATHLOG . $FNAMELOG. date('dmY',time()) . $FEXT_LOG;
 

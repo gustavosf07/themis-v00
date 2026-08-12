@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboProvincias.php															*/
 /* Funcion: Muestra en un combobox las Provincias 										*/

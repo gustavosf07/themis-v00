@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : AltaAlarma.php																*/
 /* Funcion: Permite cargar datos para una nueva alarma  								*/
@@ -53,39 +53,39 @@ if(!isset($_SESSION['PHPSESSID']))
     <!--DWLayoutTable-->
     <TR> 
       <TD><img src="../Imagenes/ActivAlarma.gif"></TD>
-	  <? if($recupAlarma==1) { ?>
+	  <?php  if($recupAlarma==1) { ?>
 	      <TD><Input name=alarma type='checkbox' value="1" checked></TD>
-      <? } else { ?>
+      <?php  } else { ?>
 	      <TD><Input name=alarma type='checkbox' value="1" ></TD>
-	  <? } ?>
+	  <?php  } ?>
 	  <td width="272"></td>
     </TR>
     <TR> 
       <TD><img src="../Imagenes/FecAlarma.gif"></TD>
       <TD> 
-        <? $flag=3; include('cboFechaAlarma.php')?>
+        <?php  $flag=3; include('cboFechaAlarma.php')?>
       </TD>
       <td></td>
     </TR>
     <TR> 
       <TD><img src="../Imagenes/HoraAlarma.gif"></TD>
-      <TD><? include('cboHorasAlarma.php'); ?></TD>
+      <TD><?php  include('cboHorasAlarma.php'); ?></TD>
       <td></td>
     </TR>
   </TABLE>	
   <TABLE>	
     <TR> 
       <TD><img src="../Imagenes/EVE_cada.gif" align="left"></TD>
-      <TD><? include('../include/cboVeces.php'); ?> </TD>
+      <TD><?php  include('../include/cboVeces.php'); ?> </TD>
       <TD><img src="../Imagenes/EVE_veces.gif" align="left"></TD>
-      <TD><? include('../include/cboFrecuencia.php'); ?> </TD>
+      <TD><?php  include('../include/cboFrecuencia.php'); ?> </TD>
       <TD><img src="../Imagenes/EVE_minutos.gif" align="left"></TD>
       <td></td>
   </TABLE>	
 <hr>
 <TABLE>
 	<TR>
-		<TD><img src="../Imagenes/Destinatario.gif"></TD><TD><? include('./destinatarios.php'); ?> </TD>
+		<TD><img src="../Imagenes/Destinatario.gif"></TD><TD><?php  include('./destinatarios.php'); ?> </TD>
 	</TR>
 </TABLE>
 <BR>

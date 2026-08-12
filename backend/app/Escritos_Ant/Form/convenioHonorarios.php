@@ -1,4 +1,4 @@
-<?
+<?php 
 //****************************************************************************
 // Modulo : Convenio de Honorarios.php
 // Funcion: Formulario para carga de datos del escrito Convenio de Honorarios

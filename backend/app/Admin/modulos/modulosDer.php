@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modulosDer.php															    */
 /* Funcion: Administracion de Modulos - Derecha										    */
@@ -88,20 +88,20 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <FORM name="frmModulos" action="delModulo.php" method="post">
-<? echo $idModulo; ?>
+<?php  echo $idModulo; ?>
 	<TABLE>
 		<TR><TD>
 			<B><fieldset><legend>Modulo</legend>
 			<TABLE>
 	   		 <TR>
     	    	<TD class="filaTipo4">Identificador:</TD>
-	    	     <TD><INPUT  name=idMod type= "text" size=2 maxlength="2" value="<? echo $idModulo; ?>"> </INPUT>  </TD></TR>   
+	    	     <TD><INPUT  name=idMod type= "text" size=2 maxlength="2" value="<?php  echo $idModulo; ?>"> </INPUT>  </TD></TR>   
 	   		 <TR>
     	    	<TD class="filaTipo3">Nombre:</TD>
-	    	     <TD><INPUT  name=nuevoMod type= "text" size=25 maxlength="25" value="<? echo $nombreMod; ?>"> </TD></TR>   
+	    	     <TD><INPUT  name=nuevoMod type= "text" size=25 maxlength="25" value="<?php  echo $nombreMod; ?>"> </TD></TR>   
 	   		 <TR>
     	    	<TD class="filaTipo4">Pagina Principal:</TD>
-	    	     <TD><INPUT  name=nuevoMod type= "text" size=30 maxlength="30" value="<? echo $paginaMod; ?>"></TD></TR>   
+	    	     <TD><INPUT  name=nuevoMod type= "text" size=30 maxlength="30" value="<?php  echo $paginaMod; ?>"></TD></TR>   
 			</TABLE>
 			</fieldset></B>
 		</TD></TR>

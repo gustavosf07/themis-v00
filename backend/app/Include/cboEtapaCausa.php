@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboEtapaCausa.php																																		*/
 /* Funcion: Muestra en un combobox de las etapas de la causa														*/

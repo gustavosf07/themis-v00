@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : destinatarios.php																																		*/
 /* Funcion: Muestra en un combobox los destinatarios que pueden recibir una alarma														*/

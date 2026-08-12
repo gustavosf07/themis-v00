@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :addCobro.php																*/
 /* Funcion: reliza el  alta fisica en Cobro				*/

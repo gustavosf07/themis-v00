@@ -1,4 +1,4 @@
-<?
+<?php 
 //************************************************************************
 // Modulo : PedQuiebra.php
 // Funcion: Formulario para carga de datos del escrito Pedido Quiebra
@@ -47,17 +47,17 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <LINK REL="stylesheet" Type="text/css" href="../../Estilos/infjur.css">
 <body>
-<?
+<?php 
 if(!isset($idExpediente))
 	$idExpediente=$_POST['idExpediente'];
 
 ?>
 		<strong class="tituloConvenio">	Pedido de Quiebra</strong>
-<FORM name = "frmIntimacion"  action="PedQuiebra.php?idExpediente=<? echo $idExpediente ?>" method="post">
+<FORM name = "frmIntimacion"  action="PedQuiebra.php?idExpediente=<?php  echo $idExpediente ?>" method="post">
 <TABLE >
 	<TR>
       <TD><b>Importe Deuda:</b></TD>
-		<TD><input name="deuda"  maxlength="80" size="80" value="<? echo $recup_deuda; ?>"> </textarea> </TD></TR>
+		<TD><input name="deuda"  maxlength="80" size="80" value="<?php  echo $recup_deuda; ?>"> </textarea> </TD></TR>
 </TABLE >
 <BR>
 <center>

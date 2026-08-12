@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updSeguros.php																	*/
 /* Funcion: actualiza los datos de seguros 					*/

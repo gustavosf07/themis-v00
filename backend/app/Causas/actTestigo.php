@@ -1,4 +1,4 @@
-<?
+<?php 
 /******************************************************************************************/
 /* Pagina : actTestigo.php																			*/
 /* Funcion: Muestra los datos del testigo seleccionado para actualizarlo			*/
@@ -103,15 +103,15 @@ $StrSqlUpdTest= $select . $from .$where;
   </TR>
   <tr> 
     <td class="filaTipo2"><label>Apellido *</label></td>
-    <td><input name="apellido" type="text" size="20" maxlength="20" class="cuadrotexto" value="<? echo $apellido; ?>"></td>
+    <td><input name="apellido" type="text" size="20" maxlength="20" class="cuadrotexto" value="<?php  echo $apellido; ?>"></td>
   </tr>
   <TR>
   <TD class="filaTipo1">Nombres *</TD>
-  <TD><input name="nombres" type="text" size="30" maxlength="30" class="cuadrotexto" value="<? echo $nombres; ?>"></TD>
+  <TD><input name="nombres" type="text" size="30" maxlength="30" class="cuadrotexto" value="<?php  echo $nombres; ?>"></TD>
   </TR>
   <TR>
   	<TD class="filaTipo2">Tipo Documento y Número*</TD>
-	<TD><?php require_once('../Include/cboTDoc.php'); ?> <input name="documNro" type="text" size="10" maxlength="10" class="cuadrotexto" value="<? echo $NroDoc; ?>"></TD>
+	<TD><?php require_once('../Include/cboTDoc.php'); ?> <input name="documNro" type="text" size="10" maxlength="10" class="cuadrotexto" value="<?php  echo $NroDoc; ?>"></TD>
   </TR>
   <TR>
   	<TD class="filaTipo1">Estado Civil *</TD>
@@ -123,15 +123,15 @@ $StrSqlUpdTest= $select . $from .$where;
   </TR>
   <TR>
   		<TD class="filaTipo1">Domicilio</TD>
-		<TD><input name="domicilio" type="text" size="30" maxlength="30" class="cuadrotexto" value="<? echo $Domicilio; ?>"></TD>
+		<TD><input name="domicilio" type="text" size="30" maxlength="30" class="cuadrotexto" value="<?php  echo $Domicilio; ?>"></TD>
   </TR>
   <TR>
   		<TD class="filaTipo2">Localidad</TD>
-		<TD><input name="localidad" type="text" size="30" maxlength="30" class="cuadrotexto" value="<? echo $localidad; ?>"></TD>
+		<TD><input name="localidad" type="text" size="30" maxlength="30" class="cuadrotexto" value="<?php  echo $localidad; ?>"></TD>
   </TR>
   <TR>
   		<TD class="filaTipo1">Codigo Postal</TD>
-		<TD><input name="codPostal" type="text" size="10" maxlength="10" class="cuadroTexto" value="<? echo $codPostal; ?>"></TD>
+		<TD><input name="codPostal" type="text" size="10" maxlength="10" class="cuadroTexto" value="<?php  echo $codPostal; ?>"></TD>
   </TR>
   <TR>
   		<TD class="filaTipo2">Provincia</TD>
@@ -139,23 +139,23 @@ $StrSqlUpdTest= $select . $from .$where;
   </TR>
   <TR>
   		<TD class="filaTipo1">Telefono Particular</TD>
-		<TD><input name="telPartic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<? echo $telParticular?>"></TD>
+		<TD><input name="telPartic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<?php  echo $telParticular?>"></TD>
   </TR>
   <TR>
   		<TD class="filaTipo2">Telefono Adicional</TD>
-		<TD><input name="telAdic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<? echo $telAdicional; ?>"></TD>
+		<TD><input name="telAdic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<?php  echo $telAdicional; ?>"></TD>
   </TR>
   <TR>
   		<TD class="filaTipo1">Fecha Nacimiento</TD>
-		<TD><input name="fecNacimiento" type="text" value="<? echo fcnSetFechas(1,$fecNacimiento);?>" size="10" maxlength="10" class="cuadroTexto"></TD>
+		<TD><input name="fecNacimiento" type="text" value="<?php  echo fcnSetFechas(1,$fecNacimiento);?>" size="10" maxlength="10" class="cuadroTexto"></TD>
   </TR>
   <TR>
   		<TD class="filaTipo2">Email</TD>
-		<TD><input name="email" type="text" size="50" maxlength="50" class="cuadroTexto" value="<? echo $email; ?>"></TD>
+		<TD><input name="email" type="text" size="50" maxlength="50" class="cuadroTexto" value="<?php  echo $email; ?>"></TD>
   </TR>
   <TR>
   		<TD valign="top" class="filaTipo1">Observación</TD>
-		<TD><textarea name="txtobserv" cols="50" rows="5" class="cuadrotexto"><? echo $observacion; ?></textarea></TD>
+		<TD><textarea name="txtobserv" cols="50" rows="5" class="cuadrotexto"><?php  echo $observacion; ?></textarea></TD>
   </TR>
 </table>
 

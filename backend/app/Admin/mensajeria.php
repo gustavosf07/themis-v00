@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : mensajeria.php  															*/
 /* Funcion: Administra el proceso EnviMe                                				*/
@@ -40,7 +40,7 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <img src="../Imagenes/ico93.jpg" width="40" height="38" border="no"> <font class="titulo"> Mensajería
-<?
+<?php 
 // Obtengo los valores actuales de la Registry
 $cmd = "c:\\apache\\htdocs\\{$DIRWORK}\\ejec\\leerReg.exe ";
 
@@ -60,15 +60,15 @@ $smtpOrigen = exec($cmd."SmtpOrigen");
 $enviMe = exec($cmd."EnviMe");
 ?>
 <!--
-<? if($enviMe=="ON") {
+<?php  if($enviMe=="ON") {
 ?>
 		<img src="../Imagenes/b01-verde.gif">
-<?
+<?php 
 	}
 	else {
 ?>
 		<img src="../Imagenes/b01-rojo.gif">
-<?
+<?php 
 	}
 ?>
 -->
@@ -83,15 +83,15 @@ $enviMe = exec($cmd."EnviMe");
    		 <TR>
         	<TD class="filaTipo1">Host:</TD>
 	         <TD><INPUT  name=msmtpHost type= "text" size=25 maxlength="100"
-			       value="<? echo $smtpHost; ?>"> </TD></TR>
+			       value="<?php  echo $smtpHost; ?>"> </TD></TR>
    		 <TR>
         	<TD class="filaTipo2">Port:</TD>
 	         <TD ><INPUT  name=msmtpPort type= "text" size=5 maxlength="5"
-			       value="<? echo $smtpPort; ?>"> </TD></TR>
+			       value="<?php  echo $smtpPort; ?>"> </TD></TR>
    		 <TR>
 	        <TD class="filaTipo1">Mail de:</TD>
     	     <TD ><INPUT  name=msmtpOrigen type= "text" size=25 maxlength="50"
-			       value="<? echo $smtpOrigen; ?>"> </TD></TR>
+			       value="<?php  echo $smtpOrigen; ?>"> </TD></TR>
 	</TABLE>
 	</fieldset></B>
 
@@ -102,19 +102,19 @@ $enviMe = exec($cmd."EnviMe");
    		 <TR>
         	<TD class="filaTipo1">Host:</TD>
 	         <TD ><INPUT  name=mmyHost type="text" size=25 maxlength="100"
-			       value="<? echo $myHost; ?>"> </TD></TR>
+			       value="<?php  echo $myHost; ?>"> </TD></TR>
 	     <TR>
 	        <TD class="filaTipo2">DSN:</TD>
     	     <TD ><INPUT  name=mmyDSN type="text" size=25 maxlength="25"
-			       value="<? echo $myDSN; ?>"> </TD></TR>
+			       value="<?php  echo $myDSN; ?>"> </TD></TR>
 	   	 <TR>
     	    <TD class="filaTipo1">Usuario:</TD>
         	 <TD ><INPUT  name=mmyUsr type= "text" size=25 maxlength="25"
-			       value="<? echo $myUsr; ?>"> </TD></TR>
+			       value="<?php  echo $myUsr; ?>"> </TD></TR>
 	   	 <TR>
     	    <TD class="filaTipo1">Password:</TD>
 	         <TD ><INPUT  name=mmyPwd type="password" size=25 maxlength="25"
-			       value="<? echo $myPwd; ?>"> </TD></TR>
+			       value="<?php  echo $myPwd; ?>"> </TD></TR>
 	</TABLE>
 	</fieldset></B>
 </TD></TR>
@@ -125,19 +125,19 @@ $enviMe = exec($cmd."EnviMe");
 	   	 <TR>
    	    <TD class="filaTipo1">Directorio:</TD>
         	 <TD ><INPUT  name=mlogDir type= "text" size=60 maxlength="255"
-			       value="<? echo $LogDir; ?>"> </TD></TR>
+			       value="<?php  echo $LogDir; ?>"> </TD></TR>
 <!--
     	 <TR>
 	        <TD class="filaTipo2" >Pantalla:</TD>
     	    <TD > <select name=monScreen size="1">
-				  <? if($printOnScreen=="SI") { ?>
+				  <?php  if($printOnScreen=="SI") { ?>
 				  		<option selected>SI</option>
 				  		<option >NO</option>
-				  <? }
+				  <?php  }
 				  	 else { ?>
  				  		<option >SI</option>
 				  		<option selected>NO</option>
-				  <?
+				  <?php 
 					 }	?>
 				  </select> </TD></TR>
 -->
@@ -149,15 +149,15 @@ $enviMe = exec($cmd."EnviMe");
 			<TD align="center"><input name="btnActualizar" type="submit" value="Actualizar Parametros" class="smallFonts" ></TD>
 </FORM>
 <!--
-<? if($dormir == "NO") { ?>
+<?php  if($dormir == "NO") { ?>
 		<FORM action="actualizarEstado.php?dormir=SI"
 		      method="post" name = "frmenvio">
 			<TD align="center"><input name="btnReload" type="submit" value="Bajar Proceso" class="smallFonts"></TD>
-<? }else {		?>
+<?php  }else {		?>
 		<FORM action="actualizarEstado.php?dormir=NO"
 		      method="post" name = "frmenvio">
 			<TD align="center"><input name="btnReload2" type="submit" value="Subir Proceso" class="smallFonts"></TD>
-<? } ?>
+<?php  } ?>
 -->
 </FORM>
 <!--

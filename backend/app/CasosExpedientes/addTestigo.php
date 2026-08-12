@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :AddTestigo.php																*/
 /* Funcion: reliza el  alta fisica de un Testigo asociado a un expediente				*/

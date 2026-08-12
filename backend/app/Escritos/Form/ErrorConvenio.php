@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :ErrorValConvenio.php															*/
 /* Funcion: Presenta el error de validacion ocurrido y permite volver				*/
@@ -40,7 +40,7 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <img src="../../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
-<? 
+<?php  
 	echo "<a href=\"../ConvenioCompletar.php?recup_honorario={$_POST['honorario']}&
 											 recup_labor={$_POST['labor']}&
 											 recup_plusHonorario={$_POST['plusHonorario']}&

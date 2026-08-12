@@ -1,4 +1,4 @@
-<?
+<?php 
 echo "<TABLE>";
 echo "<TR>";
 echo "<TD><Input type=text name=dia size=2 ></TD>";

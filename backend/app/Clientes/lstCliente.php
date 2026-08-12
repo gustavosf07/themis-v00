@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :lstcliente.php															*/
 /* Funcion: Consulta los clientes										*/
@@ -50,7 +50,7 @@ if(!isset($_SESSION['PHPSESSID']))
 	<table>
 	<tr>	
       <td><img src="../Imagenes/Cliente_por.gif" width="111" height="30" border="no"></td>
-<td><? include ('../Include/cboClienteIdCliente.php'); ?></td>
+<td><?php  include ('../Include/cboClienteIdCliente.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>

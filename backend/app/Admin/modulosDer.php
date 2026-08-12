@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modulosDer.php																    */
 /* Funcion: Administracion de Modulos - Dereccha												    */

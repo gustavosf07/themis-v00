@@ -1,4 +1,4 @@
-<?
+<?php 
 /***************************************************************************************/
 /* Pagina : updVarios.php																	*/
 /* Funcion: actualiza los datos de varios					*/

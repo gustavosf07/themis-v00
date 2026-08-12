@@ -1,4 +1,4 @@
-<?
+<?php 
 require('../include/funciones.php');
 require('../Include/Cfg.php');
 $filelog=$FPATHLOG . $FNAMELOG . $FEXT_LOG;
@@ -26,7 +26,7 @@ if(!isset($_SESSION['PHPSESSID']))
 Menu Principal<BR>
 <HR>
 <Table>
-<?
+<?php 
 
 getIdUser($_SESSION['host'],$_SESSION['bddConnect'],$_SESSION['usuario'],$_SESSION['password'],$idusuario);
 

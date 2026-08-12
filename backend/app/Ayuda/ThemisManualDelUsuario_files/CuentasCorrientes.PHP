@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : CuentasCorrientes.php																																			*/
 /* Funcion: Formulario  ayuda: Cuentas Corrientes         */

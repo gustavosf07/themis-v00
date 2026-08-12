@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : perfiles.php															    */
 /* Funcion: Administracion de Perfiles												    */
@@ -46,7 +46,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <img src="../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="titulo">Perfiles
 </font>
 <HR>
-<? 
+<?php  
 $SqlMod="Select t.descripcion perfil,
 				m.nombre modulo
 		 From USR_PERFIL p, USR_tipoPersonal t, USR_Modulos m
@@ -97,16 +97,16 @@ $StrUpd="Insert into CAU_Convenios (idExpediente, fecAlta, usrAlta)
 ?>	
 				</TABLE>
 				<BR>
-				<strong>Perfil: </strong><? echo $rst['perfil']; ?> 				
+				<strong>Perfil: </strong><?php  echo $rst['perfil']; ?> 				
 				<TABLE>
 				<TR Class="filaTipoHead">
 				<TD ><FONT  Class="mediumFonts" >Modulos con Acceso</FONT></TD>
 				</TR>
-<?
+<?php 
 			}
 ?>
-			<TD ><FONT  Class="SmallFonts" ><? echo $rst['modulo']; ?></FONT></TD></TR>
-<?			
+			<TD ><FONT  Class="SmallFonts" ><?php  echo $rst['modulo']; ?></FONT></TD></TR>
+<?php 			
 			$perfAnt=$rst['perfil'];	
 		}
 	}

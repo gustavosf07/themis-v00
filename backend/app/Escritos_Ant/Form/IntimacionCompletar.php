@@ -1,4 +1,4 @@
-<?
+<?php 
 //************************************************************************
 // Modulo : Intimacion.php
 // Funcion: Formulario para carga de datos del escrito Sucesión
@@ -47,20 +47,20 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <LINK REL="stylesheet" Type="text/css" href="../../Estilos/infjur.css">
 <body>
-<? 
+<?php  
 if(!isset($idExpediente))
 	$idExpediente=$_POST['idExpediente'];
 
 ?>
 
-<FORM name = "frmIntimacion"  action="Intimacion.php?idExpediente=<? echo $idExpediente ?>" method="post">
+<FORM name = "frmIntimacion"  action="Intimacion.php?idExpediente=<?php  echo $idExpediente ?>" method="post">
 <TABLE >
 	<TR><TD><img src="../../Imagenes/FecEvento.gif"></TD>
-		<TD><? $flag=1; include("../cboFecha.php"); ?> </TD></TR>
+		<TD><?php  $flag=1; include("../cboFecha.php"); ?> </TD></TR>
 </TABLE >
 <TABLE >
 	<TR><TD><img src="../../Imagenes/CON_labor.gif">Documentacion</TD></TR>
-	 <TR><TD><textarea name="docum" cols="60" rows="3"><? echo $recup_docum; ?> </textarea>
+	 <TR><TD><textarea name="docum" cols="60" rows="3"><?php  echo $recup_docum; ?> </textarea>
 </TABLE>
 <BR>
 <center>

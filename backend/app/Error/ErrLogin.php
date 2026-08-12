@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : PageMesgError.php								*/
 /* Funcion: Muestra mensajes de error 							*/

@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : expedientes.php																																			*/
 /* Funcion: Formulario  ayuda: Expedientes         */

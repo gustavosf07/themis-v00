@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modulosIzq.php																    */
 /* Funcion: Administracion de Modulos - Modulos												    */
@@ -43,7 +43,7 @@ if(!isset($_SESSION['PHPSESSID']))
 	<link href="../Estilos/themis2.css" rel="stylesheet" type="text/css">
 </head>
 <body>
-<? 
+<?php  
 $SqlMod="Select idModulo, nombre, pagPrincipal
 		 From USR_Modulos";
 		 
@@ -81,11 +81,11 @@ $StrUpd="Insert into CAU_Convenios (idExpediente, fecAlta, usrAlta)
 	<TR><TD>
 	<select name="Modulos" size="10" >
 				
-<?
+<?php 
 		while($rst=mysql_fetch_array($resultado)) {	
 ?>
-			<option><? echo $rst['nombre']; ?> </option>
-<?
+			<option><?php  echo $rst['nombre']; ?> </option>
+<?php 
 		}
 	}
 ?>

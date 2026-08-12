@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : lstFechas.php																*/
 /* Funcion: Mostrar las Fechas desde hasta para consultar expedientes					*/
@@ -37,19 +37,19 @@ if(!isset($_SESSION['PHPSESSID']))
  if(!isset($cmdEnviar))
  {
 ?>
-	<form action="ConsExpFecha.php?titulo=<? echo $titulo ?>" method="post" name="frmConExpCli">
+	<form action="ConsExpFecha.php?titulo=<?php  echo $titulo ?>" method="post" name="frmConExpCli">
 	<table>
 		<tr>
-			<td valign="top">Fecha Desde</td><td><? $flag=5; include ('../Include/CboFecha.php'); ?></td>
+			<td valign="top">Fecha Desde</td><td><?php  $flag=5; include ('../Include/CboFecha.php'); ?></td>
 		</tr>
 		<tr>
-			<td valign="top">Fecha Hasta</td><td><? $flag=6; include ('../Include/CboFecha.php'); ?></td>
+			<td valign="top">Fecha Hasta</td><td><?php  $flag=6; include ('../Include/CboFecha.php'); ?></td>
 		</tr>
 		<tr>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>
 	</form>
-<?
+<?php 
  }
 ?>

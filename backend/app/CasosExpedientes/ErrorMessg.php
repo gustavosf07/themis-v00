@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : PageMesgError.php								*/
 /* Funcion: Muestra mensajes de error 							*/
@@ -14,7 +14,7 @@
 <LINK REL="stylesheet" Type="text/css" HREF="../Estilos/themis2.css">
 </HEAD>
 <BODY>
-<Font CLASS="ErrorMessg"><? echo $mensaje; ?></FONT><BR>
+<Font CLASS="ErrorMessg"><?php  echo $mensaje; ?></FONT><BR>
 <A Href= "javascript:history.back();"><Font CLASS="mediumFonts">Volver</FONT></A>
 </BODY>
 </HTML>

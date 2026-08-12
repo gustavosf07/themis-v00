@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :ValidarPersJuridica.php														*/
 /* Funcion: Valida los campos a ingresar obligatorios									*/
@@ -55,7 +55,7 @@ if(!isset($_SESSION['PHPSESSID']))
 		$err3 = 1;
 	}
 	$err4 = 0;
-	if(ereg("^[ ]*$",$_POST['domicilio'])) {
+	if(preg_match('/^\s*$/', )) {
 		$err4 = 1;
 	}	
 	$suma=$err0+$err1+$err2+$err3+$err4;
@@ -64,28 +64,28 @@ if(!isset($_SESSION['PHPSESSID']))
 		<strong class="tituloConvenio">	Control de Datos Ingresados:<br> 
 		<HR>
 		<BR>
-<?
+<?php 
 		if( $err0 != 0) {
 ?>
 <font color="#FF0000"><strong>Debe Seleccionar un <em>Tipo de Cliente </em>.</strong></font> 
 <BR>
-<?      }
+<?php       }
 		if( $err1 != 0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar una <em>Denominacion Social </em>válido.</strong></font> 
 <BR>
-<? 
+<?php  
 		}
 		if($err2!=0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar un <em>Apellido y Nombre </em><font color="#FF0000"><strong>válido.</strong></font></strong></font> 
 <BR>
-<? 
+<?php  
 		}
 		if($err3!=0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar un Numero de <em>Documento </em><font color="#FF0000"><strong><font color="#FF0000"><strong>válido</strong></font></strong></font></strong></font>.<BR>
-<? 
+<?php  
 		}
 		if($err4!=0) {
 ?>
@@ -94,7 +94,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <BR>
 <br>
 
-<? }
+<?php  }
 	echo "<a href=\"formAddPersJurid.php?recup_apellido={$_POST['apellido']} &
 										 recup_nombre={$_POST['nombre']}& 
 										 recup_documento={$_POST['doc']}&

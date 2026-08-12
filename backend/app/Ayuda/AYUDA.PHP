@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : acercaDE.php																																			*/
 /* Funcion: Formulario la ayuda Acerca De														*/

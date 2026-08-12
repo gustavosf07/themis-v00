@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : EventoBorrar.php															*/
 /* Funcion: Muestra  un lista de evento que pueden ser eliminados						*/
@@ -41,13 +41,13 @@ if(!isset($idEvento))
 <BODY>
 <FONT Class="tituloAgenda"><img src="../Imagenes/ico01.jpg" border="no">Eliminar Evento </FONT>
 <HR>
-<?
+<?php 
 	$flgAccion='D';
 	include('./EventosListado.php');
 ?>
 </BODY>
 </HTML>
-<?
+<?php 
 }
 else
 	 {

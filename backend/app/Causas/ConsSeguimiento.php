@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : consSeguimiento.php 														*/
 /* Funcion: Consulta los Testigos por numero de Expediente								*/
@@ -153,7 +153,7 @@ $StrSqlConv="SELECT CAU_Convenios.fecAlta as fe, CAU_Convenios.Observacion as ob
 </head>
 <body>
 <p><img src="../Imagenes/ico42.jpg" width="43" height="39"> <font class="titulo"> 
-  <? echo "Seguimiento de la Causa";
+  <?php  echo "Seguimiento de la Causa";
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?> </font> 
@@ -214,7 +214,7 @@ $StrSqlConv="SELECT CAU_Convenios.fecAlta as fe, CAU_Convenios.Observacion as ob
   </tr>
 </table>
 <BR>
-<? if($rcsConv['obs']!= '') { ?>
+<?php  if($rcsConv['obs']!= '') { ?>
 <table width="80%" border="0" cellpadding="1" cellspacing="1">
   <tr> 
     <td width="15%"><font color="#006699" size="4" face="Times New Roman, Times, serif"><strong>Convenio:</strong></font></td>
@@ -226,7 +226,7 @@ $StrSqlConv="SELECT CAU_Convenios.fecAlta as fe, CAU_Convenios.Observacion as ob
       Convenio</a></strong></font></td>
   </tr>
 </table>
-<? } ?>
+<?php  } ?>
 <BR>
 <table width="73%" border="0" cellpadding="1" cellspacing="1">
 <tr> 
@@ -276,7 +276,7 @@ $StrSqlConv="SELECT CAU_Convenios.fecAlta as fe, CAU_Convenios.Observacion as ob
   <?php } while ($rcEvento = mysql_fetch_assoc($resultado2)); ?>
 </table><BR>
 
-  <? 	  mysql_close($link); ?>
+  <?php  	  mysql_close($link); ?>
   <BR>
   <BR>
   <BR>

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :DUadd.php																*/
 /* Funcion: reliza el  alta fisica de un dato util				*/

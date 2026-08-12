@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : datosUtiles.php																																			*/
 /* Funcion: Formulario  ayuda: Datos Utiles         */

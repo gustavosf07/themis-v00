@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : presentacion.php								*/
 /* Funcion: muestra una imagen con el logo del sistema					*/

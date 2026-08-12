@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : updEvento.php																*/
 /* Funcion: Permite cargar datos para un evento a modificar 								*/
@@ -116,16 +116,16 @@ if(!isset($_SESSION['PHPSESSID']))
 			<TD><img src="../Imagenes/causa.gif"></TD>
 	</TR>
 	<TR>
-			<TD><? include("cboCausas.php"); ?></TD>
+			<TD><?php  include("cboCausas.php"); ?></TD>
 	</TR>
 	</TABLE>
 	<TABLE>
 		<TR>
 				<TD><img src="../Imagenes/FecEvento.gif"></TD>
-		    	<TD><strong><FONT  Class="mediumFonts" ><? $flag=1; include("cboFecha.php"); ?></FONT></strong></TD>
+		    	<TD><strong><FONT  Class="mediumFonts" ><?php  $flag=1; include("cboFecha.php"); ?></FONT></strong></TD>
 		</TR>
 		<TR>
-				<TD><img src="../Imagenes/HoraEvento.gif"></TD><TD><?	include('cboHoras.php'); ?> </TD>
+				<TD><img src="../Imagenes/HoraEvento.gif"></TD><TD><?php 	include('cboHoras.php'); ?> </TD>
 		</TR>
 	</TABLE>
 
@@ -135,7 +135,7 @@ if(!isset($_SESSION['PHPSESSID']))
 			<TD valign="top"><img src="../Imagenes/MensajeEvento.gif"><Font class="SmallFonts"> (Maximo 160 caracteres) </Font></TD>
 		</TR>
 		<TR>
-			<TD><TextArea name=txtEvento rows='4' cols='60'  class="cuadroTexto" ><? echo $descrip; ?></Textarea></TD>
+			<TD><TextArea name=txtEvento rows='4' cols='60'  class="cuadroTexto" ><?php  echo $descrip; ?></Textarea></TD>
 		</TR>
 			<TD></TD>
 
@@ -146,7 +146,7 @@ if(!isset($_SESSION['PHPSESSID']))
   <tr>
     <td width="29%"><img src="../Imagenes/CLOCK.GIF" width="34" height="37" align="middle"></td>
     <td width="71%"><FONT class="tituloAgenda">Alarma </FONT> </td>
-	<td >  </td><TD><input  name="idAlarma" type="text" value="<? echo $alarma ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
+	<td >  </td><TD><input  name="idAlarma" type="text" value="<?php  echo $alarma ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
   </tr>
 
 
@@ -156,7 +156,7 @@ if(!isset($_SESSION['PHPSESSID']))
     <!--DWLayoutTable-->
     <TR>
       <TD><img src="../Imagenes/ActivAlarma.gif"></TD>
-	  <? if ($alarma != 0)
+	  <?php  if ($alarma != 0)
 			 echo "<TD><Input name=alarma type='checkbox' value=\"1\"  checked></TD>";
 	   else
 	 	     echo "<TD><Input name=alarma type='checkbox' value=\"0\" ></TD>";
@@ -166,29 +166,29 @@ if(!isset($_SESSION['PHPSESSID']))
     <TR>
       <TD><img src="../Imagenes/FecAlarma.gif"></TD>
       <TD>
-        <? $flag=3; include('cboFechaAlarma.php')?>
+        <?php  $flag=3; include('cboFechaAlarma.php')?>
       </TD>
       <td></td>
     </TR>
     <TR>
       <TD><img src="../Imagenes/HoraAlarma.gif"></TD>
-      <TD><? include('cboHorasAlarma.php'); ?></TD>
+      <TD><?php  include('cboHorasAlarma.php'); ?></TD>
       <td></td>
     </TR>
   </TABLE>
   <TABLE>
     <TR>
       <TD><img src="../Imagenes/EVE_cada.gif" align="left"></TD>
-      <TD><? include('../include/cboVeces.php'); ?> </TD>
+      <TD><?php  include('../include/cboVeces.php'); ?> </TD>
       <TD><img src="../Imagenes/EVE_veces.gif" align="left"></TD>
-      <TD><? include('../include/cboFrecuencia.php'); ?> </TD>
+      <TD><?php  include('../include/cboFrecuencia.php'); ?> </TD>
       <TD><img src="../Imagenes/EVE_minutos.gif" align="left"></TD>
       <td></td>
   </TABLE>
 <hr>
 <TABLE>
 	<TR>
-		<TD><img src="../Imagenes/Destinatario.gif"></TD><TD><? include('./destinatarios.php'); ?> </TD>
+		<TD><img src="../Imagenes/Destinatario.gif"></TD><TD><?php  include('./destinatarios.php'); ?> </TD>
 	</TR>
 </TABLE>
 <BR>

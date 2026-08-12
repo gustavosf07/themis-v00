@@ -1,4 +1,4 @@
-<?
+<?php 
 //******************************************************************
 // Modulo : generarAcumulacion.php
 // Funcion: Formulario para carga de datos del escrito Acumulación
@@ -83,7 +83,7 @@ $apyNom=$row['caratula'];
 															   pedidoAcum={$pedidoAcum},
 															   juzgado={$juzgado},
 															   seccion={$seccion}" method="post">
-<? include('../../Include/Cfg.php');
+<?php  include('../../Include/Cfg.php');
 
 // Se abre plantilla (<Nombre_Escrito>.TXT) en modo lectura. 
 	if (!$fp_leido = abrirArchivo($PATH_ESCPLANTILLA."Acumulacion.txt",'r'))

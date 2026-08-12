@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpTProceso.php															*/
 /* Funcion: Consulta los expedientes por Fueros 										*/
@@ -43,13 +43,13 @@ $StrSql = $select ." ". $from ." ".$where ;
 	<link href="../Estilos/themis2.css" rel="stylesheet" type="text/css">
 </head>
 <body>
-<img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> <? echo $titulo;
+<img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> <?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font>
 <img src="../Imagenes/ConsExpTProc.gif" border="no">
 <BR>
-<?  
+<?php   
 	
 	$StrSql = $StrSql . $_POST['idTipoProc'];
 	

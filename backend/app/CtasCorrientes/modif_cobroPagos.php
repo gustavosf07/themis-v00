@@ -1,4 +1,4 @@
-<?
+<?php 
 if(!isset($fileLog))
 {	require('../Include/Cfg.php');
 	$fileLog=$FPATHLOG . $FNAMELOG. date('dmY',time()) . $FEXT_LOG;
@@ -30,8 +30,8 @@ if(!isset($_SESSION['PHPSESSID']))
 <?php require_once('../Connections/ConnBDGAMMA.php'); ?> 
 <?php
 $colname_Rec_ctacte = 1;
-if (isset($HTTP_GET_VARS['id'])) {
-  $colname_Rec_ctacte = (get_magic_quotes_gpc()) ? $HTTP_GET_VARS['id'] : addslashes($HTTP_GET_VARS['id']);
+if (isset($_GET['id'])) {
+  $colname_Rec_ctacte = (get_magic_quotes_gpc()) ? $_GET['id'] : addslashes($_GET['id']);
 }
 mysql_select_db($database_ConnBDGAMMA, $ConnBDGAMMA);
 $query_Rec_ctacte = sprintf("SELECT CLI_Clientes.idCliente, CLI_Clientes.ApyNom, CLI_Creditos.idCredito, CLI_Creditos.FechaAlta, CLI_Creditos.cuotaValor, CLI_Creditos.cuotaCant, CLI_Creditos.importe, CLI_Creditos.factRecibo, CLI_Creditos.observacion, CLI_Creditos.fecAlta FROM CLI_Creditos, CLI_Clientes WHERE idCredito = %s and CLI_Clientes.idCliente= CLI_Creditos.idConvenio", $colname_Rec_ctacte);
@@ -57,7 +57,7 @@ $totalRows_Rec_ctacte = mysql_num_rows($Rec_ctacte);
   <table width="80%" border="0" cellspacing="0" cellpadding="0">
     <tr> 
       <td width="24%" bgcolor="#FFFFCC"><strong>Registro:</strong></td>
-      <td width="76%" bordercolor="#9966FF"> <div align="left"><strong><input  name="idCredito" type="text" value="<? echo $row_Rec_ctacte['idCredito'];?>"  readonly="true" size="4" maxlength="4" > 
+      <td width="76%" bordercolor="#9966FF"> <div align="left"><strong><input  name="idCredito" type="text" value="<?php  echo $row_Rec_ctacte['idCredito'];?>"  readonly="true" size="4" maxlength="4" > 
           </strong></div></td>
     </tr>
     <tr> 

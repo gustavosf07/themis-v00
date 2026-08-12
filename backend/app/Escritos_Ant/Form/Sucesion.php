@@ -1,4 +1,4 @@
-<?
+<?php 
 //************************************************************************
 // Modulo : Susecion.php
 // Funcion: Formulario para carga de datos del escrito Sucesión

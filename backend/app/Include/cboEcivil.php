@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Modulo: cboEcivil.php																*/
 /* Funcion : arma y muestra un combobox(pulldown) con los tipos de estado civil			*/

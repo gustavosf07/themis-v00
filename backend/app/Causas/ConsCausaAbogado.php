@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsCausaAbogado.php															*/
 /* Funcion: Consulta los expedientes por Usuario 										*/
@@ -89,11 +89,11 @@ $StrSql = $select . $from .$where .$idCausa;
 </head>
 <body>
 <img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> 
-<? echo $_POST['titulo'];
+<?php  echo $_POST['titulo'];
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?> </font> Consulta de la Causa por Abogado 
-<? 
+<?php  
 		echo "<BR>Abogado:".strtoupper($user['ApyNom']);
 		echo "<TABLE width=\"95%\">";
 		echo "<TR Class=\"filaTipoHead\">";

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : EscritoCompletar.php														*/
 /* Funcion: Muestra un listado con los tipos de escritos disponibles para crear 		*/
@@ -52,7 +52,7 @@ if(!isset($_SESSION['PHPSESSID']))
 	<TR><TD><img src="../Imagenes/ExpedCartula.gif" border="no"></TD><TD><?php include('../Include/CboExpedCaratulas.php'); ?></TD></TR>
 </TABLE>
 <br><br>
-<?
+<?php 
 	$StrSql = "SELECT Descripcion,
                       PaginaPhp
                FROM ESC_TipoEscrito

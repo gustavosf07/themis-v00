@@ -1,4 +1,4 @@
-<?
+<?php 
 /******************************************************************************************************/
 /* Pagina : DelCausa.php																						*/
 /* Funcion: Elimina un expediente de la base de datos													*/

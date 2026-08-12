@@ -1,4 +1,4 @@
-<?
+<?php 
 /************************************************************************************************
  Pagina	      : funcionesEscritos.php
  Funcion      : Transacciones varias en archivos .PHP, relacionados con Escritos.

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :acc.php																	*/
 /* Funcion:Define que accion se ha seleccionado realizar con datos utiles				*/
@@ -52,7 +52,7 @@ switch($accion)
 <head>
 </head>
 <body>
-		<?
+		<?php 
 			switch($accion)
 			{
 				case  0: include('DUlistar.php');break;

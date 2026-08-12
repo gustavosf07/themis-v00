@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : confirmDelEv.php															*/
 /* Funcion: Muestra  un evento a eliminar  										*/
@@ -44,7 +44,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <BR>
 <BR>
 <form  name="frm1" action="delEvento.php" target="_self" method="post">
-<?
+<?php 
 	$link = mysql_connect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	if (!$link )
 	{

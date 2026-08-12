@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboCausas.php																																		*/
 /* Funcion: Muestra en un combobox las causas que pueden recibir una alarma														*/

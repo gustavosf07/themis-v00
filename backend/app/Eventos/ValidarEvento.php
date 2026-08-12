@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :ValidarEvento.php														*/
 /* Funcion: Valida los campos a ingresar obligatorios									*/
@@ -42,7 +42,7 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <img src="../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="MediumFonts">
-<?
+<?php 
 	//Valido los datos correspondientes al Evento
 	$err1 = 0;
 	if($_POST["idCausa"]=='null') {
@@ -55,7 +55,7 @@ if(!isset($_SESSION['PHPSESSID']))
 	}
 
 	$err3 = 0;
-	if(ereg("^[ ]*$",$_POST['txtEvento'])) {
+	if(preg_match('/^\s*$/', )) {
 		$err3 = 1;
 	}
 
@@ -100,54 +100,54 @@ if(!isset($_SESSION['PHPSESSID']))
 		<strong class="tituloConvenio">	Control de Datos Ingresados:<br>
 		<HR>
 		<BR>
-<?
+<?php 
 		if( $err1 != 0) {
 ?>
 			<font color="#FF0000"><strong>Debe Seleccionar una <em>Causa</em>.</strong></font>
 			<BR>
-<?
+<?php 
 		}
 		if($err2!=0) {
 ?>
 			<font color="#FF0000"><strong>La fecha del Evento no es válida</strong></font>
 			<BR>
-<?
+<?php 
 		}
 		if($err3!=0) {
 ?>
 			<font color="#FF0000"><strong>Debe Ingresar el texto correspondiente al <em>Mensaje</em></strong></font>
 			<BR>
-<?
+<?php 
 		}
 		if($err4!=0) {
 ?>
 			<font color="#FF0000"><strong>La fecha de la Alarma no es válida</em></strong></font>
 			<BR>
-<?
+<?php 
 		}
 		if($err5!=0) {
 ?>
 			<font color="#FF0000"><strong>Debe ingresar la Hora de la Alarma</strong></font>
 			<BR>
-<?
+<?php 
 		}
 		if($err6!=0) {
 ?>
 			<font color="#FF0000"><strong>Debe ingresar el <em>destinatario</em></strong></font>
 			<BR>
-<?
+<?php 
 		}
 		if($err7!=0) {
 ?>
 			<font color="#FF0000"><strong>La fecha u hora de la alarma no puede ser posterior al evento</strong></font>
 			<BR>
-<?
+<?php 
 		}
 ?>
 <BR>
 </table>
 <br>
-<?
+<?php 
 	echo "<a href=\"EventoNuevo.php?flgUpdCboCausa=1&
 									causa={$_POST['idCausa']}&
 									recupEvDia={$_POST['evDia']}&
@@ -168,7 +168,7 @@ if(!isset($_SESSION['PHPSESSID']))
 									\" target=\"ag_frder\">Volver a Modificar</a>";
 ?>
 </table>
-<?
+<?php 
 	}
 	else
 		include("addEvento.php");

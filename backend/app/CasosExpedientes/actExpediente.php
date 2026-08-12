@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : actExpediente.php															*/
 /* Funcion: Muestra los datos del expedientes seleccionado para actualizarlo			*/
@@ -93,28 +93,28 @@ $StrSql = $select . $from .$where .$idExpediente;
   <table width="73%">
   	<TR class="filatipo1">
 		<TD class="smallfonts">Carpeta Nro:</TD>
-		<TD><input type="text" name="idExpediente" value="<? echo $idExpediente ?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
+		<TD><input type="text" name="idExpediente" value="<?php  echo $idExpediente ?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
 	</TR>
   	<TR class="filatipo2">
 		<TD class="smallfonts">Expediente</TD>
-		<TD><input type="text" name="nroExp" value="<? echo $nroExp ;?>"   size="20" maxlength="20" class="cuadrotexto"></TD>
+		<TD><input type="text" name="nroExp" value="<?php  echo $nroExp ;?>"   size="20" maxlength="20" class="cuadrotexto"></TD>
 	</TR>
     <tr class="filatipo1">
       <td class="smallfonts">Cliente</td>
-      <td width="70%" class="filatipo1"> <? $flgUpdCboClientes=true;
+      <td width="70%" class="filatipo1"> <?php  $flgUpdCboClientes=true;
 						   include('../Include/CboClientes.php');
 						?>
       </td>
   </tr>
   <tr class="filatipo2">
     <td class="smallfonts">Caratula</td>
-	<td class="filaTipo2"><input type="text" name="caratula" value = "<? echo $caratula ; ?>" class="cuadrotexto" size="70" maxlength="80" > </td>
+	<td class="filaTipo2"><input type="text" name="caratula" value = "<?php  echo $caratula ; ?>" class="cuadrotexto" size="70" maxlength="80" > </td>
   </tr>
   <tr class="filatipo1">
-    <td class="smallfonts">Fecha Suceso</td><td class="filatipo1"><input name="fecSuceso" type="text" size="10" maxlength="10" value="<? echo fcnSetFechas(1,$fecSuceso)?>" class="cuadrotexto" ></td>
+    <td class="smallfonts">Fecha Suceso</td><td class="filatipo1"><input name="fecSuceso" type="text" size="10" maxlength="10" value="<?php  echo fcnSetFechas(1,$fecSuceso)?>" class="cuadrotexto" ></td>
   </tr>
   <tr class="filatipo2">
-	    <td class="smallfonts">Relato</td><td><textarea name="relato" cols="50" rows="5" class="cuadrotexto" ><? echo $relato; ?></textarea></td>
+	    <td class="smallfonts">Relato</td><td><textarea name="relato" cols="50" rows="5" class="cuadrotexto" ><?php  echo $relato; ?></textarea></td>
   </tr>
 </table>
 <Center>

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpClientes.php															*/
 /* Funcion: Consulta los expedientes por cliente 										*/
@@ -54,11 +54,11 @@ $StrSql = "SELECT CAU_Causas.idCausa, EXP_Expedientes.nroExp, CLI_Clientes.ApyNo
 </head>
 <body>
 <img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> 
-<? echo "Consultar Causa";
+<?php  echo "Consultar Causa";
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font> Consulta de la Causa por Cliente
-<?  
+<?php   
 	//$StrSql = $StrSql . $_POST['idCliente'];
 	$link = mysql_connect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	

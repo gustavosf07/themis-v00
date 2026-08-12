@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : conociendo.php																																			*/
 /* Funcion: Formulario  ayuda: Conociend a Themis         */

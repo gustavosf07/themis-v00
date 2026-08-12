@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : editarPerfil.php												    */
 /* Funcion: Editar Usuario										    */
@@ -46,8 +46,8 @@ if(!isset($_SESSION['PHPSESSID']))
 <img src="../../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="titulo">Perfiles
 </font>
 <HR>
-<FORM action="ValidarPerfil.php?idPersonal=<? echo $idPersonal; ?>&BD=<? echo $BD; ?>&accion=<? echo $accion; ?>" method="post" name = "frmModifUsr">
-<?
+<FORM action="ValidarPerfil.php?idPersonal=<?php  echo $idPersonal; ?>&BD=<?php  echo $BD; ?>&accion=<?php  echo $accion; ?>" method="post" name = "frmModifUsr">
+<?php 
 
 if(($accion=="modificar") or ($accion=="eliminar")) {
 
@@ -105,11 +105,11 @@ if(($accion=="modificar") or ($accion=="alta")) {
 		<TABLE>
 			<TR>
 			    <TD Class="filaTipo3" width="202"><strong><FONT  class="SmallFonts" >Perfil</FONT></strong></TD>
-			    <TD ><FONT  Class="SmallFonts" ><INPUT name="perfil" value="<? echo $perfil; ?>" size="50" ></Font></TD>
+			    <TD ><FONT  Class="SmallFonts" ><INPUT name="perfil" value="<?php  echo $perfil; ?>" size="50" ></Font></TD>
 			</TR>
 		   	<TR>
 			    <TD Class="filaTipo4" width="202"><strong><FONT  class="SmallFonts" >Modulo</FONT></strong></TD>
-			    <TD ><FONT  Class="SmallFonts" ><INPUT name="modulo" value="<? echo $modulo; ?>" size="20" ></Font></TD>
+			    <TD ><FONT  Class="SmallFonts" ><INPUT name="modulo" value="<?php  echo $modulo; ?>" size="20" ></Font></TD>
 			</TR>
 		</TABLE>
 <center>
@@ -117,7 +117,7 @@ if(($accion=="modificar") or ($accion=="alta")) {
 			<TD align="center"><input name="btnCancelar" type="reset" value="Cancelar" class="smallFonts"></TD>
 </FORM>
 </center>
-<?
+<?php 
 }
 else{
    // Eliminar...
@@ -128,11 +128,11 @@ else{
 		<TABLE>
 			<TR>
 			    <TD Class="filaTipo3" width="202"><strong><FONT  class="SmallFonts" >Nombre y Apellido</FONT></strong></TD>
-			    <TD width="20"><FONT  Class="SmallFonts" ><INPUT name="apyNom" value="<? echo $apyNom; ?>" size="50" ></Font></TD>
+			    <TD width="20"><FONT  Class="SmallFonts" ><INPUT name="apyNom" value="<?php  echo $apyNom; ?>" size="50" ></Font></TD>
 			</TR>
 		   	<TR>
 			    <TD Class="filaTipo4" width="202"><strong><FONT  class="SmallFonts" >Nombre Usuario</FONT></strong></TD>
-			    <TD ><FONT  Class="SmallFonts" ><INPUT name="idUser" value="<? echo $idUser; ?>" size="20" ></Font></TD>
+			    <TD ><FONT  Class="SmallFonts" ><INPUT name="idUser" value="<?php  echo $idUser; ?>" size="20" ></Font></TD>
 			</TR>
 		</TABLE>
 <BR>
@@ -141,7 +141,7 @@ else{
 
 <a href="usuarios.php" target="_self">Volver</a>
 </FORM>
-<?
+<?php 
 }
 ?>
 

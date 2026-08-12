@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :accJuris.php																	*/
 /* Funcion:Define que accion se ha seleccionado realizar con Jurisprudencia				*/
@@ -51,7 +51,7 @@ switch($accion)
 <head>
 </head>
 <body>
-		<?
+		<?php 
 			switch($accion)
 			{
 				case  0: include('JurisVisitar.php');break;

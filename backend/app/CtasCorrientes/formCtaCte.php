@@ -6,7 +6,7 @@ $Rec_Clte_Conve = mysql_query($query_Rec_Clte_Conve, $ConnBDGAMMA) or die(mysql_
 $row_Rec_Clte_Conve = mysql_fetch_assoc($Rec_Clte_Conve);
 $totalRows_Rec_Clte_Conve = mysql_num_rows($Rec_Clte_Conve);
 ?>
-<?
+<?php 
 /***********************************************************/
 /* Modulo : formCtaCte.php																																			*/
 /* Funcion: Formulario para carga de datos de ctas ctes														*/
@@ -89,7 +89,7 @@ if(!isset($_SESSION['PHPSESSID']))
 	
     <TR>
       <TD class="fila2">Fecha Factura: <font size="2">(dia/mes/a&ntilde;o)</font></TD>
-      <TD><? $flag=1; include('../Include/CboFecha.php')?></TD>
+      <TD><?php  $flag=1; include('../Include/CboFecha.php')?></TD>
     </TR>
    
     <TR> 

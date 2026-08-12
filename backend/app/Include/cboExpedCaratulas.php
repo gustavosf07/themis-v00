@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboExpedCaratulas.php															*/
 /* Funcion: Muestra en un combobox los Nros Expedientes y caratulas  para relacionarlos con las causas		*/

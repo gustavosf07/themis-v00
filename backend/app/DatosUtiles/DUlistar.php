@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : DUlistar.php															*/
 /* Funcion: opcion para buscar segun la categoria de  tipo de datos utiles cargados								*/
@@ -45,11 +45,11 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <img src="../Imagenes/ico70.jpg" width="36" height="39" border="no"> <font class="titulo1"> Listar
 </font> 
-<?
+<?php 
 	if(!isset($opcionBusq))
 	{
 ?>
-<form action="DUlistar.php?titulo=<? echo $titulo ;?>" method="post">
+<form action="DUlistar.php?titulo=<?php  echo $titulo ;?>" method="post">
 		
   <table>
     <TR>
@@ -97,7 +97,7 @@ if(!isset($_SESSION['PHPSESSID']))
   </table>
   
 </form>
-<?
+<?php 
 	}
 	else
 	{

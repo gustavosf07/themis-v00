@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : consExpedientes.php															*/
 /* Funcion: Muestra un listado con los expedientes creados								*/
@@ -43,15 +43,15 @@ if(!isset($_SESSION['PHPSESSID']))
 </head>
 <body>
 <img src="../Imagenes/ico70.jpg" width="36" height="39" border="no"> <font class="titulo">
-<? echo $titulo;
+<?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>";
 ?></font>
-<?
+<?php 
 	if(!isset($opcionBusq))
 	{
 ?>
-<form action="CasExpConsultar.php?titulo=<? echo $titulo ;?>" method="post">
+<form action="CasExpConsultar.php?titulo=<?php  echo $titulo ;?>" method="post">
 
   <table>
     <TR>
@@ -89,7 +89,7 @@ if(!isset($_SESSION['PHPSESSID']))
     </TR>
   </table>
 		</form>
-<?
+<?php 
 	}
 	else
 	{

@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : accCliente.php															*/
 /* Funcion: Consulta los clientes										*/
@@ -106,24 +106,24 @@ $StrSql = $select . $from .$where .$idCliente;
 Modificar Datos del Cliente</font> 
 <form action="updCliente.php" method="post">
 		<table>
-			<tr><td class="filaTipo4">Cliente Nª:  </td><TD><input  name="idCliente" type="text" value="<? echo $idCliente ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
-			<tr><td class="filaTipo3">Apellido:</td><td><input name="apellido" type="text" size="25" maxlength="25" class="cuadrotexto" value="<? echo $apellido; ?>"></td></tr>
-			<tr><td class="filaTipo4">Nombres:</td><td><input name="nombres" type="text" size="35" maxlength="35" class="cuadrotexto" value="<? echo $nombres; ?>"></td></tr>
+			<tr><td class="filaTipo4">Cliente Nª:  </td><TD><input  name="idCliente" type="text" value="<?php  echo $idCliente ;?>"  readonly="true" size="4" maxlength="4" class="filatipohead"></TD>
+			<tr><td class="filaTipo3">Apellido:</td><td><input name="apellido" type="text" size="25" maxlength="25" class="cuadrotexto" value="<?php  echo $apellido; ?>"></td></tr>
+			<tr><td class="filaTipo4">Nombres:</td><td><input name="nombres" type="text" size="35" maxlength="35" class="cuadrotexto" value="<?php  echo $nombres; ?>"></td></tr>
 			<tr><TD class="filaTipo3">Tipo Documento y Número:</TD>
 <TD><?php require_once('../Include/cboTDoc.php'); ?>
-        <input name="documNro" type="text" size="11" maxlength="11" class="cuadrotexto" value="<? echo $NroDoc; ?>"></TD> </TR>
+        <input name="documNro" type="text" size="11" maxlength="11" class="cuadrotexto" value="<?php  echo $NroDoc; ?>"></TD> </TR>
    			<tr><td class="filaTipo4">Nacionalidad:</td><td><?php  require_once('../Include/CboPais.php'); ?></td></tr>
    			<tr><td class="filaTipo3">Estado Civil:</td><td><?php  $flgUpdEstados=true;  include('../include/cboEcivil.php'); ?></td></tr>
-      		<tr><td height="30" class="filaTipo4">Domicilio:</td><td><input name="domicilio" type="text" size="30" maxlength="30" class="cuadrotexto" value="<? echo $domicilio;?>"></td></tr>
-			<tr><td class="filaTipo3">Localidad:</td><td><input name="localidad" type="text" size="30" maxlength="30" class="cuadrotexto" value="<? echo $localidad;?>"></td></tr>
-			<tr><td class="filaTipo4">Codigo Postal:</td><td><input name="codPostal" type="text" size="10" maxlength="10" class="cuadroTexto" value="<? echo $codPostal; ?>"></td></tr>
+      		<tr><td height="30" class="filaTipo4">Domicilio:</td><td><input name="domicilio" type="text" size="30" maxlength="30" class="cuadrotexto" value="<?php  echo $domicilio;?>"></td></tr>
+			<tr><td class="filaTipo3">Localidad:</td><td><input name="localidad" type="text" size="30" maxlength="30" class="cuadrotexto" value="<?php  echo $localidad;?>"></td></tr>
+			<tr><td class="filaTipo4">Codigo Postal:</td><td><input name="codPostal" type="text" size="10" maxlength="10" class="cuadroTexto" value="<?php  echo $codPostal; ?>"></td></tr>
    			<tr><td class="filaTipo3">Provincia</td><td><?php require_once('../Include/CboProvincias.php'); ?></td>  </tr>
-			<!-- <tr><td class="filaTipo3">Provincia</td><td><?//php  echo $provincia; ?></td>  </tr>-->
-			<tr><td class="filaTipo4">Telefono:</td><td><input name="telPartic" type="text" size="12" maxlength="12" class="cuadrotexto" value="<? echo $telParticular?>"></td></tr>
-			<tr><td class="filaTipo3">Telef.Adic.:</td><td><input name="telAdic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<? echo $telAdicional; ?>"></td></tr>
-			<tr><td class="filaTipo4">Email:</td><td><input name="email" type="text" size="50" maxlength="50" class="cuadroTexto" value="<? echo $email; ?>"></td></tr>
+			<!-- <tr><td class="filaTipo3">Provincia</td><td><?php //php  echo $provincia; ?></td>  </tr>-->
+			<tr><td class="filaTipo4">Telefono:</td><td><input name="telPartic" type="text" size="12" maxlength="12" class="cuadrotexto" value="<?php  echo $telParticular?>"></td></tr>
+			<tr><td class="filaTipo3">Telef.Adic.:</td><td><input name="telAdic" type="text" size="10" maxlength="10" class="cuadrotexto" value="<?php  echo $telAdicional; ?>"></td></tr>
+			<tr><td class="filaTipo4">Email:</td><td><input name="email" type="text" size="50" maxlength="50" class="cuadroTexto" value="<?php  echo $email; ?>"></td></tr>
             <TR><TD valign="top" class="filaTipo3">Observación:</TD>
-			<TD><textarea name="obs" cols="50" rows="5" class="cuadrotexto"><? echo $obs; ?></textarea></TD></TR>
+			<TD><textarea name="obs" cols="50" rows="5" class="cuadrotexto"><?php  echo $obs; ?></textarea></TD></TR>
 
         </table>
 

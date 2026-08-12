@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : EventoListado.php															*/
 /* Funcion: Muestra un listado con los eventos a futuro que se pueden modificar 	    */

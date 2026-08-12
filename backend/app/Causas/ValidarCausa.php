@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :ValidarCausa.php														*/
 /* Funcion: Valida los campos a ingresar obligatorios									*/
@@ -64,34 +64,34 @@ if(!isset($_SESSION['PHPSESSID']))
 		<strong class="tituloConvenio">	Control de Datos Ingresados:<br> 
 		<HR>
 		<BR>
-<?
+<?php 
 				
 		if( $err0 != 0) {
 ?>
 <font color="#FF0000"><strong>Debe Seleccionar un <em>Expediente</em>.</strong></font> 
 <BR>
-<? 
+<?php  
 						}
 
 		if( $err1 != 0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar la<em> Etapa de la Causa</em>.</strong></font> 
 <BR>
-<? 
+<?php  
 						}
 
 		if( $err2 != 0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar el<em> Fuero de la Causa</em>.</strong></font> 
 <BR>
-<? 
+<?php  
 						}
 
 		if( $err3 != 0) {
 ?>
 <font color="#FF0000"><strong>Debe Ingresar la<em> Situación del Cliente</em>.</strong></font> 
 <BR>
-<? 
+<?php  
 						}
 
 		if( $err4 != 0) {
@@ -104,7 +104,7 @@ if(!isset($_SESSION['PHPSESSID']))
 
 <BR>
 <br>
-<? }
+<?php  }
 	echo "<a href=\"CausaAgregar.php?flgUpdCboCausa=1&
 										expediente={$_POST['idExpediente']}&
 									 flgCausa=1&	

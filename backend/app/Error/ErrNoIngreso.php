@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : PageMesgError.php								*/
 /* Funcion: Muestra mensajes de error 							*/
@@ -15,7 +15,7 @@ require('../include/Cfg.php');
 <LINK REL="stylesheet" Type="text/css" HREF="../Estilos/themis2.css">
 </HEAD>
 <BODY>
-<Font CLASS="titulo"><? echo $mensaje; ?></FONT><BR>
-<A Href= "<? echo "http://".$SERVIDOR."/{$DIRWORK}/index.htm"; ?>"><Font CLASS="mediumFonts">Volver</FONT></A>
+<Font CLASS="titulo"><?php  echo $mensaje; ?></FONT><BR>
+<A Href= "<?php  echo "http://".$SERVIDOR."/{$DIRWORK}/index.htm"; ?>"><Font CLASS="mediumFonts">Volver</FONT></A>
 </BODY>
 </HTML>

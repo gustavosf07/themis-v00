@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsCausaFecha.php															*/
 /* Funcion: Consulta las Causa  por Fechas desde-hasta								*/
@@ -62,11 +62,11 @@ logText($fileLog,$StrSql);
 </head>
 <body>
 <img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> 
-<? echo $titulo;
+<?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font> Consulta de la Causa por Fecha 
-<?  
+<?php   
 	
 	$link = mysql_connect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 	if(!$link)

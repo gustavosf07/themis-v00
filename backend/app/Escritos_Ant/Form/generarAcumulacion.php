@@ -1,4 +1,4 @@
-<?
+<?php 
 //******************************************************************
 // Modulo : generarAcumulacion.php
 // Funcion: Formulario para carga de datos del escrito Acumulación
@@ -49,7 +49,7 @@ if(!isset($_SESSION['PHPSESSID']))
 <body>
 <!--<Font Class="titulo1" >Completar Acumulacion</font><BR><HR>-->
 
-<? include('../../Include/Cfg.php');
+<?php  include('../../Include/Cfg.php');
 
 // Se abre plantilla (<Nombre_Escrito>.TXT) en modo lectura. 
 	if (!$fp_leido = abrirArchivo($PATH_ESCPLANTILLA."Acumulacion.txt",'r'))

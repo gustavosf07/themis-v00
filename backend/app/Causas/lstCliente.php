@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpClientes.php															*/
 /* Funcion: Consulta los expedientes por cliente 										*/
@@ -42,7 +42,7 @@ if(!isset($_SESSION['PHPSESSID']))
   testigo asociado: </strong> </font> <br>
   <table>
 		<tr>	
-			<td><img src="../Imagenes/Cliente1.gif" border="no"></td><td><? include ('../Include/CboClientesTestigo.php'); ?></td>
+			<td><img src="../Imagenes/Cliente1.gif" border="no"></td><td><?php  include ('../Include/CboClientesTestigo.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 		</table>

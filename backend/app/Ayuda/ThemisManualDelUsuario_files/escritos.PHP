@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : escritos.php																																			*/
 /* Funcion: Formulario  ayuda: Datos Escritos         */

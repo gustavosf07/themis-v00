@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpClientes.php															*/
 /* Funcion: Consulta los expedientes por cliente 										*/

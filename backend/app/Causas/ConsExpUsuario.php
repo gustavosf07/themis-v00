@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpUsuario.php															*/
 /* Funcion: Consulta los expedientes por Usuario 										*/
@@ -74,13 +74,13 @@ $StrSql = $select ." ". $from ." ".$where ;
 	<link href="../Estilos/themis2.css" rel="stylesheet" type="text/css">
 </head>
 <body>
-<img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> <? echo $titulo;
+<img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> <?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font>
 
 <img src="../Imagenes/ConsExpUsuario.gif" border="no">
-<? 
+<?php  
 		if (mysql_errno($link) == 0)
 		{
 			echo "<BR>Usuario:".strtoupper($user['ApyNom']);

@@ -1,4 +1,4 @@
-<?
+<?php 
 function validate_email($string)
 {
 

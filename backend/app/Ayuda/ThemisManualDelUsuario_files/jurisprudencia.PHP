@@ -1,4 +1,4 @@
-<?
+<?php 
 /***********************************************************/
 /* Modulo : jurisprudencia.php																																			*/
 /* Funcion: Formulario  ayuda: Jurisprudencia         */

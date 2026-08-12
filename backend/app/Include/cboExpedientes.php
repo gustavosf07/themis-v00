@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboExpedientes.php															*/
 /* Funcion: Muestra en un combobox los Expedientes  existentes							*/

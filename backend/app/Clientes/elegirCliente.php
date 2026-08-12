@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina :elegirCliente.php															*/
 /* Funcion: Consulta los pesonas fisicas o juridicas										*/

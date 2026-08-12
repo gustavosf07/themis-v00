@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : ConsExpFuero.php															*/
 /* Funcion: Consulta los expedientes por Usuario 										*/
@@ -47,11 +47,11 @@ $StrSql = $select ." ". $from ." ".$where ;
 </head>
 <body>
 <img src="../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> 
-<? echo $titulo;
+<?php  echo $titulo;
 	if ($accion >= 0 )
 			echo "<HR>"; 
 ?></font>Consulta de la Causa por Fuero
-<?  
+<?php   
 	$StrSql = $StrSql . $_POST['idFuero'];
 	//logText($fileLog,$StrSql);
 	$link = mysql_connect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);

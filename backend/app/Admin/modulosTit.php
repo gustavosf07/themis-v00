@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modulosTit.php																    */
 /* Funcion: Administracion de Modulos - Titulo												    */

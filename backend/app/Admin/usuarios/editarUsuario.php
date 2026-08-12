@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : editarUsuario.php												    */
 /* Funcion: Editar Usuario										    */
@@ -46,8 +46,8 @@ if(!isset($_SESSION['PHPSESSID']))
 <img src="../../Imagenes/ico101.jpg" width="40" height="38" border="no"> <font class="titulo">Usuarios
 </font>
 <HR>
-<FORM action="ValidarUsuario.php?idPersonal=<? echo $idPersonal; ?>&BD=<? echo $BD; ?>&accion=<? echo $accion; ?>" method="post" name = "frmModifUsr">
-<?
+<FORM action="ValidarUsuario.php?idPersonal=<?php  echo $idPersonal; ?>&BD=<?php  echo $BD; ?>&accion=<?php  echo $accion; ?>" method="post" name = "frmModifUsr">
+<?php 
 
 if(($accion=="modificar") or ($accion=="eliminar")) {
 
@@ -155,61 +155,61 @@ if(($accion=="modificar") or ($accion=="alta")) {
 		<TABLE>
 			<TR>
 			    <TD Class="filaTipo3" width="202"><strong><FONT  class="SmallFonts" >Nombre y Apellido</FONT></strong></TD>
-			    <TD ><FONT  Class="SmallFonts" ><INPUT name="apyNom" value="<? echo $apyNom; ?>" size="50" ></Font></TD>
+			    <TD ><FONT  Class="SmallFonts" ><INPUT name="apyNom" value="<?php  echo $apyNom; ?>" size="50" ></Font></TD>
 			</TR>
 		</TABLE>
         <TABLE>
 		   	<TR>
 			    <TD Class="filaTipo4" width="202"><strong><FONT  class="SmallFonts" >Nombre Usuario</FONT></strong></TD>
-			    <TD ><FONT  Class="SmallFonts" ><INPUT name="idUser" value="<? echo $idUser; ?>" size="20" ></Font></TD>
+			    <TD ><FONT  Class="SmallFonts" ><INPUT name="idUser" value="<?php  echo $idUser; ?>" size="20" ></Font></TD>
 <!--
 			    <TD Class="filaTipo4" width="50"><strong><FONT  class="SmallFonts" >Password</FONT></strong></TD>
-			    <TD ><FONT  Class="SmallFonts" ><INPUT name="usrPwd" value="<? echo $usrPwd; ?>" size="20" type=password></Font></TD>
+			    <TD ><FONT  Class="SmallFonts" ><INPUT name="usrPwd" value="<?php  echo $usrPwd; ?>" size="20" type=password></Font></TD>
 -->
 			</TR>
 		</TABLE>
 		<TABLE>
 		   	<TR>
 				<TD class="filaTipo3" width="202"><strong><FONT  Class="SmallFonts" >Perfil</FONT></strong></TD>
-			    <TD ><? include('../cboPerfil.php'); ?></Font></TD>
+			    <TD ><?php  include('../cboPerfil.php'); ?></Font></TD>
 
 				<td class="filaTipo4" width="20"><strong><FONT  Class="SmallFonts" >Tomo</FONT></strong></td>
-		         <TD><INPUT  name=tomo type= "text" size=5 maxlength="5"  value="<? echo $tomo; ?>"></TD>
+		         <TD><INPUT  name=tomo type= "text" size=5 maxlength="5"  value="<?php  echo $tomo; ?>"></TD>
 
 				<td class="filaTipo3" width="20"><strong><FONT  Class="SmallFonts" >Folio</FONT></strong></td>
-		         <TD><INPUT  name=folio type= "text" size=5 maxlength="5"  value="<? echo $folio; ?>"></TD>
+		         <TD><INPUT  name=folio type= "text" size=5 maxlength="5"  value="<?php  echo $folio; ?>"></TD>
 			</TR>
 		</TABLE>
 		<TABLE>
 			<TR>
         		<TD  class="filaTipo3" width="202"><strong><FONT  Class="SmallFonts" >Domicilio:</FONT></strong></TD>
-		         <TD><INPUT  name=domicilio type= "text" size=50 maxlength="80" value="<? echo $domicilio; ?>"></TD>
+		         <TD><INPUT  name=domicilio type= "text" size=50 maxlength="80" value="<?php  echo $domicilio; ?>"></TD>
 			</TR>
 			<TR>
 		        <TD class="filaTipo4" width="202"><strong><FONT  Class="SmallFonts" >Localidad:</FONT></strong></TD>
-		         <TD><INPUT  name=localidad type= "text" size=15 maxlength="15" value="<? echo $localidad; ?>"></TD>
+		         <TD><INPUT  name=localidad type= "text" size=15 maxlength="15" value="<?php  echo $localidad; ?>"></TD>
 			</TR>
 			<TR>
 				<TD class="filaTipo3" width="202"><strong><FONT  Class="SmallFonts" >Codigo Postal:</FONT></strong></TD>
-		        <TD><INPUT  name=codigoPostal type= "text" size="10" maxlength="10" value="<? echo $codPostal; ?>"></TD>
+		        <TD><INPUT  name=codigoPostal type= "text" size="10" maxlength="10" value="<?php  echo $codPostal; ?>"></TD>
 			</TR>
 			<TR>
 		        <TD class="filaTipo4" width="202"><strong><FONT  Class="SmallFonts" >Provincia:</FONT></strong></TD>
-        		<TD><?  include('../../Include/cboProvincias.php'); ?></TD>
+        		<TD><?php   include('../../Include/cboProvincias.php'); ?></TD>
 			</TR>
 		</TABLE>
 		<TABLE>
 		 	<TR>
 		        <TD class="filaTipo3" width="202"><strong><FONT  Class="SmallFonts" >Tel&eacute;fono Particular:</FONT></strong></TD>
-        		 <TD><INPUT name=telpart type= "text" size="12" maxlength="12" value="<? echo $telPart; ?>"></TD>
+        		 <TD><INPUT name=telpart type= "text" size="12" maxlength="12" value="<?php  echo $telPart; ?>"></TD>
 		        <TD class="filaTipo4"><strong><FONT  Class="SmallFonts" >Tel&eacute;fono Opcional:</FONT></strong></TD>
-		         <TD><INPUT name=telopc type= "text" size="12" maxlength="12" value="<? echo $telAdic; ?>"></TD>
+		         <TD><INPUT name=telopc type= "text" size="12" maxlength="12" value="<?php  echo $telAdic; ?>"></TD>
 			</TR>
 		</TABLE>
 		<TABLE>
 			<TR>
 		        <TD class="filaTipo4" width="202"><strong><FONT  Class="SmallFonts" >Email :</FONT></strong></TD>
-		        <TD><INPUT name=email type="text" size="50" value="<? echo $email; ?>"></TD>
+		        <TD><INPUT name=email type="text" size="50" value="<?php  echo $email; ?>"></TD>
 			</TR>
 		    <TR>
 
@@ -220,7 +220,7 @@ if(($accion=="modificar") or ($accion=="alta")) {
 			<TD align="center"><input name="btnCancelar" type="reset" value="Cancelar" class="smallFonts"></TD>
 </FORM>
 </center>
-<?
+<?php 
 }
 else{
    // Eliminar...
@@ -231,11 +231,11 @@ else{
 		<TABLE>
 			<TR>
 			    <TD Class="filaTipo3" width="202"><strong><FONT  class="SmallFonts" >Nombre y Apellido</FONT></strong></TD>
-			    <TD width="20"><FONT  Class="SmallFonts" ><INPUT name="apyNom" value="<? echo $apyNom; ?>" size="50" ></Font></TD>
+			    <TD width="20"><FONT  Class="SmallFonts" ><INPUT name="apyNom" value="<?php  echo $apyNom; ?>" size="50" ></Font></TD>
 			</TR>
 		   	<TR>
 			    <TD Class="filaTipo4" width="202"><strong><FONT  class="SmallFonts" >Nombre Usuario</FONT></strong></TD>
-			    <TD ><FONT  Class="SmallFonts" ><INPUT name="idUser" value="<? echo $idUser; ?>" size="20" ></Font></TD>
+			    <TD ><FONT  Class="SmallFonts" ><INPUT name="idUser" value="<?php  echo $idUser; ?>" size="20" ></Font></TD>
 			</TR>
 		</TABLE>
 <BR>
@@ -244,7 +244,7 @@ else{
 
 <a href="usuarios.php" target="_self">Volver</a>
 </FORM>
-<?
+<?php 
 }
 ?>
 

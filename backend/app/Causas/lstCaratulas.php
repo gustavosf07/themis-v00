@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : lstCaratulas.php															*/
 /* Funcion: Listado de Caratulas				 										*/
@@ -37,24 +37,24 @@ if(!isset($_SESSION['PHPSESSID']))
   	if($flgCar==1)
 	{
 ?>
-	<form action="ConsExpCaratula.php?titulo=<? echo $titulo ?>" method="post" name="frmConsTestExp">
-<?
+	<form action="ConsExpCaratula.php?titulo=<?php  echo $titulo ?>" method="post" name="frmConsTestExp">
+<?php 
 	}
 	else
 	{
 ?>
-		<form action="ConsTestigosExped.php?titulo=<? echo $titulo ?>" method="post" name="frmConsTestExp">
-<?
+		<form action="ConsTestigosExped.php?titulo=<?php  echo $titulo ?>" method="post" name="frmConsTestExp">
+<?php 
 	}
 ?>
 	<table>
 		<tr>	
 			
-      <td><img src="../Imagenes/Caratula.gif" border="no"></td><td><? include ('../Include/CboExpedientes.php'); ?></td>
+      <td><img src="../Imagenes/Caratula.gif" border="no"></td><td><?php  include ('../Include/CboExpedientes.php'); ?></td>
 			<td><input type="submit" name="cmdEnviar" value="Consultar"></td>
 		</tr>
 	</table>
 	</form>
-<?
+<?php 
  }
 ?>

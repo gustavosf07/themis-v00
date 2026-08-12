@@ -1,4 +1,4 @@
-<?
+<?php 
 /******************************************************************************************************/
 /* Pagina : DelCliente.php																						*/
 /* Funcion: Elimina el Cliente selecionada de la base de datos													*/

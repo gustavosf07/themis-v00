@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : modifEF.php															*/
 /* Funcion: Consulta LAS ENTIDADES FINANCIERAS										*/
@@ -44,7 +44,7 @@ $StrSql = "SELECT idEmpresa, razonSocial, domicilio, telParticular, email
 <body>
 <img src="../../Imagenes/ico12.jpg" width="39" height="39"> <font class="titulo"> Modificar Datos Entidad Financiera
 </font>
-<?
+<?php 
 	$link = mysql_connect ($_SESSION['host'], $_SESSION['usuario'], $_SESSION['password']);
 
 	if(!$link)

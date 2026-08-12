@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Pagina : cboExpedientesTestiho.php															*/
 /* Funcion: Muestra en un combobox los Expedientes  existentes que tienen testigo							*/

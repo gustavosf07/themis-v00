@@ -1,4 +1,4 @@
-<?
+<?php 
 /****************************************************************************************/
 /* Modulo: cboPais.php									*/
 /* Funcion : arma y muestra un combobox(pulldown) con los paises		*/

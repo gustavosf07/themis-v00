@@ -1,8 +1,8 @@
 <?php require_once('../Connections/ConnBDGAMMA.php'); ?>
 <?php
 $colname_Rec_ctacte = 1;
-if (isset($HTTP_GET_VARS['id'])) {
-  $colname_Rec_ctacte = (get_magic_quotes_gpc()) ? $HTTP_GET_VARS['id'] : addslashes($HTTP_GET_VARS['id']);
+if (isset($_GET['id'])) {
+  $colname_Rec_ctacte = (get_magic_quotes_gpc()) ? $_GET['id'] : addslashes($_GET['id']);
 }
 
 mysql_select_db($database_ConnBDGAMMA, $ConnBDGAMMA);

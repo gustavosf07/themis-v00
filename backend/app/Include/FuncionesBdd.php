@@ -1,4 +1,4 @@
-<?
+<?php 
 /********************************************************************************************/
 /* Pagina	: funcionesBdd.php																*/
 /* Funcion	: Funciones de conexion a la base de datos , devolucion del link , desconexion  */ 
