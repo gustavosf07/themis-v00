@@ -1,0 +1,42 @@
+2004.04.24-10:00:57[1100]: FECHA:10:00:00 HORA:2004-04-24 DESTINO:1150414537@emocion.net.ar DESCRIP:hoy reunion
+2004.04.24-10:01:00[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='10:00:00'
+2004.04.24-10:01:00[1100]: FECHA:10:00:00 HORA:2004-04-24 DESTINO:roxana@staffservice.com.ar DESCRIP:hoy reunion
+2004.04.24-10:01:05[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='10:00:00'
+2004.04.24-10:10:00[1100]: FECHA:10:10:00 HORA:2004-04-24 DESTINO:1150414537@emocion.net.ar DESCRIP:hoy reunion
+2004.04.24-10:10:01[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='10:10:00'
+2004.04.24-10:10:01[1100]: FECHA:10:10:00 HORA:2004-04-24 DESTINO:rvm_76@yahoo.com.ar DESCRIP:hoy reunion
+2004.04.24-10:10:16[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='10:10:00'
+2004.04.24-10:20:00[1100]: FECHA:10:20:00 HORA:2004-04-24 DESTINO:1150414537@emocion.net.ar DESCRIP:a ver este msg por mpd
+2004.04.24-10:20:03[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='10:20:00'
+2004.04.24-10:20:03[1100]: FECHA:10:20:00 HORA:2004-04-24 DESTINO:rvm_76@yahoo.com.ar DESCRIP:a ver este msg por mpd
+2004.04.24-10:20:07[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='10:20:00'
+2004.04.24-12:10:00[1000]: Inicio EnviMens...
+2004.04.24-12:10:01[1018]: CONEXION A MYSQL OK!!!
+2004.04.24-13:00:02[1100]: FECHA:13:00:00 HORA:2004-04-24 DESTINO:111550414537@movicom.com.ar DESCRIP:con Movicom
+2004.04.24-13:00:14[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.24-13:00:14[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='13:00:00'
+2004.04.24-13:00:15[1100]: FECHA:13:00:00 HORA:2004-04-24 DESTINO:rvm_76@yahoo.com.ar DESCRIP:con Movicom
+2004.04.24-13:00:36[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.24-13:00:36[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='13:00:00'
+2004.04.24-13:00:31[1100]: FECHA:13:00:00 HORA:2004-04-24 DESTINO:1150414537@movicom.com.ar DESCRIP:con Movicom
+2004.04.24-13:00:51[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.24-13:00:51[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='13:00:00'
+2004.04.24-13:00:51[1100]: FECHA:13:00:00 HORA:2004-04-24 DESTINO:rvm_76@yahoo.com.ar DESCRIP:con Movicom
+2004.04.24-13:01:12[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.24-13:01:12[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =29 and Fecha ='2004-04-24' and Hora ='13:00:00'
+2004.04.24-13:01:12[1100]: FECHA:13:00:00 HORA:2004-04-24 DESTINO:1150414537@movicom.com.ar DESCRIP:CON VERO SALIDA
+2004.04.24-13:01:33[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.24-13:01:33[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =30 and Fecha ='2004-04-24' and Hora ='13:00:00'
+2004.04.24-13:01:33[1100]: FECHA:13:00:00 HORA:2004-04-24 DESTINO:rvm_76@yahoo.com.ar DESCRIP:CON VERO SALIDA
+2004.04.24-13:01:54[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.24-13:01:54[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =30 and Fecha ='2004-04-24' and Hora ='13:00:00'
+2004.04.24-13:10:26[1100]: FECHA:13:10:00 HORA:2004-04-24 DESTINO:1150414537@movicom.com.ar DESCRIP:CON VERO SALIDA
+2004.04.24-13:10:00[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =30 and Fecha ='2004-04-24' and Hora ='13:10:00'
+2004.04.24-13:10:00[1100]: FECHA:13:10:00 HORA:2004-04-24 DESTINO:rvm_76@yahoo.com.ar DESCRIP:CON VERO SALIDA
+2004.04.24-13:10:04[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =30 and Fecha ='2004-04-24' and Hora ='13:10:00'

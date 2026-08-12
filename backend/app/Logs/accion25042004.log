@@ -1,0 +1,23 @@
+
+Inicio de Sesion
+----------------
+Fecha   :[25/04/2004]
+Hora    :[16:06]
+usuario :[gustavo]
+password:[amortal3]
+Error   :[(1045): Access denied for user: 'gustavo@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[25/04/2004]
+Hora    :[16:06]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[25/04/2004 16:10]
+usuario :[roxana]
+================================================================

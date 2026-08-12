@@ -1,0 +1,363 @@
+Comando  :[update EVE_eventos set 
+						  descripcion='', 
+						  fecEvento='',
+						  horaEvento='',
+						  idCausa=,
+						  idAlarma=0,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Comando  :[update EVE_eventos set 
+						  descripcion='', 
+						  fecEvento='',
+						  horaEvento='',
+						  idCausa=,
+						  idAlarma=0,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Comando  :[update EVE_eventos set 
+						  descripcion='a', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=0,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=0,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=0,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=0,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=254,valorStr='254' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[2]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=166,valorStr='166' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(166,'2003-11-09','07:00', 'AC', null )]
+Comando :[update parametros set valorNum=166,valorStr='166' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(166,'2003-11-09','07:15', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(254,'3','2003-11-9','16:36',6,166, sysdate() , sysdate() ,2,2,2,15)]
+Final :[Se dio de alta correctamente el evento]
+Comando :[insert into EVE_alarmas values(166,'','', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(166,'','07:15', 'AC', '' )]
+Comando  :[update EVE_eventos set 
+						  descripcion='3', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:36',
+						  idCausa=6,
+						  idAlarma=166,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=15
+		                  where idEvento=254]
+Final :[Se modifico correctamente el evento]
+Final :[Se elimino correctamente el evento]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=255,valorStr='255' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[2]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=167,valorStr='167' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(167,'2003-11-09','10:00', 'AC', null )]
+Comando :[update parametros set valorNum=167,valorStr='167' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(167,'2003-11-09','10:15', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(255,'sfsdfsdf','2003-11-9','16:43',10,167, sysdate() , sysdate() ,2,2,2,15)]
+Final :[Se dio de alta correctamente el evento]
+Comando :[insert into EVE_alarmas values(167,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(167,'2003-11-09','10:15', 'AC', '' )]
+Comando  :[update EVE_eventos set 
+						  descripcion='sfsdfsdf', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=167,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=15
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=0,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=0,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=168,valorStr='168' where idParametro = 2]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=169,valorStr='169' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(169,'2003-11-09','10:00', 'AC', '' )]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=169,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(169,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(169,'2003-11-09','10:10', 'AC', '' )]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=169,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=10
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(167,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(167,'2003-11-09','10:15', 'AC', '' )]
+Comando  :[update EVE_eventos set 
+						  descripcion='sfsdfsdf', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=167,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=15
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='sfsdfsdf', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=167,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=169,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='a b', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:26',
+						  idCausa=6,
+						  idAlarma=169,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=253]
+Final :[Se modifico correctamente el evento]
+Final :[Se elimino correctamente el evento]
+Comando  :[update EVE_eventos set 
+						  descripcion='sfsdfsdf', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=167,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=0,
+						  frec_alarma=0
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=170,valorStr='170' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(170,'2003-11-08','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(170,'2003-11-08','10:15', 'AC', '' )]
+Comando  :[update EVE_eventos set 
+						  descripcion='sfsdfsdf', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=170,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=15
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:15', 'AC', '' )]
+Comando  :[update EVE_eventos set 
+						  descripcion='sfsdfsdf', 
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=170,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=15
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=256,valorStr='256' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[2]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=171,valorStr='171' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(171,'2003-11-09','10:00', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(256,'efeferf','2003-11-9','20:26',6,171, sysdate() , sysdate() ,2,2,1,0)]
+Final :[Se dio de alta correctamente el evento]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:15', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='a',
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=170,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=15
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:15', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='hola',
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=170,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=15
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:10', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='hola',
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=170,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=10
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(171,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(171,'2003-11-09','10:10', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='efeferf',
+						  fecEvento='2003-11-9',
+						  horaEvento='20:26',
+						  idCausa=6,
+						  idAlarma=171,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=10
+		                  where idEvento=256]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(171,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(171,'2003-11-09','10:10', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='Audiencia en el juzgado nro 10 de Moron',
+						  fecEvento='2003-11-9',
+						  horaEvento='20:26',
+						  idCausa=6,
+						  idAlarma=171,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=10
+		                  where idEvento=256]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:00', 'AC', '' )]
+Comando :[insert into EVE_alarmas values(170,'2003-11-09','10:10', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='Audiencia con el juez Gomez',
+						  fecEvento='2003-11-9',
+						  horaEvento='16:43',
+						  idCausa=10,
+						  idAlarma=170,
+						  fecUmod= sysdate(),
+						  usrUmod=2,
+						  cant_alarmas=2,
+						  frec_alarma=10
+		                  where idEvento=255]
+Final :[Se modifico correctamente el evento]
+Final :[Se elimino correctamente el evento]

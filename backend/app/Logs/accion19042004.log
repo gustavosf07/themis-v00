@@ -1,0 +1,18 @@
+
+Inicio de Sesion
+----------------
+Fecha   :[19/04/2004]
+Hora    :[23:18]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=7,valorStr='7' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=25,valorStr='25' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(25,'2004-04-19','23:55', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(7,'hoy','2004-4-20','23:18',2,25, sysdate() , sysdate() ,3,3,1,0)]
+Final :[Se dio de alta correctamente el evento]

@@ -1,0 +1,543 @@
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(3 , 'NULL' , '1' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(3 , 'NULL' , '1' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(3 , 'NULL' , 'NULL' , 0 ,  sysdate() , sysdate(),3 , 3,'',3, 0 ,2, 2)Se dio de alta correctamente la CausaAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(4 , 'NULL' , '1' , 0 ,  sysdate() , sysdate(),3 , 3,'',1, 0 ,1, 2)Se dio de alta correctamente la CausaAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(5 , 'NULL' , '2' , 0 ,  sysdate() , sysdate(),3 , 3,'',2, 0 ,, )Comando:Insert into CAU_Causas values(5 , 'NULL' , '2' , 0 ,  sysdate() , sysdate(),3 , 3,'',2, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(5 , 'NULL' , 'NULL' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,2, 2)Comando:Insert into CAU_Causas values(5 , 'NULL' , 'NULL' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,2, 2)Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(5 , 'NULL' , 'NULL' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(5 , 'NULL' , 'NULL' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(5 , 'NULL' , 'NULL' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(5 , 'NULL' , 'NULL' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=3,valorStr='3' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(3 , 'KGJHGJGFGHFDFD' , 1 , '1995-2-2' , 'kjip' , sysdate() , sysdate() , 3 , 3, '13456', 1)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=4,valorStr='4' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(4 , 'KGJHGJGFGHFDFD ' , 1 , '1996-2-2' , 'oiuopiu' , sysdate() , sysdate() , 3 , 3, '13456', 1)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=5,valorStr='5' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(5 , 'KGJHGJGFGHFDFD  ' , 1 , '--' , '' , sysdate() , sysdate() , 3 , 3, '13456', 1)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=6,valorStr='6' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(6 , 'KGJHGJGFGHFDFD   ' , 1 , '--' , '' , sysdate() , sysdate() , 3 , 3, '13456', 1)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=7,valorStr='7' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(7 , 'AFDDSF' , 28 , '1994-3-3' , '' , sysdate() , sysdate() , 3 , 3, '154', 4)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro cliente en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Se dio de alta correctamente al ClienteAccion  :[Buscando id secuencial de nro cliente en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Se dio de alta correctamente al ClienteAccion  :[Buscando id secuencial de nro cliente en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Se dio de alta correctamente al ClienteAccion  :[Buscando id secuencial de nro cliente en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Se dio de alta correctamente al ClienteAccion  :[Buscando id secuencial de nro cliente en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Se dio de alta correctamente al ClienteAccion  :[Buscando id secuencial de nro cliente en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Se dio de alta correctamente a la EmpresaAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=8,valorStr='8' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(8 , 'XCV ' , 25 , '--' , 'xcv' , sysdate() , sysdate() , 3 , 3, 'xcv', 1)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=9,valorStr='9' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(9 , 'FDGSFG' , 25 , '--' , 'sfd' , sysdate() , sysdate() , 3 , 3, 'sdf', 1)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(5 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',4, 0 ,, )Comando:Insert into CAU_Causas values(5 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',4, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(5 , '4' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',3, 0 ,3, 3)Se dio de alta correctamente la CausaAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(6 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',2, 0 ,, )Comando:Insert into CAU_Causas values(6 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',2, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(6 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(6 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(6 , '5' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(6 , '5' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(6 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',2, 0 ,, )Comando:Insert into CAU_Causas values(6 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',2, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(6 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',2, 0 ,3, 3)Se dio de alta correctamente la CausaSELECT CAU_Causas.idCausa, EXP_Expedientes.nroExp, CLI_Clientes.ApyNom, 
+		CAU_Fueros.Descripcion as Fuero ,CLI_SitCliente.descripcion as sitcliente,  
+		CAU_TiposProceso.Descripcion as TipProceso,CAU_Causas.idFuero, 
+		CAU_Causas.tipoProceso,CAU_Fueros.Descripcion as Fuero , CAU_Causas.Observacion,
+		CLI_Clientes.idCliente, EXP_Expedientes.idCliente, CAU_Causas.idExpediente, 
+		EXP_Expedientes.idExpediente, CAU_TiposProceso.Descripcion 
+		FROM CAU_Causas, CAU_Fueros, CAU_TiposProceso, CLI_Clientes, EXP_Expedientes, CLI_SitCliente
+		WHERE CAU_Causas.sitCliente= CLI_SitCliente.sitCliente AND
+		CAU_Causas.idFuero=CAU_Fueros.idFuero AND 
+		CAU_Causas.tipoProceso=CAU_TiposProceso.TipoProceso AND 
+		CLI_Clientes.idCliente=EXP_Expedientes.idCliente AND 
+		CAU_Causas.idExpediente= EXP_Expedientes.idExpediente AND 
+		EXP_Expedientes.idExpediente= 4SELECT  a.idCausa, b.nroExp, c.ApyNom, c.idCliente ,a.etapaCausa, a.Observacion, d.Descripcion as Fuero , d.idFuero, f.Descripcion as sitcliente, f.SitCliente, e.Descripcion as TipoProceso, e.TipoProceso, a.Observacion FROM Cau_Causas a, Exp_Expedientes b, Cli_Clientes c,Cau_Fueros d, Cau_TiposProceso e , Cli_SitCliente f   WHERE a.idExpediente = b.idExpediente and b.idcliente=c.idcliente and a.tipoProceso = e.tipoProceso and a.sitCliente = f.sitCliente and a.idFuero = d.idFuero and a.idCausa = 5Update CAU_Causas Set TipoProceso = 3 , sitCliente=3, idFuero=3, Observacion='' , fecUmod= sysdate() , UsrUmod=3 where idCausa=5
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[01:49]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[09:23]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(7 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(7 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(7 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',1, 0 ,1, 3)Se dio de alta correctamente la Causa.Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=2,valorStr='2' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(2 , 'SDFSADFSDF ' , 1 , '--' , '' , sysdate() , sysdate() , 3 , 3, '4654', 1)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=3,valorStr='3' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(3 , 'FDVDVADSV ' , 2 , '--' , '' , sysdate() , sysdate() , 3 , 3, '354654', 4)Se dio de alta correctamente el ExpedienteAccion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[Update parametros Set valorNum=4,valorStr='4' Where idParametro = 5]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into EXP_Expedientes values(4 , 'DCADSASD' , 3 , '--' , '' , sysdate() , sysdate() , 3 , 3, '453245', 1)Se dio de alta correctamente el Expediente
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[10:18]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(9 , '2' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(9 , '2' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(9 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(9 , '3' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(1 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(1 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(1 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )Comando:Insert into CAU_Causas values(1 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',, 0 ,, )
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[12:02]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(1 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'',2, 0 ,1, 2)Se dio de alta correctamente la Causa.
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[13:01]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+SELECT CAU_Causas.idCausa, EXP_Expedientes.nroExp, CLI_Clientes.ApyNom, 
+		CAU_Fueros.Descripcion as Fuero ,CLI_SitCliente.descripcion as sitcliente,  
+		CAU_TiposProceso.Descripcion as TipProceso,CAU_Causas.idFuero, 
+		CAU_Causas.tipoProceso,CAU_Fueros.Descripcion as Fuero , CAU_Causas.Observacion,
+		CLI_Clientes.idCliente, EXP_Expedientes.idCliente, CAU_Causas.idExpediente, 
+		EXP_Expedientes.idExpediente, CAU_TiposProceso.Descripcion 
+		FROM CAU_Causas, CAU_Fueros, CAU_TiposProceso, CLI_Clientes, EXP_Expedientes, CLI_SitCliente
+		WHERE CAU_Causas.sitCliente= CLI_SitCliente.sitCliente AND
+		CAU_Causas.idFuero=CAU_Fueros.idFuero AND 
+		CAU_Causas.tipoProceso=CAU_TiposProceso.TipoProceso AND 
+		CLI_Clientes.idCliente=EXP_Expedientes.idCliente AND 
+		CAU_Causas.idExpediente= EXP_Expedientes.idExpediente AND 
+		EXP_Expedientes.idExpediente= 1Error al buscar Apellido y nombre del cliente [] select ApyNom from CLI_Clientes where idCliente = Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Query:Insert into CAU_Causas values(1 , '1' , '' , 0 ,  sysdate() , sysdate(),3 , 3,'sino no me va a aparecer nada en Causa',3, 0 ,3, 3)Se dio de alta correctamente la Causa.SELECT CAU_Causas.idCausa, EXP_Expedientes.nroExp, CLI_Clientes.ApyNom, 
+		CAU_Fueros.Descripcion as Fuero ,CLI_SitCliente.descripcion as sitcliente,  
+		CAU_TiposProceso.Descripcion as TipProceso,CAU_Causas.idFuero, 
+		CAU_Causas.tipoProceso,CAU_Fueros.Descripcion as Fuero , CAU_Causas.Observacion,
+		CLI_Clientes.idCliente, EXP_Expedientes.idCliente, CAU_Causas.idExpediente, 
+		EXP_Expedientes.idExpediente, CAU_TiposProceso.Descripcion 
+		FROM CAU_Causas, CAU_Fueros, CAU_TiposProceso, CLI_Clientes, EXP_Expedientes, CLI_SitCliente
+		WHERE CAU_Causas.sitCliente= CLI_SitCliente.sitCliente AND
+		CAU_Causas.idFuero=CAU_Fueros.idFuero AND 
+		CAU_Causas.tipoProceso=CAU_TiposProceso.TipoProceso AND 
+		CLI_Clientes.idCliente=EXP_Expedientes.idCliente AND 
+		CAU_Causas.idExpediente= EXP_Expedientes.idExpediente AND 
+		EXP_Expedientes.idExpediente= 1Error al ejecutar la consulta de Testigos1064 You have an error in your SQL syntax near '.ApyNom, 
+		CAU_Fueros.Descripcion as Fuero ,CLI_SitCliente.descripcion as sitc' at line 3Error al ejecutar la consulta de Testigos1054 Unknown column 'EXP_Expedientes.fechaSuceso' in 'field list'Error al ejecutar la consulta de Testigos1054 Unknown column 'CAU_Causas.Descripcion' in 'field list'Error al ejecutar la consulta de Testigos1054 Unknown column 'CAU_Causas.Descripcion' in 'field list'Error al ejecutar la consulta de Testigos1064 You have an error in your SQL syntax near 'WHERE CAU_Causas.sitCliente= CLI_SitCliente.sitCliente AND
+		CAU_Causas.idFuero' at line 17Error al ejecutar la consulta de Testigos1064 You have an error in your SQL syntax near 'WHERE CAU_Causas.sitCliente= CLI_SitCliente.sitCliente AND
+		CAU_Causas.idFuero' at line 17
+Finalizacion de Sesion
+****************************
+Fecha :[14/11/2003 19:10]
+usuario :[roxana]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:10]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:11]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:11]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:13]
+usuario :[root]
+password:[1]
+Error   :[(1045): Access denied for user: 'root@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:13]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:13]
+usuario :[veronica]
+password:[verogal]
+Error   :[(1045): Access denied for user: 'veronica@localhost' (Using password: YES)]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:19]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:28]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[14/11/2003 19:28]
+usuario :[roxana]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:28]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[14/11/2003 19:29]
+usuario :[root]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:30]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[14/11/2003 19:38]
+usuario :[roxana]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:38]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[14/11/2003 19:38]
+usuario :[root]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:38]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[14/11/2003 19:41]
+usuario :[roxana]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:42]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[14/11/2003 19:42]
+usuario :[root]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[19:55]
+usuario :[root]
+password:[]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[14/11/2003 20:07]
+usuario :[root]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[20:07]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=1,valorStr='1' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=9,valorStr='9' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(9,'2003-11-14','21:00', 'AC', null )]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=1,valorStr='1' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=10,valorStr='10' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(10,'2003-11-14','21:00', 'AC', null )]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=1,valorStr='1' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=11,valorStr='11' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(11,'2003-11-14','21:00', 'AC', null )]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=1,valorStr='1' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Comando  :[insert into EVE_Eventos values(1,'prueba','2003-11-15','20:16',1,0, sysdate() , sysdate() ,3,3,0,0)]
+Final :[Se dio de alta correctamente el evento]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=2,valorStr='2' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=12,valorStr='12' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(12,'2003-11-14','21:00', 'AC', null )]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=2,valorStr='2' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=13,valorStr='13' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(13,'2003-11-14','21:00', 'AC', null )]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[20:19]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=2,valorStr='2' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=14,valorStr='14' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(14,'2003-11-14','21:00', 'AC', null )]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=2,valorStr='2' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=15,valorStr='15' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(15,'2003-09-08','02:00', 'AC', null )]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=2,valorStr='2' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=16,valorStr='16' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(16,'2003-11-14','21:00', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(2,'prueba para ya','2003-11-15','20:36',1,16, sysdate() , sysdate() ,3,3,1,0)]
+Final :[Se dio de alta correctamente el evento]
+Comando :[insert into EVE_alarmas values(16,'2003-11-14','22:00', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='prueba para ya',
+						  fecEvento='2003-11-15',
+						  horaEvento='20:36',
+						  idCausa=1,
+						  idAlarma=16,
+						  fecUmod= sysdate(),
+						  usrUmod=3,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=2]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(16,'2003-11-14','22:00', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='prueba para ya',
+						  fecEvento='2003-11-15',
+						  horaEvento='20:36',
+						  idCausa=1,
+						  idAlarma=16,
+						  fecUmod= sysdate(),
+						  usrUmod=3,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=2]
+Final :[Se modifico correctamente el evento]
+Comando :[insert into EVE_alarmas values(16,'2003-11-14','22:00', 'AC', '' )]
+Comando  :[update EVE_eventos set
+						  descripcion='prueba para ya',
+						  fecEvento='2003-11-15',
+						  horaEvento='20:36',
+						  idCausa=1,
+						  idAlarma=16,
+						  fecUmod= sysdate(),
+						  usrUmod=3,
+						  cant_alarmas=1,
+						  frec_alarma=0
+		                  where idEvento=2]
+Final :[Se modifico correctamente el evento]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=3,valorStr='3' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=17,valorStr='17' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(17,'2003-11-14','22:00', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(3,'prueba 2','2003-11-14','22:6',1,17, sysdate() , sysdate() ,3,3,1,0)]
+Final :[Se dio de alta correctamente el evento]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[22:31]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Accion  :[Buscando id secuencial de nro evento en tabla parametros]
+Comando :[update parametros set valorNum=4,valorStr='4' where idParametro = 1]
+Accion :[Buscando idPersonal en tabla usuario]
+idPersonal:[3]
+Accion :[Buscando id secuencial de nro alarma en tabla parametros]
+Comando :[update parametros set valorNum=18,valorStr='18' where idParametro = 2]
+Comando :[insert into EVE_alarmas values(18,'2003-11-14','22:00', 'AC', null )]
+Comando  :[insert into EVE_Eventos values(4,'Prueba Nro 3','2003-11-15','22:31',1,18, sysdate() , sysdate() ,3,3,1,0)]
+Final :[Se dio de alta correctamente el evento]
+
+Inicio de Sesion
+----------------
+Fecha   :[14/11/2003]
+Hora    :[23:22]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[15/11/2003 01:39]
+usuario :[roxana]
+================================================================

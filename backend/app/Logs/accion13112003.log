@@ -1,0 +1,43 @@
+
+Inicio de Sesion
+----------------
+Fecha   :[13/11/2003]
+Hora    :[18:20]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Finalizacion de Sesion
+****************************
+Fecha :[13/11/2003 18:21]
+usuario :[roxana]
+================================================================
+
+Inicio de Sesion
+----------------
+Fecha   :[13/11/2003]
+Hora    :[18:21]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[13/11/2003]
+Hora    :[19:10]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+
+Inicio de Sesion
+----------------
+Fecha   :[13/11/2003]
+Hora    :[19:42]
+usuario :[roxana]
+password:[shosol]
+host    :[localhost]
+bdd     :[GAMMA]
+Query:[SELECT a.idExpediente,a.nroExp, b.ApyNom, a.fecSuceso , a.relato FROM EXP_Expedientes a, CLI_Clientes b  WHERE a.idCliente = b.idCliente and a.idCliente =2]Query:[SELECT a.idExpediente,a.nroExp, b.ApyNom, a.fecSuceso , a.relato FROM EXP_Expedientes a, CLI_Clientes b  WHERE a.idCliente = b.idCliente and a.idCliente =1]

@@ -1,0 +1,46 @@
+2004.04.23-19:51:55[1000]: Inicio EnviMens...
+2004.04.23-19:51:56[1018]: CONEXION A MYSQL OK!!!
+2004.04.23-19:55:00[1100]: FECHA:19:55:00 HORA:2004-04-23 DESTINO:1150290538@emocion.net.ar DESCRIP:ahi va
+2004.04.23-19:55:20[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.23-19:55:20[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =26 and Fecha ='2004-04-23' and Hora ='19:55:00'
+2004.04.23-19:55:20[1100]: FECHA:19:55:00 HORA:2004-04-23 DESTINO:roxana@staffservice.com.ar DESCRIP:ahi va
+2004.04.23-19:55:41[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.23-19:55:41[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =26 and Fecha ='2004-04-23' and Hora ='19:55:00'
+2004.04.23-20:00:41[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:1153851205@emocion.net.ar DESCRIP:jaja
+2004.04.23-20:00:07[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.23-20:00:07[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =27 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:07[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:roxana@staffservice.com.ar DESCRIP:jaja
+2004.04.23-20:00:28[2126]: connect  ERROR [10060]: WSAETIMEDOUT
+
+2004.04.23-20:00:28[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='ER', EVE_Alarmas.descrip='No se envio la alarma' 							 WHERE idAlarma =27 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:00[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:1153851205@emocion.net.ar DESCRIP:jaja
+2004.04.23-20:00:30[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =27 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:30[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:roxana@staffservice.com.ar DESCRIP:jaja
+2004.04.23-20:00:55[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =27 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:00[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:1153851205@emocion.net.ar DESCRIP:jaja
+2004.04.23-20:00:27[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =27 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:27[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:roxana@staffservice.com.ar DESCRIP:jaja
+2004.04.23-20:01:08[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =27 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:00[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:1153851205@emocion.net.ar DESCRIP:FIESTA CON LE
+2004.04.23-20:00:01[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =28 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:02[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:roxana@staffservice.com.ar DESCRIP:FIESTA CON LE
+2004.04.23-20:00:04[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =28 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:00[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:1150414537@emocion.net.ar DESCRIP:A VER CON EL CELU DE RO
+2004.04.23-20:00:00[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =28 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:00[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:roxana@staffservice.com.ar DESCRIP:A VER CON EL CELU DE RO
+2004.04.23-20:00:02[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =28 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:04:12[1000]: Inicio EnviMens...
+2004.04.23-20:04:12[1000]: Inicio EnviMens...
+2004.04.23-20:04:14[1018]: CONEXION A MYSQL OK!!!
+2004.04.23-20:04:22[1018]: CONEXION A MYSQL OK!!!
+2004.04.23-20:00:00[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:1151451909@emocion.net.ar DESCRIP:A VER CON EL CELU DE RO
+2004.04.23-20:00:00[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:1151451909@emocion.net.ar DESCRIP:A VER CON EL CELU DE RO
+2004.04.23-20:00:01[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =28 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:01[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =28 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:01[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:jdiaz@smsda.com.ar DESCRIP:A VER CON EL CELU DE RO
+2004.04.23-20:00:01[1100]: FECHA:20:00:00 HORA:2004-04-23 DESTINO:jdiaz@smsda.com.ar DESCRIP:A VER CON EL CELU DE RO
+2004.04.23-20:00:04[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =28 and Fecha ='2004-04-23' and Hora ='20:00:00'
+2004.04.23-20:00:04[2020]: UPDATE EVE_Alarmas SET  EVE_Alarmas.estado='OK', EVE_Alarmas.descrip=' ' 							 WHERE idAlarma =28 and Fecha ='2004-04-23' and Hora ='20:00:00'
